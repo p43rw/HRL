@@ -1,17 +1,7 @@
 {
-  "updated": "2026-11-29 05:00:04 UTC",
-  "count": 52,
+  "updated": "2026-11-29 05:30:04 UTC",
+  "count": 51,
   "dxpeditions": [
-    {
-      "month": "Upcoming",
-      "startDate": "2026 Oct20",
-      "endDate": "2026 Nov28",
-      "entity": "Rodrigues I",
-      "callsign": "3B9",
-      "callLink": "https://www.qrz.com/db/3B9KW",
-      "qsl": "LoTW",
-      "info": "By M0CFW as 3B9/M0CFW; 160-6m; CW SSB + digital; QRV for CQWW DX SSB using 3B9KW"
-    },
     {
       "month": "Upcoming",
       "startDate": "2026 Oct22",
@@ -198,7 +188,7 @@
       "endDate": "2026 Dec07",
       "entity": "Br Virgin Is",
       "callsign": "VP2V",
-      "callLink": "",
+      "callLink": "http://www.dxwatch.com/dxsd1.php?f=0&t=dx&c=VP2V/WE9G",
       "qsl": "LoTW",
       "info": "By WE9G as VP2V/WE9G fm Tortola; 80-6m; mainly FT8, some CW SSB; QSL via WE9G direcct"
     },
