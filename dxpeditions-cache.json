@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30 05:00:04 UTC",
-  "count": 51,
+  "updated": "2026-11-30 05:30:04 UTC",
+  "count": 49,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -21,26 +21,6 @@
       "callLink": "https://www.qrz.com/db/5R8IC",
       "qsl": "LoTW",
       "info": "By F6ICX fm Ste Marie I (IOTA AF-090); HF; mainly CW, some FT8 (f/h) SSB; planned FT8 QRGs: 7056, 10131, 14090, 18095, 21090, 24911 28090"
-    },
-    {
-      "month": "Upcoming",
-      "startDate": "2026 Oct27",
-      "endDate": "2026 Nov29",
-      "entity": "Barbados",
-      "callsign": "8P",
-      "callLink": "http://www.dxwatch.com/dxsd1.php?f=0&t=dx&c=8P/PZ5TW",
-      "qsl": "LoTW",
-      "info": "By PZ5TW as 8P/PZ5TW fm Crab Hill; HF"
-    },
-    {
-      "month": "Upcoming",
-      "startDate": "2026 Oct27",
-      "endDate": "2026 Nov29",
-      "entity": "Br Virgin Is",
-      "callsign": "VP2V",
-      "callLink": "https://www.qrz.com/db/NY9K",
-      "qsl": "LoTW",
-      "info": "By NY9K as VP2V/NY9K fm Virgin Gorda and Tortola; 40-10m; FT8; POTA VG-0016; some operations have been maritime mobile"
     },
     {
       "month": "Upcoming",
@@ -198,7 +178,7 @@
       "endDate": "2026 Dec09",
       "entity": "St Martin",
       "callsign": "FS",
-      "callLink": "",
+      "callLink": "http://www.dxwatch.com/dxsd1.php?f=0&t=dx&c=FS",
       "qsl": "LoTW",
       "info": "By DL1MGB; 160-10m; CW; QSL via Club Log OQRS or DL1MGB (B/d)"
     },
