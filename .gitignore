@@ -1,0 +1,6 @@
+# Exclude local scripts and backup files
+*.py
+*.bkp
+*.bak
+__pycache__/
+.venv/
