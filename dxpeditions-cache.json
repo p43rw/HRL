@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01 05:00:04 UTC",
-  "count": 49,
+  "updated": "2026-12-01 05:30:04 UTC",
+  "count": 48,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -81,16 +81,6 @@
       "callLink": "http://www.dxwatch.com/dxsd1.php?f=0&t=dx&c=ZD7WP",
       "qsl": "LoTW",
       "info": "By G4BWP as ZD7WP and 5Z4VJ as ZD7VJ; HF, incl 60m; CW SSB FT8; QRV for CQWW DX CW"
-    },
-    {
-      "month": "Upcoming",
-      "startDate": "2026 Nov23",
-      "endDate": "2026 Nov30",
-      "entity": "Honduras",
-      "callsign": "HR5",
-      "callLink": "https://www.qrz.com/db/F2JD",
-      "qsl": "LoTW",
-      "info": "By F2JD as HR5/F2JD; HF; all modes; QSL via F6AJA; QRV through Mar 15, 2027"
     },
     {
       "month": "Upcoming",
