@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02 05:00:28 UTC",
-  "count": 50,
+  "updated": "2026-12-02 05:30:28 UTC",
+  "count": 48,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -84,16 +84,6 @@
     },
     {
       "month": "Upcoming",
-      "startDate": "2026 Nov23",
-      "endDate": "2026 Dec01",
-      "entity": "Surinam",
-      "callsign": "PZ5KW",
-      "callLink": "http://www.dxwatch.com/dxsd1.php?f=0&t=dx&c=PZ5KW",
-      "qsl": "PE1K",
-      "info": "By PE1K fm Paramaibo; HF; FT8 SSB; holiday style operation"
-    },
-    {
-      "month": "Upcoming",
       "startDate": "2026 Nov25",
       "endDate": "2026 Dec05",
       "entity": "Honduras",
@@ -101,16 +91,6 @@
       "callLink": "https://www.qrz.com/db/K6VHF/HR9",
       "qsl": "LoTW",
       "info": "By K6VHF as K6VHF/HR9 fm Roatan I (IOTA NA-057); 160-6m; all modes; 100w; hexbeam, longwire, delta, beam; QSL OK via Club Log OQRS"
-    },
-    {
-      "month": "Upcoming",
-      "startDate": "2026 Nov26",
-      "endDate": "2026 Dec01",
-      "entity": "Micronesia",
-      "callsign": "V6AIU",
-      "callLink": "https://www.qrz.com/db/V6AIU",
-      "qsl": "Club Log OQRS",
-      "info": "By JH3AIU fm Truk, Weno I;  80-10m; CW FT8 RTTY; 300-600w"
     },
     {
       "month": "Upcoming",
