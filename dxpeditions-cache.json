@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02 15:00:27 UTC",
-  "count": 48,
+  "updated": "2026-12-02 15:30:28 UTC",
+  "count": 49,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -261,6 +261,16 @@
       "callLink": "",
       "qsl": "JA6EGL",
       "info": "By JA6EGL fm Koror (VIP Guest Hotel); 160-6m; CW SSB AM FM"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2027 Jan09",
+      "endDate": "2027 Jan17",
+      "entity": "Andaman Is",
+      "callsign": "VU4DX",
+      "callLink": "",
+      "qsl": "LoTW",
+      "info": "By VU2RS VU24DX VU3DXA VU25EE VU3OPD VU27AR VU2UIC VU2TAH fm Port Blair (IOTA AS-001); 160-10m; CW SSB FT8; 3 stations; QSL via VU2RS"
     },
     {
       "month": "Upcoming",
