@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03 15:00:29 UTC",
-  "count": 47,
+  "updated": "2026-12-03 15:30:29 UTC",
+  "count": 49,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -154,6 +154,16 @@
     },
     {
       "month": "Upcoming",
+      "startDate": "2026 Dec03",
+      "endDate": "2026 Dec05",
+      "entity": "Sint Martin",
+      "callsign": "PJ7FB",
+      "callLink": "https://www.qrz.com/db/PJ7FB",
+      "qsl": "LoTW",
+      "info": "By K4FB; HF; also fm Saint Martin using FS/K4FB; POTA activations"
+    },
+    {
+      "month": "Upcoming",
       "startDate": "2026 Dec05",
       "endDate": "2026 Dec15",
       "entity": "Juan Fernandez Is",
@@ -281,6 +291,16 @@
       "callLink": "https://www.qrz.com/db/V6XG",
       "qsl": "LoTW",
       "info": "By JA1XGI fm Chuuk I (IOTA OC-011,  QJ57wk); 160-6m, focus on 160m for EU NA SA; CW SSB + digital; 500w; verticals; holiday style operation; QSL via Club Log OQRS or JA1XGI (B/d)"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2027 Jan15",
+      "endDate": "2027 Jan16",
+      "entity": "Ogasawara",
+      "callsign": "JD1",
+      "callLink": "",
+      "qsl": "Club Log OQRS",
+      "info": "By DS1TUE as JJ0XMT/JD1, JK1MGC JM1WIJ JF4IQS JO4FDA as JD1 portable stations; HF; mainly CW, some SSB and digital; 50w"
     },
     {
       "month": "Upcoming",
