@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-03 05:00:28 UTC",
-  "count": 49,
+  "updated": "2026-12-03 05:30:28 UTC",
+  "count": 47,
   "dxpeditions": [
-    {
-      "month": "Upcoming",
-      "startDate": "2026 Oct22",
-      "endDate": "2026 Dec02",
-      "entity": "Mali",
-      "callsign": "TZ4AM",
-      "callLink": "https://www.qrz.com/db/TZ4AM",
-      "qsl": "LoTW",
-      "info": "By KX4R; 80-6m; CW SSB; QSL via KX4R direct; perhaps KX4R last trip to Mali"
-    },
     {
       "month": "Upcoming",
       "startDate": "2026 Oct25",
@@ -61,16 +51,6 @@
       "callLink": "https://www.qrz.com/db/XU7O",
       "qsl": "DL4WK",
       "info": "By DL7BO; HF, incl 60m; FT8; sporadic operation over next 3 months"
-    },
-    {
-      "month": "Upcoming",
-      "startDate": "2026 Nov22",
-      "endDate": "2026 Dec02",
-      "entity": "Rodrigues I",
-      "callsign": "3B9",
-      "callLink": "https://www.qrz.com/db/3B9KW",
-      "qsl": "LoTW",
-      "info": "By M0CFW as 3B9/M0CFW; 160-6m; CW SSB + digital; QRV for CQWW DX CW using 3B9KW"
     },
     {
       "month": "Upcoming",
