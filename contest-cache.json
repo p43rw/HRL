@@ -1,110 +1,9 @@
 {
-  "generated_at_utc": "2026-12-03T23:30:29Z",
-  "feed_last_build_utc": "2026-12-03T00:00:00Z",
+  "generated_at_utc": "2026-12-04T00:00:26Z",
+  "feed_last_build_utc": "2026-12-04T00:00:00Z",
   "source": "https://www.contestcalendar.com/calendar.rss",
-  "count": 36,
+  "count": 33,
   "contests": [
-    {
-      "title": "QRP ARCI Topband Sprint",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003h83td",
-      "schedule_summary": "0000Z-0300Z, Dec 3",
-      "guid": "https://www.contestcalendar.com/?g=00tpg000021033",
-      "start_utc": "2026-12-03T00:00:00Z",
-      "end_utc": "2026-12-03T03:00:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-03T00:00:00Z",
-          "end_utc": "2026-12-03T03:00:00Z"
-        }
-      ],
-      "details": {
-        "banner": "QRP ARCI Topband Sprint: 0000Z-0300Z, Dec 3",
-        "geographic_focus": "Worldwide",
-        "participation": "Worldwide",
-        "mode": "CW, SSB",
-        "bands": "160m Only",
-        "classes": [
-          "Single-Op (CW/SSB/Mixed)"
-        ],
-        "exchange": [
-          "ARCI: RST + (state/province/country) + ARCI No.",
-          "non-ARCI: RST + (state/province/country) + power out"
-        ],
-        "work_stations": "Once per mode",
-        "qso_points": [
-          "ARCI Member: 5 points",
-          "Non-Member Different Continent: 4 points",
-          "Non-Member Same Continent: 2 points"
-        ],
-        "multipliers": [
-          "States, once regardless of mode",
-          "VE Provinces, once regardless of mode",
-          "Countries, once regardless of mode",
-          "CW Power Mult: x1 >5W, x7 1-5W, x10 250mW-1W, 15x 55-250mW, 20x <55mW",
-          "SSB Power Mult: x1 >10W, x7 2-10W, x10 500mW-2W, 15x 100-500mW, 20x <100mW",
-          "Mixed Power Mult: smaller of CW or SSB power multiplier"
-        ],
-        "score_calculation": "Total score = total QSO points x (state mults + province mults + country mults) x power mult",
-        "submit_logs_by": "December 15, 2026",
-        "e-mail_logs_to": null,
-        "upload_log_at": "http://www.qrpcontest.com",
-        "mail_logs_to": null,
-        "find_rules_at": "https://qrpcontest.com/qrparci_topband/",
-        "bands_list": [
-          "160m Only"
-        ],
-        "links": {
-          "upload_log_at": "http://www.qrpcontest.com",
-          "find_rules_at": "https://qrpcontest.com/qrparci_topband/"
-        }
-      }
-    },
-    {
-      "title": "VHF-UHF FT8 Activity Contest-NA",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003h36sw",
-      "schedule_summary": "0000Z-0500Z, Dec 3",
-      "guid": "https://www.contestcalendar.com/?g=00tpg000021010",
-      "start_utc": "2026-12-03T00:00:00Z",
-      "end_utc": "2026-12-03T05:00:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-03T00:00:00Z",
-          "end_utc": "2026-12-03T05:00:00Z"
-        }
-      ],
-      "details": {
-        "banner": "VHF-UHF FT8 Activity Contest-NA: 0000Z-0500Z, Dec 3",
-        "geographic_focus": "North America",
-        "participation": "North America",
-        "mode": "FT8/4",
-        "bands": "144 Only",
-        "classes": [
-          "Single Op (Low/High)"
-        ],
-        "max_power": [
-          "HP: >LP limit",
-          "LP: 2m: 100 watts, 70cm: 75 watts, 23cm: 10 watts"
-        ],
-        "exchange": "4-character grid square",
-        "qso_points": [
-          "1 point per unique call sign"
-        ],
-        "multipliers": "Each grid square",
-        "score_calculation": "Total score = total QSO points x total mults",
-        "submit_logs_by": "0500Z December 8, 2026",
-        "e-mail_logs_to": null,
-        "upload_log_at": "https://ft8activity-na.net/log-upload/",
-        "mail_logs_to": null,
-        "find_rules_at": "https://ft8activity-na.net/rules/",
-        "bands_list": [
-          "144 Only"
-        ],
-        "links": {
-          "upload_log_at": "https://ft8activity-na.net/log-upload/",
-          "find_rules_at": "https://ft8activity-na.net/rules/"
-        }
-      }
-    },
     {
       "title": "Walk for the Bacon QRP Contest",
       "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003h41ln",
@@ -157,202 +56,6 @@
         "links": {
           "upload_log_at": "https://qrpcontest.com/pigwalk40/autolog.php",
           "find_rules_at": "https://qrpcontest.com/pigwalk40/"
-        }
-      }
-    },
-    {
-      "title": "CWops Test (CWT)",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003haon6",
-      "schedule_summary": "0300Z-0400Z, Dec 3",
-      "guid": "https://www.contestcalendar.com/?g=00tpg8c0021045",
-      "start_utc": "2026-12-03T03:00:00Z",
-      "end_utc": "2026-12-03T04:00:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-03T03:00:00Z",
-          "end_utc": "2026-12-03T04:00:00Z"
-        }
-      ],
-      "details": {
-        "banner": "CWops Test (CWT): 0300Z-0400Z, Dec 3",
-        "geographic_focus": "Worldwide",
-        "participation": "Worldwide",
-        "awards": "Worldwide",
-        "mode": "CW",
-        "bands": "160, 80, 40, 20, 15, 10m",
-        "classes": [
-          "Single Op (QRP/Low/High)"
-        ],
-        "max_power": [
-          "HP: >100 watts",
-          "LP: 100 watts",
-          "QRP: 5 watts"
-        ],
-        "exchange": [
-          "Member: Name + Member No./\"CWA\"",
-          "non-Member: Name + (state/province/country)"
-        ],
-        "work_stations": "Once per band",
-        "qso_points": [
-          "1 point per QSO"
-        ],
-        "multipliers": "Each call once",
-        "score_calculation": "Total score = total QSO points x total mults",
-        "submit_logs_by": "0800Z December 5, 2026",
-        "post_log_summary_at": "http://www.3830scores.com",
-        "mail_logs_to": null,
-        "find_rules_at": "https://cwops.org/cwops-tests/",
-        "bands_list": [
-          "160",
-          "80",
-          "40",
-          "20",
-          "15",
-          "10m"
-        ],
-        "links": {
-          "post_log_summary_at": "http://www.3830scores.com",
-          "find_rules_at": "https://cwops.org/cwops-tests/"
-        }
-      }
-    },
-    {
-      "title": "CWops Test (CWT)",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hbr82",
-      "schedule_summary": "0700Z-0800Z, Dec 3",
-      "guid": "https://www.contestcalendar.com/?g=00tpgjg0021050",
-      "start_utc": "2026-12-03T07:00:00Z",
-      "end_utc": "2026-12-03T08:00:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-03T07:00:00Z",
-          "end_utc": "2026-12-03T08:00:00Z"
-        }
-      ],
-      "details": {
-        "banner": "CWops Test (CWT): 0700Z-0800Z, Dec 3",
-        "geographic_focus": "Worldwide",
-        "participation": "Worldwide",
-        "awards": "Worldwide",
-        "mode": "CW",
-        "bands": "160, 80, 40, 20, 15, 10m",
-        "classes": [
-          "Single Op (QRP/Low/High)"
-        ],
-        "max_power": [
-          "HP: >100 watts",
-          "LP: 100 watts",
-          "QRP: 5 watts"
-        ],
-        "exchange": [
-          "Member: Name + Member No./\"CWA\"",
-          "non-Member: Name + (state/province/country)"
-        ],
-        "work_stations": "Once per band",
-        "qso_points": [
-          "1 point per QSO"
-        ],
-        "multipliers": "Each call once",
-        "score_calculation": "Total score = total QSO points x total mults",
-        "submit_logs_by": "0800Z December 5, 2026",
-        "post_log_summary_at": "http://www.3830scores.com",
-        "mail_logs_to": null,
-        "find_rules_at": "https://cwops.org/cwops-tests/",
-        "bands_list": [
-          "160",
-          "80",
-          "40",
-          "20",
-          "15",
-          "10m"
-        ],
-        "links": {
-          "post_log_summary_at": "http://www.3830scores.com",
-          "find_rules_at": "https://cwops.org/cwops-tests/"
-        }
-      }
-    },
-    {
-      "title": "NRAU 10m Activity Contest",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003h196q",
-      "schedule_summary": "1800Z-1900Z, Dec 3 (CW) and 1900Z-2000Z, Dec 3 (SSB) and 2000Z-2100Z, Dec 3 (FM) and 2100Z-2200Z, Dec 3 (Dig)",
-      "guid": "https://www.contestcalendar.com/?g=00tphe00021001",
-      "start_utc": null,
-      "end_utc": null,
-      "sessions": [],
-      "details": {
-        "banner": "NRAU 10m Activity Contest: 1800Z-1900Z, Dec 3 (CW) and 1900Z-2000Z, Dec 3 (SSB) and 2000Z-2100Z, Dec 3 (FM) and 2100Z-2200Z, Dec 3 (Dig)",
-        "status": "Active, but no recent results",
-        "geographic_focus": "Nordic Europe",
-        "participation": "Worldwide",
-        "mode": "CW, SSB, FM, Digital",
-        "bands": "10m Only",
-        "classes": [
-          "Single Op",
-          "Multi-Op"
-        ],
-        "exchange": "RS(T) + 6-character grid square",
-        "qso_points": [
-          "(see rules)"
-        ],
-        "multipliers": null,
-        "score_calculation": "Total score = total QSO points",
-        "submit_logs_by": "December 17, 2026",
-        "e-mail_logs_to": "10m[at]nrrlcontest[dot]no",
-        "mail_logs_to": null,
-        "find_rules_at": "https://nrau.net/nrau-contests-in-general/",
-        "bands_list": [
-          "10m Only"
-        ],
-        "links": {
-          "find_rules_at": "https://nrau.net/nrau-contests-in-general/"
-        }
-      }
-    },
-    {
-      "title": "SKCC Sprint Europe",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003h243p",
-      "schedule_summary": "2000Z-2200Z, Dec 3",
-      "guid": "https://www.contestcalendar.com/?g=00tphjk0021005",
-      "start_utc": "2026-12-03T20:00:00Z",
-      "end_utc": "2026-12-03T22:00:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-03T20:00:00Z",
-          "end_utc": "2026-12-03T22:00:00Z"
-        }
-      ],
-      "details": {
-        "banner": "SKCC Sprint Europe: 2000Z-2200Z, Dec 3",
-        "geographic_focus": "Europe",
-        "participation": "Worldwide",
-        "mode": "CW",
-        "bands": "160, 80, 40, 20, 15, 10, 6m",
-        "classes": null,
-        "exchange": "RST + (state/province/country) + Name + (SKCC No./\"NONE\")",
-        "work_stations": "Once per band",
-        "qso_points": [
-          "(see rules)"
-        ],
-        "multipliers": "Each state, province, or country once",
-        "score_calculation": "Total score = (total QSO points x total mults) + bonus points",
-        "submit_logs_by": "December 10, 2026",
-        "e-mail_log_summary_to": null,
-        "post_log_summary_at": "http://www.skccgroup.com/operating_activities/skse/submit-display.php?submit_id=165",
-        "mail_logs_to": null,
-        "find_rules_at": "https://www.skccgroup.com/operating_activities/skse/",
-        "bands_list": [
-          "160",
-          "80",
-          "40",
-          "20",
-          "15",
-          "10",
-          "6m"
-        ],
-        "links": {
-          "post_log_summary_at": "http://www.skccgroup.com/operating_activities/skse/submit-display.php?submit_id=165",
-          "find_rules_at": "https://www.skccgroup.com/operating_activities/skse/"
         }
       }
     },
@@ -1790,6 +1493,164 @@
       ],
       "details": {
         "banner": "CWops Test (CWT): 1900Z-2000Z, Dec 9",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "awards": "Worldwide",
+        "mode": "CW",
+        "bands": "160, 80, 40, 20, 15, 10m",
+        "classes": [
+          "Single Op (QRP/Low/High)"
+        ],
+        "max_power": [
+          "HP: >100 watts",
+          "LP: 100 watts",
+          "QRP: 5 watts"
+        ],
+        "exchange": [
+          "Member: Name + Member No./\"CWA\"",
+          "non-Member: Name + (state/province/country)"
+        ],
+        "work_stations": "Once per band",
+        "qso_points": [
+          "1 point per QSO"
+        ],
+        "multipliers": "Each call once",
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "0800Z December 12, 2026",
+        "post_log_summary_at": "http://www.3830scores.com",
+        "mail_logs_to": null,
+        "find_rules_at": "https://cwops.org/cwops-tests/",
+        "bands_list": [
+          "160",
+          "80",
+          "40",
+          "20",
+          "15",
+          "10m"
+        ],
+        "links": {
+          "post_log_summary_at": "http://www.3830scores.com",
+          "find_rules_at": "https://cwops.org/cwops-tests/"
+        }
+      }
+    },
+    {
+      "title": "VHF-UHF FT8 Activity Contest-NA",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003h3eio",
+      "schedule_summary": "0000Z-0500Z, Dec 10",
+      "guid": "https://www.contestcalendar.com/?g=00tpsyo0021011",
+      "start_utc": "2026-12-10T00:00:00Z",
+      "end_utc": "2026-12-10T05:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-10T00:00:00Z",
+          "end_utc": "2026-12-10T05:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "VHF-UHF FT8 Activity Contest-NA: 0000Z-0500Z, Dec 10",
+        "geographic_focus": "North America",
+        "participation": "North America",
+        "mode": "FT8/4",
+        "bands": "432 Only",
+        "classes": [
+          "Single Op (Low/High)"
+        ],
+        "max_power": [
+          "HP: >LP limit",
+          "LP: 2m: 100 watts, 70cm: 75 watts, 23cm: 10 watts"
+        ],
+        "exchange": "4-character grid square",
+        "qso_points": [
+          "1 point per unique call sign"
+        ],
+        "multipliers": "Each grid square",
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "0500Z December 15, 2026",
+        "e-mail_logs_to": null,
+        "upload_log_at": "https://ft8activity-na.net/log-upload/",
+        "mail_logs_to": null,
+        "find_rules_at": "https://ft8activity-na.net/rules/",
+        "bands_list": [
+          "432 Only"
+        ],
+        "links": {
+          "upload_log_at": "https://ft8activity-na.net/log-upload/",
+          "find_rules_at": "https://ft8activity-na.net/rules/"
+        }
+      }
+    },
+    {
+      "title": "CWops Test (CWT)",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hawcy",
+      "schedule_summary": "0300Z-0400Z, Dec 10",
+      "guid": "https://www.contestcalendar.com/?g=00tpt700021046",
+      "start_utc": "2026-12-10T03:00:00Z",
+      "end_utc": "2026-12-10T04:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-10T03:00:00Z",
+          "end_utc": "2026-12-10T04:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "CWops Test (CWT): 0300Z-0400Z, Dec 10",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "awards": "Worldwide",
+        "mode": "CW",
+        "bands": "160, 80, 40, 20, 15, 10m",
+        "classes": [
+          "Single Op (QRP/Low/High)"
+        ],
+        "max_power": [
+          "HP: >100 watts",
+          "LP: 100 watts",
+          "QRP: 5 watts"
+        ],
+        "exchange": [
+          "Member: Name + Member No./\"CWA\"",
+          "non-Member: Name + (state/province/country)"
+        ],
+        "work_stations": "Once per band",
+        "qso_points": [
+          "1 point per QSO"
+        ],
+        "multipliers": "Each call once",
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "0800Z December 12, 2026",
+        "post_log_summary_at": "http://www.3830scores.com",
+        "mail_logs_to": null,
+        "find_rules_at": "https://cwops.org/cwops-tests/",
+        "bands_list": [
+          "160",
+          "80",
+          "40",
+          "20",
+          "15",
+          "10m"
+        ],
+        "links": {
+          "post_log_summary_at": "http://www.3830scores.com",
+          "find_rules_at": "https://cwops.org/cwops-tests/"
+        }
+      }
+    },
+    {
+      "title": "CWops Test (CWT)",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hbyxu",
+      "schedule_summary": "0700Z-0800Z, Dec 10",
+      "guid": "https://www.contestcalendar.com/?g=00tpti40021051",
+      "start_utc": "2026-12-10T07:00:00Z",
+      "end_utc": "2026-12-10T08:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-10T07:00:00Z",
+          "end_utc": "2026-12-10T08:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "CWops Test (CWT): 0700Z-0800Z, Dec 10",
         "geographic_focus": "Worldwide",
         "participation": "Worldwide",
         "awards": "Worldwide",
