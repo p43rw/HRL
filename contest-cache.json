@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T01:30:26Z",
+  "generated_at_utc": "2026-12-04T02:00:26Z",
   "feed_last_build_utc": "2026-12-04T00:00:00Z",
   "source": "https://www.contestcalendar.com/calendar.rss",
   "count": 33,
@@ -586,8 +586,9 @@
         "mode": "FT8/FT4",
         "bands": "80, 40, 20, 15, 10m",
         "classes": [
+          "Single Op (Low/QRP) (SO1R or SO2R)",
+          "Single Op Overlay: (Classic SO1R)",
           "Single Op Unlimited (Low/QRP)",
-          "Single Op Overlay: (Classic)",
           "Multi-Op"
         ],
         "max_operating_hours": "24 with at least 30 minute off times",
