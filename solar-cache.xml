@@ -2,7 +2,7 @@
 <solar>
 	<solardata>
 		<source url="http://www.hamqsl.com/solar.html">N0NBH</source>
-		<updated> 05 Dec 2026 0530 GMT</updated>
+		<updated> 05 Dec 2026 0600 GMT</updated>
 		<solarflux>122</solarflux>
 		<aindex> 12</aindex>
 		<kindex> 3</kindex>
@@ -10,12 +10,12 @@
 		<xray>B5.6</xray>
 		<sunspots>72</sunspots>
 		<heliumline>119.3</heliumline>
-		<protonflux>36</protonflux>
-		<electonflux>2090</electonflux>
+		<protonflux>29</protonflux>
+		<electonflux>2790</electonflux>
 		<aurora> 4</aurora>
 		<normalization>1.99</normalization>
 		<latdegree>63.9</latdegree>
-		<solarwind>493.8</solarwind>
+		<solarwind>467.6</solarwind>
 		<magneticfield> -2.4</magneticfield>
 		<calculatedconditions>
 			<band name="80m-40m" time="day">Poor</band>
