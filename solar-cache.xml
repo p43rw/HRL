@@ -2,27 +2,27 @@
 <solar>
 	<solardata>
 		<source url="http://www.hamqsl.com/solar.html">N0NBH</source>
-		<updated> 06 Dec 2026 0029 GMT</updated>
+		<updated> 06 Dec 2026 0059 GMT</updated>
 		<solarflux>137</solarflux>
-		<aindex> 12</aindex>
-		<kindex> 2</kindex>
+		<aindex> 9</aindex>
+		<kindex> 3</kindex>
 		<kindexnt>No Report</kindexnt>
 		<xray>C1.0</xray>
 		<sunspots>72</sunspots>
-		<heliumline>120.1</heliumline>
-		<protonflux>40</protonflux>
-		<electonflux>2360</electonflux>
+		<heliumline>120.4</heliumline>
+		<protonflux>53</protonflux>
+		<electonflux>2160</electonflux>
 		<aurora> 4</aurora>
 		<normalization>1.99</normalization>
 		<latdegree>63.9</latdegree>
-		<solarwind>428.0</solarwind>
-		<magneticfield> -5.3</magneticfield>
+		<solarwind>389.9</solarwind>
+		<magneticfield> -0.3</magneticfield>
 		<calculatedconditions>
-			<band name="80m-40m" time="day">Fair</band>
+			<band name="80m-40m" time="day">Poor</band>
 			<band name="30m-20m" time="day">Good</band>
 			<band name="17m-15m" time="day">Good</band>
 			<band name="12m-10m" time="day">Fair</band>
-			<band name="80m-40m" time="night">Good</band>
+			<band name="80m-40m" time="night">Fair</band>
 			<band name="30m-20m" time="night">Good</band>
 			<band name="17m-15m" time="night">Good</band>
 			<band name="12m-10m" time="night">Poor</band>
@@ -34,8 +34,8 @@
 			<phenomenon name="E-Skip" location="europe_6m">Band Closed</phenomenon>
 			<phenomenon name="E-Skip" location="europe_4m">Band Closed</phenomenon>
 		</calculatedvhfconditions>
-		<geomagfield>QUIET</geomagfield>
-		<signalnoise>S1-S2</signalnoise>
+		<geomagfield>UNSETTLD</geomagfield>
+		<signalnoise>S2-S3</signalnoise>
 		<fof2></fof2>
 		<muffactor></muffactor>
 		<muf>NoRpt</muf>
