@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06 05:00:29 UTC",
-  "count": 47,
+  "updated": "2026-12-06 05:30:29 UTC",
+  "count": 44,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -31,26 +31,6 @@
       "callLink": "https://www.qrz.com/db/XU7O",
       "qsl": "DL4WK",
       "info": "By DL7BO; HF, incl 60m; FT8; sporadic operation over next 3 months"
-    },
-    {
-      "month": "Upcoming",
-      "startDate": "2026 Nov22",
-      "endDate": "2026 Dec05",
-      "entity": "St Helena",
-      "callsign": "ZD7",
-      "callLink": "http://www.dxwatch.com/dxsd1.php?f=0&t=dx&c=ZD7WP",
-      "qsl": "LoTW",
-      "info": "By G4BWP as ZD7WP and 5Z4VJ as ZD7VJ; HF, incl 60m; CW SSB FT8; QRV for CQWW DX CW"
-    },
-    {
-      "month": "Upcoming",
-      "startDate": "2026 Nov25",
-      "endDate": "2026 Dec05",
-      "entity": "Honduras",
-      "callsign": "HR9",
-      "callLink": "https://www.qrz.com/db/K6VHF/HR9",
-      "qsl": "LoTW",
-      "info": "By K6VHF as K6VHF/HR9 fm Roatan I (IOTA NA-057); 160-6m; all modes; 100w; hexbeam, longwire, delta, beam; QSL OK via Club Log OQRS"
     },
     {
       "month": "Upcoming",
@@ -111,16 +91,6 @@
       "callLink": "http://www.dxwatch.com/dxsd1.php?f=0&t=dx&c=FS",
       "qsl": "LoTW",
       "info": "By DL1MGB; 160-10m; CW; QSL via Club Log OQRS or DL1MGB (B/d)"
-    },
-    {
-      "month": "Upcoming",
-      "startDate": "2026 Dec03",
-      "endDate": "2026 Dec05",
-      "entity": "Sint Martin",
-      "callsign": "PJ7FB",
-      "callLink": "https://www.qrz.com/db/PJ7FB",
-      "qsl": "LoTW",
-      "info": "By K4FB; HF; also fm Saint Martin using FS/K4FB; POTA activations"
     },
     {
       "month": "Upcoming",
