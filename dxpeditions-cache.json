@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07 17:00:26 UTC",
-  "count": 42,
+  "updated": "2026-12-07 17:30:26 UTC",
+  "count": 46,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -94,6 +94,26 @@
     },
     {
       "month": "Upcoming",
+      "startDate": "2026 Dec06",
+      "endDate": "2026 Dec15",
+      "entity": "Tanzania",
+      "callsign": "5H1LM",
+      "callLink": "https://www.qrz.com/db/5H1LM",
+      "qsl": "OM5ZW",
+      "info": "By OZ5ZW fm Zanzibar I (IOTA AF-032); 40-10m; 500w; Spiderbeam"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2026 Dec08",
+      "endDate": "2026 Dec22",
+      "entity": "Sierra Leone",
+      "callsign": "9L1BXU",
+      "callLink": "https://www.qrz.com/db/9L1BXU",
+      "qsl": "G7BXU",
+      "info": "By G7BXU fm Freetown; HF; 100w; G5RV"
+    },
+    {
+      "month": "Upcoming",
       "startDate": "2026 Dec10",
       "endDate": "2026 Dec16",
       "entity": "Nauru",
@@ -171,6 +191,26 @@
       "callLink": "",
       "qsl": "LoTW",
       "info": "By AJ6VJ as KH0/AJ6VJ fm Saipan I; 40-10m, perhaps 80m; CW FT8; QSL via Club Log OQRS or eQSL"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2027 Jan06",
+      "endDate": "2027 Jan31",
+      "entity": "Minami Torishima",
+      "callsign": "JD1",
+      "callLink": "https://www.qrz.com/db/JG8NQJ?aliasFrom=JG8NQJ/JD1",
+      "qsl": "JD8NQJ Buro",
+      "info": "By JD8NQJ as JD8NQJ/JD1; HF; mainly CW; 50W; spare time operation; QSL via JA8CJY direct w/ SAE + USD; operation to continue for 3 months"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2027 Jan07",
+      "endDate": "2027 Jan14",
+      "entity": "Palau",
+      "callsign": "T8",
+      "callLink": "",
+      "qsl": "LoTW",
+      "info": "By HL1BRU as T88RU, also JA6EGL (T88SM) and JA6KYU (T88HS); 160-6m; CW SSB FT8; 500w; wires; LoTW upload after 6 months; QSL via Club Log OQRS"
     },
     {
       "month": "Upcoming",
