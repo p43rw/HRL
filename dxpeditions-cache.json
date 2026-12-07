@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07 05:00:27 UTC",
-  "count": 44,
+  "updated": "2026-12-07 05:30:27 UTC",
+  "count": 42,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -55,16 +55,6 @@
     {
       "month": "Upcoming",
       "startDate": "2026 Nov28",
-      "endDate": "2026 Dec06",
-      "entity": "Sint Maarten",
-      "callsign": "PJ7UK",
-      "callLink": "https://www.qrz.com/db/PJ7UK",
-      "qsl": "LoTW",
-      "info": "By NoUK K0HAC; 40-6m; SSB CW FT8 AM; QSL via Club Log OQRS or N0UK Buro"
-    },
-    {
-      "month": "Upcoming",
-      "startDate": "2026 Nov28",
       "endDate": "2027 Jan31",
       "entity": "Mozambique",
       "callsign": "C93PA",
@@ -91,16 +81,6 @@
       "callLink": "http://www.dxwatch.com/dxsd1.php?f=0&t=dx&c=FS",
       "qsl": "LoTW",
       "info": "By DL1MGB; 160-10m; CW; QSL via Club Log OQRS or DL1MGB (B/d)"
-    },
-    {
-      "month": "Upcoming",
-      "startDate": "2026 Dec05",
-      "endDate": "2026 Dec06",
-      "entity": "Ecuador",
-      "callsign": "HD5EC",
-      "callLink": "https://www.qrz.com/db/HD5EC",
-      "qsl": "HC5VF",
-      "info": "By Team HD5EC fm the Chimborazo Fauna Production Reserve; 60-6m; SSB FT8 FT4"
     },
     {
       "month": "Upcoming",
