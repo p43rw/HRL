@@ -1,269 +1,9 @@
 {
-  "generated_at_utc": "2026-12-06T23:30:28Z",
-  "feed_last_build_utc": "2026-12-06T00:00:00Z",
+  "generated_at_utc": "2026-12-07T00:00:25Z",
+  "feed_last_build_utc": "2026-12-07T00:00:00Z",
   "source": "https://www.contestcalendar.com/calendar.rss",
-  "count": 37,
+  "count": 33,
   "contests": [
-    {
-      "title": "ARRL 160-Meter Contest",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003h53si",
-      "schedule_summary": "2200Z, Dec 4 to 1600Z, Dec 6",
-      "guid": "https://www.contestcalendar.com/?g=00tpjjs0021019",
-      "start_utc": "2026-12-04T22:00:00Z",
-      "end_utc": "2026-12-06T16:00:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-04T22:00:00Z",
-          "end_utc": "2026-12-06T16:00:00Z"
-        }
-      ],
-      "details": {
-        "banner": "ARRL 160-Meter Contest: 2200Z, Dec 4 to 1600Z, Dec 6",
-        "geographic_focus": "United States/Canada",
-        "participation": "Worldwide",
-        "mode": "CW",
-        "bands": "160m Only",
-        "classes": [
-          "Single Op (QRP/Low/High)",
-          "Single Op Unlimited (QRP/Low/High)",
-          "Single Op Overlay: (Youth/Limited Antennas)",
-          "Multi-Single (Low/High)"
-        ],
-        "max_operating_hours": "42 hours",
-        "max_power": [
-          "HP: 1500 watts"
-        ],
-        "exchange": "W/VE: RST + ARRL/RAC Section",
-        "qso_points": [
-          "2 points per QSO with ARRL/RAC Section",
-          "W/VE Station: 5 points per DX QSO"
-        ],
-        "multipliers": [
-          "Each ARRL/RAC Sections",
-          "Each DXCC Country (W/VE only)"
-        ],
-        "score_calculation": "Total score = total QSO points x (total section mults + total country mults)",
-        "submit_logs_by": "1600Z December 13, 2026",
-        "e-mail_logs_to": null,
-        "upload_log_at": "https://contest-log-submission.arrl.org",
-        "mail_logs_to": null,
-        "find_rules_at": "http://www.arrl.org/160-meter",
-        "bands_list": [
-          "160m Only"
-        ],
-        "links": {
-          "upload_log_at": "https://contest-log-submission.arrl.org",
-          "find_rules_at": "http://www.arrl.org/160-meter"
-        }
-      }
-    },
-    {
-      "title": "Kalbar Contest",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003h6m7y",
-      "schedule_summary": "0000Z, Dec 5 to 2359Z, Dec 6",
-      "guid": "https://www.contestcalendar.com/?g=00tpjpc0021026",
-      "start_utc": "2026-12-05T00:00:00Z",
-      "end_utc": "2026-12-06T23:59:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-05T00:00:00Z",
-          "end_utc": "2026-12-06T23:59:00Z"
-        }
-      ],
-      "details": {
-        "banner": "Kalbar Contest: 0000Z, Dec 5 to 2359Z, Dec 6",
-        "geographic_focus": "Worldwide",
-        "participation": "Worldwide",
-        "mode": "SSB",
-        "bands": "80, 40, 20, 15, 10m",
-        "classes": [
-          "YB Single Op All Band (Low/High) (see rules)",
-          "DX Single Op All Band",
-          "Multi-Single"
-        ],
-        "exchange": "RS + Serial No.",
-        "work_stations": "Once per band",
-        "qso_points": [
-          "5 points per QSO with YB station"
-        ],
-        "multipliers": [
-          "Each prefix once per band",
-          "Each DXCC country once per band"
-        ],
-        "score_calculation": "Total score = total QSO points x total mults",
-        "submit_logs_by": "2359Z December 13, 2026",
-        "e-mail_logs_to": null,
-        "upload_log_at": "https://kalbarcontest.com/log-submit/",
-        "mail_logs_to": null,
-        "find_rules_at": "https://kalbarcontest.com/rule/",
-        "bands_list": [
-          "80",
-          "40",
-          "20",
-          "15",
-          "10m"
-        ],
-        "links": {
-          "upload_log_at": "https://kalbarcontest.com/log-submit/",
-          "find_rules_at": "https://kalbarcontest.com/rule/"
-        }
-      }
-    },
-    {
-      "title": "PRO CW Contest",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003h790a",
-      "schedule_summary": "1200Z, Dec 5 to 1159Z, Dec 6",
-      "guid": "https://www.contestcalendar.com/?g=00tpkmo0021029",
-      "start_utc": "2026-12-05T12:00:00Z",
-      "end_utc": "2026-12-06T11:59:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-05T12:00:00Z",
-          "end_utc": "2026-12-06T11:59:00Z"
-        }
-      ],
-      "details": {
-        "banner": "PRO CW Contest: 1200Z, Dec 5 to 1159Z, Dec 6",
-        "geographic_focus": "Worldwide",
-        "participation": "Worldwide",
-        "mode": "CW",
-        "bands": "80, 40, 20, 15, 10m",
-        "classes": [
-          "Single Op All Band (Low/High)",
-          "Single Op Single Band",
-          "Multi-Op",
-          "CW Club Member (see rules)",
-          "SWL"
-        ],
-        "max_power": [
-          "High: >100 watts"
-        ],
-        "exchange": "CW Club Member: RST + Serial No. + \"/M\"",
-        "work_stations": "Once per band",
-        "qso_points": [
-          "QSO with own country: 1 point"
-        ],
-        "multipliers": "Each prefix outside of entrant's country once per band",
-        "score_calculation": "Total score = total QSO points x total mults",
-        "submit_logs_by": "2000Z December 12, 2026",
-        "e-mail_logs_to": "cw[at]proradiocontestclub[dot]ro",
-        "mail_logs_to": null,
-        "find_rules_at": "https://proradiocontestclub.com/PCC%20Rules.html",
-        "bands_list": [
-          "80",
-          "40",
-          "20",
-          "15",
-          "10m"
-        ],
-        "links": {
-          "find_rules_at": "https://proradiocontestclub.com/PCC%20Rules.html"
-        }
-      }
-    },
-    {
-      "title": "INORC Contest",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003h66pr",
-      "schedule_summary": "1400Z, Dec 5 to 1359Z, Dec 6",
-      "guid": "https://www.contestcalendar.com/?g=00tpks80021024",
-      "start_utc": "2026-12-05T14:00:00Z",
-      "end_utc": "2026-12-06T13:59:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-05T14:00:00Z",
-          "end_utc": "2026-12-06T13:59:00Z"
-        }
-      ],
-      "details": {
-        "banner": "INORC Contest: 1400Z, Dec 5 to 1359Z, Dec 6",
-        "status": "Active, but no recent results",
-        "geographic_focus": "Worldwide",
-        "participation": "Worldwide",
-        "mode": "CW",
-        "bands": "80, 40, 20, 15m",
-        "classes": [
-          "Naval",
-          "Independent"
-        ],
-        "exchange": "Naval: RST + Club + Member No.",
-        "work_stations": "Once per band",
-        "qso_points": [
-          "10 points per QSO with INORC or other Naval club member",
-          "1 point per QSO with Independent"
-        ],
-        "multipliers": "Naval Club Members, once regardless of band",
-        "score_calculation": "Total score = total QSO points x total mults",
-        "submit_logs_by": "2359Z December 31, 2026",
-        "e-mail_logs_to": null,
-        "upload_log_at": "http://inorc.hrdlog.net/Upload",
-        "mail_logs_to": null,
-        "find_rules_at": "https://www.inorc.it/wp/2026/10/20/6087/#english-version",
-        "bands_list": [
-          "80",
-          "40",
-          "20",
-          "15m"
-        ],
-        "links": {
-          "upload_log_at": "http://inorc.hrdlog.net/Upload",
-          "find_rules_at": "https://www.inorc.it/wp/2026/10/20/6087/#english-version"
-        }
-      }
-    },
-    {
-      "title": "FT Challenge",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003h5z3i",
-      "schedule_summary": "1800Z, Dec 5 to 2359Z, Dec 6",
-      "guid": "https://www.contestcalendar.com/?g=00tpl3c0021023",
-      "start_utc": "2026-12-05T18:00:00Z",
-      "end_utc": "2026-12-06T23:59:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-05T18:00:00Z",
-          "end_utc": "2026-12-06T23:59:00Z"
-        }
-      ],
-      "details": {
-        "banner": "FT Challenge: 1800Z, Dec 5 to 2359Z, Dec 6",
-        "geographic_focus": "Worldwide",
-        "participation": "Worldwide",
-        "mode": "FT8/FT4",
-        "bands": "80, 40, 20, 15, 10m",
-        "classes": [
-          "Single Op (Low/QRP) (SO1R or SO2R)",
-          "Single Op Overlay: (Classic SO1R)",
-          "Single Op Unlimited (Low/QRP)",
-          "Multi-Op"
-        ],
-        "max_operating_hours": "24 with at least 30 minute off times",
-        "max_power": [
-          "LP: 100 watts"
-        ],
-        "exchange": "signal report + 4-character grid square",
-        "work_stations": "Once per band",
-        "qso_points": [
-          "1 point per QSO plus 1 point per 3000 km short path distance between stations"
-        ],
-        "multipliers": "Each grid field (first 2 letters of grid square) once per band",
-        "score_calculation": "Total score = total QSO points x total mults",
-        "submit_logs_by": "2359Z December 13, 2026",
-        "e-mail_logs_to": null,
-        "upload_log_at": "https://ft-challenge.contesting.com/ftcsubmitlog.php",
-        "mail_logs_to": null,
-        "find_rules_at": "http://www.rttycontesting.com/ft-challenge",
-        "bands_list": [
-          "80",
-          "40",
-          "20",
-          "15",
-          "10m"
-        ],
-        "links": {
-          "upload_log_at": "https://ft-challenge.contesting.com/ftcsubmitlog.php",
-          "find_rules_at": "http://www.rttycontesting.com/ft-challenge"
-        }
-      }
-    },
     {
       "title": "K1USN Slow Speed Test",
       "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hcty1",
@@ -1911,6 +1651,60 @@
         ],
         "links": {
           "find_rules_at": "https://www.marinefreunde.com/eng/inc.html"
+        }
+      }
+    },
+    {
+      "title": "QRP ARCI Holiday Homebrew Sprint",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003h8bja",
+      "schedule_summary": "2000Z-2300Z, Dec 13",
+      "guid": "https://www.contestcalendar.com/?g=00tq0280021034",
+      "start_utc": "2026-12-13T20:00:00Z",
+      "end_utc": "2026-12-13T23:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-13T20:00:00Z",
+          "end_utc": "2026-12-13T23:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "QRP ARCI Holiday Homebrew Sprint: 2000Z-2300Z, Dec 13",
+        "status": "Active historically, but unconfirmed",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "mode": "CW",
+        "bands": "160, 80, 40, 20, 15, 10m",
+        "classes": [
+          "All Bands",
+          "Single Band",
+          "High Bands",
+          "Low Bands",
+          "Multi-Op",
+          "DX"
+        ],
+        "exchange": "RST + (state/province/country) + (ARCI number/power)",
+        "work_stations": "Once per band",
+        "qso_points": [
+          "ARCI Member: 5 points"
+        ],
+        "multipliers": "States, once per band",
+        "score_calculation": "Total score = (total QSO points x (state mults + province mults + country mults) x power mult) + bonus points",
+        "submit_logs_by": "December 22, 2026",
+        "e-mail_logs_to": null,
+        "upload_log_at": "http://www.qrpcontest.com",
+        "mail_logs_to": null,
+        "find_rules_at": "https://qrpcontest.com/qrparci_holiday/",
+        "bands_list": [
+          "160",
+          "80",
+          "40",
+          "20",
+          "15",
+          "10m"
+        ],
+        "links": {
+          "upload_log_at": "http://www.qrpcontest.com",
+          "find_rules_at": "https://qrpcontest.com/qrparci_holiday/"
         }
       }
     }
