@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08 18:30:26 UTC",
-  "count": 45,
+  "updated": "2026-12-08 19:00:28 UTC",
+  "count": 46,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -331,6 +331,16 @@
       "callLink": "https://www.dx-adventure.com/en/home-eng/",
       "qsl": "TBA",
       "info": "By ops fm Berbera (LK20mk); HF"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2027 Feb23",
+      "endDate": "2027 Mar09",
+      "entity": "Bhutan",
+      "callsign": "A52P",
+      "callLink": "https://www.qrz.com/db/A52P",
+      "qsl": "LoTW",
+      "info": "By SP9FIH fm Gelephu (NL56fv); HF"
     },
     {
       "month": "Upcoming",
