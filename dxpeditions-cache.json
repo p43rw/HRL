@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08 19:00:28 UTC",
-  "count": 46,
+  "updated": "2026-12-08 19:30:27 UTC",
+  "count": 52,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -144,6 +144,16 @@
     },
     {
       "month": "Upcoming",
+      "startDate": "2026 Dec17",
+      "endDate": "2026 Dec26",
+      "entity": "Sri Lanka",
+      "callsign": "4S6",
+      "callLink": "",
+      "qsl": "OE3GEA (B/d)",
+      "info": "By OE3GEA as TBA; HF; CW; 100w; dipole"
+    },
+    {
+      "month": "Upcoming",
       "startDate": "2026 Dec23",
       "endDate": "2027 Jan06",
       "entity": "Tanzania",
@@ -151,6 +161,16 @@
       "callLink": "https://www.qrz.com/db/5H1RK",
       "qsl": "LoTW",
       "info": "By SP3RK fm Bwejuu, Unguja I (IOTA AF-032) Zanzibar I; 20 17 15 12 10m; FT8 FT4 FT2, some CW; QRP; holiday style operation"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2026 Dec26",
+      "endDate": "2027 Jan01",
+      "entity": "Fiji",
+      "callsign": "3D2GE",
+      "callLink": "https://www.qrz.com/db/3D2GE",
+      "qsl": "OE3GEA (B/d)",
+      "info": "By OE3GEA fm Vanua Levu I (IOTA OC-016); HF; CW; 100w; dipole"
     },
     {
       "month": "Upcoming",
@@ -184,6 +204,16 @@
     },
     {
       "month": "Upcoming",
+      "startDate": "2027 Jan02",
+      "endDate": "2027 Jan06",
+      "entity": "Wallis & Futuna",
+      "callsign": "FW",
+      "callLink": "https://www.qrz.com/db/FW/OE3GEA",
+      "qsl": "OE3GEA (B/d)",
+      "info": "By OE3GEA as FW/OE3GEA fm Wallis I (IOTA OC-054); HF; CW; 100w; dipole"
+    },
+    {
+      "month": "Upcoming",
       "startDate": "2027 Jan06",
       "endDate": "2027 Jan31",
       "entity": "Minami Torishima",
@@ -191,6 +221,16 @@
       "callLink": "https://www.qrz.com/db/JG8NQJ?aliasFrom=JG8NQJ/JD1",
       "qsl": "JD8NQJ Buro",
       "info": "By JD8NQJ as JD8NQJ/JD1; HF; mainly CW; 50W; spare time operation; QSL via JA8CJY direct w/ SAE + USD; operation to continue for 3 months"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2027 Jan07",
+      "endDate": "2027 Jan09",
+      "entity": "Fiji",
+      "callsign": "3D2GE",
+      "callLink": "https://www.qrz.com/db/3D2GE",
+      "qsl": "OE3GEA (B/d)",
+      "info": "By OE3GEA fm Viti Levu I (IOTA OC-016); HF; CW; 100w; dipole"
     },
     {
       "month": "Upcoming",
@@ -275,12 +315,32 @@
     {
       "month": "Upcoming",
       "startDate": "2027 Jan19",
+      "endDate": "2027 Jan22",
+      "entity": "Cocos Keeling",
+      "callsign": "VK9",
+      "callLink": "https://www.qrz.com/db/VK9/OE3GEA",
+      "qsl": "OE3GEA (B/d)",
+      "info": "By OE3GEA as VK9/OE3GEA fm IOTA OC-003; HF; CW; 100w; dipole"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2027 Jan19",
       "endDate": "2027 Jan27",
       "entity": "Sint Maarten",
       "callsign": "PJ7",
       "callLink": "https://www.qrz.com/db/N4XTT",
       "qsl": "LoTW",
       "info": "By N4XTT as PJ7/N4XTT fm Simpson Bay; HF; holiday style operation; dates tentative"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2027 Jan23",
+      "endDate": "2027 Jan29",
+      "entity": "Christmas I",
+      "callsign": "VK9",
+      "callLink": "https://www.qrz.com/db/VK9/OE3GEA",
+      "qsl": "OE3GEA (B/d)",
+      "info": "By OE3GEA as VK9/OE3GEA fm IOTA OC-002; HF; CW; 100w; dipole"
     },
     {
       "month": "Upcoming",
