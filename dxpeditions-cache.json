@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09 14:00:25 UTC",
-  "count": 52,
+  "updated": "2026-12-09 14:30:25 UTC",
+  "count": 53,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -371,6 +371,16 @@
       "callLink": "https://www.qrz.com/db/H44MS",
       "qsl": "LoTW",
       "info": "By DL2GAC; 80-10m; mainly FT8, some SSB; QSL via DL2GAC (B/d)"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2027 Feb06",
+      "endDate": "2027 Feb16",
+      "entity": "St Martin",
+      "callsign": "FS",
+      "callLink": "https://www.qrz.com/db/FS/FP5AC",
+      "qsl": "FP5AC Direct",
+      "info": "By FP5AC as FS/FP5AC; 40-10m; SSB CW"
     },
     {
       "month": "Upcoming",
