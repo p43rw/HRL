@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-09 23:30:27 UTC",
+  "updated": "2026-12-10 00:00:25 UTC",
   "regions": [
     {
       "region_code": "EU-W",
       "name": "Western Europe (North Sea / UK)",
-      "pressure": 1026.5,
-      "score": 65,
-      "status": "Moderate Ducting (Level 2)",
+      "pressure": 1017.1,
+      "score": 32,
+      "status": "Normal / Weak (Level 1)",
       "live_verified": true
     },
     {
       "region_code": "US-E",
       "name": "US Northeast & Mid-Atlantic",
-      "pressure": 1020.7,
-      "score": 62,
+      "pressure": 1019.3,
+      "score": 56,
       "status": "Moderate Ducting (Level 2)",
       "live_verified": true
     },
     {
       "region_code": "US-W",
       "name": "US West Coast / Pacific",
-      "pressure": 1027.9,
-      "score": 79,
+      "pressure": 1029.7,
+      "score": 75,
       "status": "Verified Active Opening (Level 3)",
       "live_verified": true
     }
