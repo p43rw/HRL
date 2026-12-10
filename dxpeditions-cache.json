@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10 05:00:26 UTC",
-  "count": 53,
+  "updated": "2026-12-10 05:30:25 UTC",
+  "count": 52,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -61,16 +61,6 @@
       "callLink": "https://www.qrz.com/db/C93PA",
       "qsl": "LoTW",
       "info": "By PA5X fm Beira (KH70je); 160-6m, perhaps 60m; SSB CW RTTY FT8; Hexbeam, verticals, yagi; spare time operation; end date approximate"
-    },
-    {
-      "month": "Upcoming",
-      "startDate": "2026 Nov30",
-      "endDate": "2026 Dec09",
-      "entity": "St Martin",
-      "callsign": "FS",
-      "callLink": "http://www.dxwatch.com/dxsd1.php?f=0&t=dx&c=FS",
-      "qsl": "LoTW",
-      "info": "By DL1MGB; 160-10m; CW; QSL via Club Log OQRS or DL1MGB (B/d)"
     },
     {
       "month": "Upcoming",
