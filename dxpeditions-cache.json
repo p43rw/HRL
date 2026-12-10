@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10 22:30:26 UTC",
-  "count": 55,
+  "updated": "2026-12-10 23:00:26 UTC",
+  "count": 54,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -61,16 +61,6 @@
       "callLink": "https://www.qrz.com/db/C93PA",
       "qsl": "LoTW",
       "info": "By PA5X fm Beira (KH70je); 160-6m, perhaps 60m; SSB CW RTTY FT8; Hexbeam, verticals, yagi; spare time operation; end date approximate"
-    },
-    {
-      "month": "Upcoming",
-      "startDate": "2026 Dec05",
-      "endDate": "2026 Dec15",
-      "entity": "Juan Fernandez Is",
-      "callsign": "XR0Z",
-      "callLink": "https://www.xr0z.net/",
-      "qsl": "LoTW",
-      "info": "By CE3VTZ XQ7I fm Alexander Selkirk I (IOTA SA-101, EF96of); 160-6m; CW SSB FT8; QSL via M0URX; dates estimated"
     },
     {
       "month": "Upcoming",
