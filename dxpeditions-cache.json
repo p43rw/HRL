@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10 12:00:26 UTC",
-  "count": 52,
+  "updated": "2026-12-10 12:30:25 UTC",
+  "count": 55,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -144,13 +144,23 @@
     },
     {
       "month": "Upcoming",
+      "startDate": "2026 Dec22",
+      "endDate": "2027 Jan03",
+      "entity": "Canary Is",
+      "callsign": "EA8",
+      "callLink": "https://www.qrz.com/db/M9WHU?aliasFrom=EA8/M9WHU",
+      "qsl": "QSL World",
+      "info": "By M9WHU as EA8/M9WHU fm Caleta de Fuste, Fuerteventura I; HF; SSB + digital"
+    },
+    {
+      "month": "Upcoming",
       "startDate": "2026 Dec23",
       "endDate": "2027 Jan06",
       "entity": "Tanzania",
       "callsign": "5H1RK",
       "callLink": "https://www.qrz.com/db/5H1RK",
       "qsl": "LoTW",
-      "info": "By SP3RK fm Bwejuu, Unguja I (IOTA AF-032) Zanzibar I; 20 17 15 12 10m; FT8 FT4 FT2, some CW; QRP; holiday style operation"
+      "info": "By SP3RK fm Bwejuu, Unguja I (IOTA AF-032) Zanzibar I; 20 17 15 12 10m; SSB FT8 FT4 FT2, some CW; QRP; holiday style operation"
     },
     {
       "month": "Upcoming",
@@ -250,7 +260,7 @@
       "callsign": "VU4DX",
       "callLink": "",
       "qsl": "LoTW",
-      "info": "By VU2RS VU24DX VU3DXA VU25EE VU3OPD VU27AR VU2UIC VU2TAH fm Port Blair (IOTA AS-001); 160-10m; CW SSB FT8; 3 stations; QSL via VU2RS"
+      "info": "By VU2RS VU24DX VU3DXA VU25EE VU3OPD VU27AR VU2UIC VU2TAH fm Port Blair (IOTA AS-001); 160-6m; CW SSB FT8; 3 HF stations + 1 dedicated 6m station; QSL via VU2RS"
     },
     {
       "month": "Upcoming",
@@ -404,6 +414,16 @@
     },
     {
       "month": "Upcoming",
+      "startDate": "2027 Mar01",
+      "endDate": "2027 Mar14",
+      "entity": "Maldives",
+      "callsign": "8Q7HT",
+      "callLink": "https://www.qrz.com/db/8Q7HT",
+      "qsl": "LoTW",
+      "info": "By DL7MDX fm Dhangethi I (MJ63lo); mainly QO-100, but also HF; QSL via DL7MDX"
+    },
+    {
+      "month": "Upcoming",
       "startDate": "2027 Mar02",
       "endDate": "2027 Mar09",
       "entity": "Monaco",
@@ -431,6 +451,16 @@
       "callLink": "https://www.ardxpeditions.com/dxpeditions/vp0sg",
       "qsl": "M0OXO",
       "info": "By LA7THA LB1QI LB5GI W0ZB DL3ON EI5LA F4HEC G0VJG G4PVM IU2EFB KN2P LA3BO OE7PGI OK2WX UR8UQ UT5UY; 160-6m; CW SSB + digital and QO100; 6 stns, 24/24 hrs; dates tentative"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2027 Mar21",
+      "endDate": "2027 Mar29",
+      "entity": "Cyprus SBA",
+      "callsign": "ZC4MK",
+      "callLink": "https://www.qrz.com/db/ZC4MK",
+      "qsl": "G0KOM",
+      "info": "By G0KOM fm KM64lo; HF; QRV for CQWW WPX Contest"
     },
     {
       "month": "Upcoming",
