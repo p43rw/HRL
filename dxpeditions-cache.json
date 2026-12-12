@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12 14:30:31 UTC",
-  "count": 54,
+  "updated": "2026-12-12 15:00:33 UTC",
+  "count": 56,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -274,6 +274,16 @@
     },
     {
       "month": "Upcoming",
+      "startDate": "2027 Jan10",
+      "endDate": "2027 Apr05",
+      "entity": "Benin",
+      "callsign": "TY5GG",
+      "callLink": "https://www.qrz.com/db/TY5GG",
+      "qsl": "LoTW",
+      "info": "By F5NVF fm Godomey, Abomey-Calavi; HF; spare time operation"
+    },
+    {
+      "month": "Upcoming",
       "startDate": "2027 Jan14",
       "endDate": "2027 Jan22",
       "entity": "Micronesia",
@@ -291,6 +301,16 @@
       "callLink": "",
       "qsl": "Club Log OQRS",
       "info": "By DS1TUE as JJ0XMT/JD1, JK1MGC JM1WIJ JF4IQS JO4FDA as JD1 portable stations; HF; mainly CW, some SSB and digital; 50w"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2027 Jan16",
+      "endDate": "2027 Jan23",
+      "entity": "Cyprus SBA",
+      "callsign": "ZC4A",
+      "callLink": "https://www.qrz.com/db/ZC4A",
+      "qsl": "M0URX",
+      "info": "By 5B4AGN G0VJG G3NKC G4PVM GW4XUM M0SDV; 160-10m; CW SSB + digital; 3 stations, 24 hrs/day"
     },
     {
       "month": "Upcoming",
