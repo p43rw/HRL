@@ -1,255 +1,9 @@
 {
-  "generated_at_utc": "2026-12-11T23:30:27Z",
-  "feed_last_build_utc": "2026-12-11T00:00:00Z",
+  "generated_at_utc": "2026-12-12T00:00:28Z",
+  "feed_last_build_utc": "2026-12-12T00:00:00Z",
   "source": "https://www.contestcalendar.com/calendar.rss",
-  "count": 34,
+  "count": 36,
   "contests": [
-    {
-      "title": "NCCC FT4 Sprint",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003homdh",
-      "schedule_summary": "0100Z-0130Z, Dec 11",
-      "guid": "https://www.contestcalendar.com/?g=00tpuw40021110",
-      "start_utc": "2026-12-11T01:00:00Z",
-      "end_utc": "2026-12-11T01:30:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-11T01:00:00Z",
-          "end_utc": "2026-12-11T01:30:00Z"
-        }
-      ],
-      "details": {
-        "banner": "NCCC FT4 Sprint: 0100Z-0130Z, Dec 11",
-        "geographic_focus": "North America",
-        "participation": "Worldwide",
-        "mode": "FT4",
-        "bands": "160, 80, 40, 20, 15, 10, 6m",
-        "classes": null,
-        "max_power": [
-          "100 watts"
-        ],
-        "exchange": "4-character grid square",
-        "qso_points": [
-          "1 point per QSO"
-        ],
-        "multipliers": "Each 4-character grid square once per band",
-        "score_calculation": "Total score = total QSO points x total mults",
-        "submit_logs_by": "December 13, 2026",
-        "e-mail_logs_to": null,
-        "upload_log_at": "https://lotw.arrl.org/",
-        "post_log_summary_at": "https://www.3830scores.com/",
-        "mail_logs_to": null,
-        "find_rules_at": "https://www.ncccsprint.com/ft4ns.html",
-        "bands_list": [
-          "160",
-          "80",
-          "40",
-          "20",
-          "15",
-          "10",
-          "6m"
-        ],
-        "links": {
-          "upload_log_at": "https://lotw.arrl.org/",
-          "post_log_summary_at": "https://www.3830scores.com/",
-          "find_rules_at": "https://www.ncccsprint.com/ft4ns.html"
-        }
-      }
-    },
-    {
-      "title": "Weekly RTTY Test",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hph8x",
-      "schedule_summary": "0145Z-0215Z, Dec 11",
-      "guid": "https://www.contestcalendar.com/?g=00tpuy70021114",
-      "start_utc": "2026-12-11T01:45:00Z",
-      "end_utc": "2026-12-11T02:15:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-11T01:45:00Z",
-          "end_utc": "2026-12-11T02:15:00Z"
-        }
-      ],
-      "details": {
-        "banner": "Weekly RTTY Test: 0145Z-0215Z, Dec 11",
-        "geographic_focus": "North America",
-        "participation": "Worldwide",
-        "mode": "RTTY",
-        "bands": "80, 40, 20, 15, 10m",
-        "classes": [
-          "Single-Op (QRP/Low)"
-        ],
-        "max_power": [
-          "LP: 100 watts",
-          "QRP: 5 watts"
-        ],
-        "exchange": "Name + (state/province/country)",
-        "work_stations": "Once per band",
-        "qso_points": [
-          "1 point per QSO"
-        ],
-        "multipliers": "Each callsign once",
-        "score_calculation": "Total score = total QSO points x total mults",
-        "submit_logs_by": "December 13, 2026",
-        "e-mail_logs_to": null,
-        "post_log_summary_at": "http://www.3830scores.com/",
-        "mail_logs_to": null,
-        "find_rules_at": "https://radiosport.world/wrt.html",
-        "bands_list": [
-          "80",
-          "40",
-          "20",
-          "15",
-          "10m"
-        ],
-        "links": {
-          "post_log_summary_at": "http://www.3830scores.com/",
-          "find_rules_at": "https://radiosport.world/wrt.html"
-        }
-      }
-    },
-    {
-      "title": "QRP Fox Hunt",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003gzjfa",
-      "schedule_summary": "0200Z-0330Z, Dec 11",
-      "guid": "https://www.contestcalendar.com/?g=00tpuyw0020993",
-      "start_utc": "2026-12-11T02:00:00Z",
-      "end_utc": "2026-12-11T03:30:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-11T02:00:00Z",
-          "end_utc": "2026-12-11T03:30:00Z"
-        }
-      ],
-      "details": {
-        "banner": "QRP Fox Hunt: 0200Z-0330Z, Dec 11",
-        "geographic_focus": "United States",
-        "participation": "Worldwide",
-        "mode": "CW",
-        "bands": "80m Only",
-        "classes": [
-          "Single Op (Fox/Hound)"
-        ],
-        "max_power": [
-          "5 watts"
-        ],
-        "exchange": "RST + (state/province/country) + name + power output",
-        "qso_points": [
-          "1 point per QSO"
-        ],
-        "multipliers": null,
-        "score_calculation": "Total score = total QSO points",
-        "submit_logs_by": "0330Z December 12, 2026",
-        "e-mail_logs_to": "(see rules)",
-        "mail_logs_to": null,
-        "find_rules_at": "https://qrpfoxhunt.net/",
-        "bands_list": [
-          "80m Only"
-        ],
-        "links": {
-          "find_rules_at": "https://qrpfoxhunt.net/"
-        }
-      }
-    },
-    {
-      "title": "NCCC Sprint",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hnqz0",
-      "schedule_summary": "0230Z-0300Z, Dec 11",
-      "guid": "https://www.contestcalendar.com/?g=00tpv0a0021106",
-      "start_utc": "2026-12-11T02:30:00Z",
-      "end_utc": "2026-12-11T03:00:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-11T02:30:00Z",
-          "end_utc": "2026-12-11T03:00:00Z"
-        }
-      ],
-      "details": {
-        "banner": "NCCC Sprint: 0230Z-0300Z, Dec 11",
-        "geographic_focus": "North America",
-        "participation": "Worldwide",
-        "mode": "CW",
-        "bands": "160, 80, 40, 20, 15m",
-        "classes": null,
-        "max_power": [
-          "100 watts"
-        ],
-        "exchange": "Serial No. + Name + QTH",
-        "score_calculation": "Total score = total QSO points x total mults",
-        "submit_logs_by": "December 13, 2026",
-        "e-mail_logs_to": null,
-        "post_log_summary_at": "http://www.3830scores.com/",
-        "mail_logs_to": null,
-        "find_rules_at": "https://ncccsprint.com/rules.html",
-        "bands_list": [
-          "160",
-          "80",
-          "40",
-          "20",
-          "15m"
-        ],
-        "links": {
-          "post_log_summary_at": "http://www.3830scores.com/",
-          "find_rules_at": "https://ncccsprint.com/rules.html"
-        }
-      }
-    },
-    {
-      "title": "K1USN Slow Speed Test",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hdwix",
-      "schedule_summary": "2000Z-2100Z, Dec 11",
-      "guid": "https://www.contestcalendar.com/?g=00tpwcw0021060",
-      "start_utc": "2026-12-11T20:00:00Z",
-      "end_utc": "2026-12-11T21:00:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-11T20:00:00Z",
-          "end_utc": "2026-12-11T21:00:00Z"
-        }
-      ],
-      "details": {
-        "banner": "K1USN Slow Speed Test: 2000Z-2100Z, Dec 11",
-        "geographic_focus": "Worldwide",
-        "participation": "Worldwide",
-        "mode": "CW",
-        "bands": "160, 80, 40, 20, 15, 10m",
-        "classes": [
-          "Single Op (QRP/Low/High)"
-        ],
-        "max_power": [
-          "HP: >100 watts",
-          "LP: 100 watts",
-          "QRP: 5 watts"
-        ],
-        "exchange": [
-          "Maximum 20 wpm",
-          "Name + (state/province/country)"
-        ],
-        "work_stations": "Once per band",
-        "qso_points": [
-          "1 point per QSO (starting with Jan 4 contest)"
-        ],
-        "multipliers": [
-          "Each state/province/country once per band",
-          "W/VE do not count as country mults (starting with Jan 4 contest)"
-        ],
-        "score_calculation": "Total score = total QSO points x total mults",
-        "submit_logs_by": "2359Z December 13, 2026",
-        "post_log_summary_at": "http://www.3830scores.com",
-        "mail_logs_to": null,
-        "find_rules_at": "http://www.k1usn.com/sst.html",
-        "bands_list": [
-          "160",
-          "80",
-          "40",
-          "20",
-          "15",
-          "10m"
-        ],
-        "links": {
-          "post_log_summary_at": "http://www.3830scores.com",
-          "find_rules_at": "http://www.k1usn.com/sst.html"
-        }
-      }
-    },
     {
       "title": "ARRL 10-Meter Contest",
       "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003h4w2v",
@@ -1770,6 +1524,352 @@
         "links": {
           "upload_log_at": "https://pi4ntc.nl/ntcqp/",
           "find_rules_at": "https://pi4ntc.nl/ntcqp/"
+        }
+      }
+    },
+    {
+      "title": "NCCC FT4 Sprint",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hou39",
+      "schedule_summary": "0100Z-0130Z, Dec 18",
+      "guid": "https://www.contestcalendar.com/?g=00tq7us0021111",
+      "start_utc": "2026-12-18T01:00:00Z",
+      "end_utc": "2026-12-18T01:30:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-18T01:00:00Z",
+          "end_utc": "2026-12-18T01:30:00Z"
+        }
+      ],
+      "details": {
+        "banner": "NCCC FT4 Sprint: 0100Z-0130Z, Dec 18",
+        "geographic_focus": "North America",
+        "participation": "Worldwide",
+        "mode": "FT4",
+        "bands": "160, 80, 40, 20, 15, 10, 6m",
+        "classes": null,
+        "max_power": [
+          "100 watts"
+        ],
+        "exchange": "4-character grid square",
+        "qso_points": [
+          "1 point per QSO"
+        ],
+        "multipliers": "Each 4-character grid square once per band",
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "December 20, 2026",
+        "e-mail_logs_to": null,
+        "upload_log_at": "https://lotw.arrl.org/",
+        "post_log_summary_at": "https://www.3830scores.com/",
+        "mail_logs_to": null,
+        "find_rules_at": "https://www.ncccsprint.com/ft4ns.html",
+        "bands_list": [
+          "160",
+          "80",
+          "40",
+          "20",
+          "15",
+          "10",
+          "6m"
+        ],
+        "links": {
+          "upload_log_at": "https://lotw.arrl.org/",
+          "post_log_summary_at": "https://www.3830scores.com/",
+          "find_rules_at": "https://www.ncccsprint.com/ft4ns.html"
+        }
+      }
+    },
+    {
+      "title": "Weekly RTTY Test",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hpoyp",
+      "schedule_summary": "0145Z-0215Z, Dec 18",
+      "guid": "https://www.contestcalendar.com/?g=00tq7wv0021115",
+      "start_utc": "2026-12-18T01:45:00Z",
+      "end_utc": "2026-12-18T02:15:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-18T01:45:00Z",
+          "end_utc": "2026-12-18T02:15:00Z"
+        }
+      ],
+      "details": {
+        "banner": "Weekly RTTY Test: 0145Z-0215Z, Dec 18",
+        "geographic_focus": "North America",
+        "participation": "Worldwide",
+        "mode": "RTTY",
+        "bands": "80, 40, 20, 15, 10m",
+        "classes": [
+          "Single-Op (QRP/Low)"
+        ],
+        "max_power": [
+          "LP: 100 watts",
+          "QRP: 5 watts"
+        ],
+        "exchange": "Name + (state/province/country)",
+        "work_stations": "Once per band",
+        "qso_points": [
+          "1 point per QSO"
+        ],
+        "multipliers": "Each callsign once",
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "December 20, 2026",
+        "e-mail_logs_to": null,
+        "post_log_summary_at": "http://www.3830scores.com/",
+        "mail_logs_to": null,
+        "find_rules_at": "https://radiosport.world/wrt.html",
+        "bands_list": [
+          "80",
+          "40",
+          "20",
+          "15",
+          "10m"
+        ],
+        "links": {
+          "post_log_summary_at": "http://www.3830scores.com/",
+          "find_rules_at": "https://radiosport.world/wrt.html"
+        }
+      }
+    },
+    {
+      "title": "QRP Fox Hunt",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003ilu6u",
+      "schedule_summary": "0200Z-0330Z, Dec 18",
+      "guid": "https://www.contestcalendar.com/?g=00tq7xk0021265",
+      "start_utc": "2026-12-18T02:00:00Z",
+      "end_utc": "2026-12-18T03:30:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-18T02:00:00Z",
+          "end_utc": "2026-12-18T03:30:00Z"
+        }
+      ],
+      "details": {
+        "banner": "QRP Fox Hunt: 0200Z-0330Z, Dec 18",
+        "geographic_focus": "United States",
+        "participation": "Worldwide",
+        "mode": "CW",
+        "bands": "80m Only",
+        "classes": [
+          "Single Op (Fox/Hound)"
+        ],
+        "max_power": [
+          "5 watts"
+        ],
+        "exchange": "RST + (state/province/country) + name + power output",
+        "qso_points": [
+          "1 point per QSO"
+        ],
+        "multipliers": null,
+        "score_calculation": "Total score = total QSO points",
+        "submit_logs_by": "0330Z December 19, 2026",
+        "e-mail_logs_to": "(see rules)",
+        "mail_logs_to": null,
+        "find_rules_at": "https://qrpfoxhunt.net/",
+        "bands_list": [
+          "80m Only"
+        ],
+        "links": {
+          "find_rules_at": "https://qrpfoxhunt.net/"
+        }
+      }
+    },
+    {
+      "title": "NCCC Sprint",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hnyos",
+      "schedule_summary": "0230Z-0300Z, Dec 18",
+      "guid": "https://www.contestcalendar.com/?g=00tq7yy0021107",
+      "start_utc": "2026-12-18T02:30:00Z",
+      "end_utc": "2026-12-18T03:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-18T02:30:00Z",
+          "end_utc": "2026-12-18T03:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "NCCC Sprint: 0230Z-0300Z, Dec 18",
+        "geographic_focus": "North America",
+        "participation": "Worldwide",
+        "mode": "CW",
+        "bands": "160, 80, 40, 20, 15m",
+        "classes": null,
+        "max_power": [
+          "100 watts"
+        ],
+        "exchange": "Serial No. + Name + QTH",
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "December 20, 2026",
+        "e-mail_logs_to": null,
+        "post_log_summary_at": "http://www.3830scores.com/",
+        "mail_logs_to": null,
+        "find_rules_at": "https://ncccsprint.com/rules.html",
+        "bands_list": [
+          "160",
+          "80",
+          "40",
+          "20",
+          "15m"
+        ],
+        "links": {
+          "post_log_summary_at": "http://www.3830scores.com/",
+          "find_rules_at": "https://ncccsprint.com/rules.html"
+        }
+      }
+    },
+    {
+      "title": "AGB-Party Contest",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003h4gu5",
+      "schedule_summary": "1600Z-1700Z, Dec 18",
+      "guid": "https://www.contestcalendar.com/?g=00tq90g0021016",
+      "start_utc": "2026-12-18T16:00:00Z",
+      "end_utc": "2026-12-18T17:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-18T16:00:00Z",
+          "end_utc": "2026-12-18T17:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "AGB-Party Contest: 1600Z-1700Z, Dec 18",
+        "status": "Active historically, but unconfirmed",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "mode": "CW, SSB, Digital",
+        "bands": "80, 40m",
+        "classes": [
+          "Single Op All Band (CW/SSB/Mixed)",
+          "Single Op Single Band",
+          "Single Op Digital",
+          "Single Op QRP",
+          "Multi-Op",
+          "SWL"
+        ],
+        "exchange": "AGB Member: RST + QSO No. + Member No.",
+        "work_stations": "Once per mode per 15-minute period (see rules)",
+        "qso_points": [
+          "1 point per QSO with same continent"
+        ],
+        "multipliers": "Each AGB member once",
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "January 15, 2027",
+        "e-mail_logs_to": "eu1eu[at]mail[dot]ru",
+        "mail_logs_to": [
+          "Igor \"Harry\" Getmann, EU1EU",
+          "P.O.Box 143",
+          "Minsk 220005",
+          "BELARUS"
+        ],
+        "find_rules_at": "http://www.ev5agb.com/contest/agb_party.htm",
+        "bands_list": [
+          "80",
+          "40m"
+        ],
+        "links": {
+          "find_rules_at": "http://www.ev5agb.com/contest/agb_party.htm"
+        }
+      }
+    },
+    {
+      "title": "Russian 160-Meter DX Contest",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003jm1yi",
+      "schedule_summary": "1800Z-2059Z, Dec 18",
+      "guid": "https://www.contestcalendar.com/?g=00tq9600021434",
+      "start_utc": "2026-12-18T18:00:00Z",
+      "end_utc": "2026-12-18T20:59:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-18T18:00:00Z",
+          "end_utc": "2026-12-18T20:59:00Z"
+        }
+      ],
+      "details": {
+        "banner": "Russian 160-Meter DX Contest: 1800Z-2059Z, Dec 18",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "mode": "CW, SSB",
+        "bands": "160m Only",
+        "classes": [
+          "Single Op (CW/SSB/Mixed)(Low/High)",
+          "Multi-Single"
+        ],
+        "exchange": "RS(T) + 4-character grid square",
+        "work_stations": "Once per mode per 30 minute round",
+        "qso_points": [
+          "10 points/QSO plus 1 point per 500 km distance between stations (see rules)"
+        ],
+        "multipliers": [
+          "Each DXCC entity once per mode",
+          "Each Oblast once per mode"
+        ],
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "2359Z January 2, 2027",
+        "e-mail_logs_to": null,
+        "upload_log_at": "https://ua9qcq.ru/submit_log.php",
+        "mail_logs_to": null,
+        "find_rules_at": "https://www.topband.ru/en",
+        "bands_list": [
+          "160m Only"
+        ],
+        "links": {
+          "upload_log_at": "https://ua9qcq.ru/submit_log.php",
+          "find_rules_at": "https://www.topband.ru/en"
+        }
+      }
+    },
+    {
+      "title": "K1USN Slow Speed Test",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003he48p",
+      "schedule_summary": "2000Z-2100Z, Dec 18",
+      "guid": "https://www.contestcalendar.com/?g=00tq9bk0021061",
+      "start_utc": "2026-12-18T20:00:00Z",
+      "end_utc": "2026-12-18T21:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-18T20:00:00Z",
+          "end_utc": "2026-12-18T21:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "K1USN Slow Speed Test: 2000Z-2100Z, Dec 18",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "mode": "CW",
+        "bands": "160, 80, 40, 20, 15, 10m",
+        "classes": [
+          "Single Op (QRP/Low/High)"
+        ],
+        "max_power": [
+          "HP: >100 watts",
+          "LP: 100 watts",
+          "QRP: 5 watts"
+        ],
+        "exchange": [
+          "Maximum 20 wpm",
+          "Name + (state/province/country)"
+        ],
+        "work_stations": "Once per band",
+        "qso_points": [
+          "1 point per QSO (starting with Jan 4 contest)"
+        ],
+        "multipliers": [
+          "Each state/province/country once per band",
+          "W/VE do not count as country mults (starting with Jan 4 contest)"
+        ],
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "2359Z December 20, 2026",
+        "post_log_summary_at": "http://www.3830scores.com",
+        "mail_logs_to": null,
+        "find_rules_at": "http://www.k1usn.com/sst.html",
+        "bands_list": [
+          "160",
+          "80",
+          "40",
+          "20",
+          "15",
+          "10m"
+        ],
+        "links": {
+          "post_log_summary_at": "http://www.3830scores.com",
+          "find_rules_at": "http://www.k1usn.com/sst.html"
         }
       }
     }
