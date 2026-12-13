@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13 17:00:31 UTC",
-  "count": 56,
+  "updated": "2026-12-13 17:30:31 UTC",
+  "count": 57,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -431,6 +431,16 @@
       "callLink": "https://www.qrz.com/db/8Q7HT",
       "qsl": "LoTW",
       "info": "By DL7MDX fm Dhangethi I (MJ63lo); mainly QO-100, but also HF; QSL via DL7MDX"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2027 Mar01",
+      "endDate": "2027 Mar31",
+      "entity": "Maldives",
+      "callsign": "8Q7EP",
+      "callLink": "https://www.qrz.com/db/8Q7EP",
+      "qsl": "LoTW",
+      "info": "By IV3EPO fm Thulhagiri I (AS-013, (MJ64rh); 40-10m; CW SSB PSK31 FT8; QSL via IV3EPO Buro; operation to continue until Oct 10"
     },
     {
       "month": "Upcoming",
