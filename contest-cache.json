@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-12T23:30:28Z",
-  "feed_last_build_utc": "2026-12-12T00:00:00Z",
+  "generated_at_utc": "2026-12-13T00:00:30Z",
+  "feed_last_build_utc": "2026-12-13T00:00:00Z",
   "source": "https://www.contestcalendar.com/calendar.rss",
-  "count": 36,
+  "count": 39,
   "contests": [
     {
       "title": "ARRL 10-Meter Contest",
@@ -1870,6 +1870,166 @@
         "links": {
           "post_log_summary_at": "http://www.3830scores.com",
           "find_rules_at": "http://www.k1usn.com/sst.html"
+        }
+      }
+    },
+    {
+      "title": "Feld Hell Sprint",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003h0lxw",
+      "schedule_summary": "0000Z-2359Z, Dec 19",
+      "guid": "https://www.contestcalendar.com/?g=00tq9mo0020998",
+      "start_utc": "2026-12-19T00:00:00Z",
+      "end_utc": "2026-12-19T23:59:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-19T00:00:00Z",
+          "end_utc": "2026-12-19T23:59:00Z"
+        }
+      ],
+      "details": {
+        "banner": "Feld Hell Sprint: 0000Z-2359Z, Dec 19",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "mode": "Feld Hell",
+        "bands": "160, 80, 40, 20, 15, 10, 6m",
+        "classes": null,
+        "max_power": [
+          "Standard: 100 watts",
+          "QRP: 5 watts"
+        ],
+        "exchange": "(see rules)",
+        "work_stations": "Once per band",
+        "qso_points": [
+          "(see rules)",
+          "Bonus Points: (see rules)"
+        ],
+        "multipliers": "(see rules)",
+        "score_calculation": "(see rules)",
+        "submit_logs_by": "December 23, 2026",
+        "upload_log_at": "https://sites.google.com/site/feldhellclub/",
+        "mail_logs_to": null,
+        "find_rules_at": "https://sites.google.com/site/feldhellclub/Home/contests/sprints/Happy-Birthday-Rudolph-Sprint",
+        "bands_list": [
+          "160",
+          "80",
+          "40",
+          "20",
+          "15",
+          "10",
+          "6m"
+        ],
+        "links": {
+          "upload_log_at": "https://sites.google.com/site/feldhellclub/",
+          "find_rules_at": "https://sites.google.com/site/feldhellclub/Home/contests/sprints/Happy-Birthday-Rudolph-Sprint"
+        }
+      }
+    },
+    {
+      "title": "OK DX RTTY Contest",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003h6tj0",
+      "schedule_summary": "0000Z-2400Z, Dec 19",
+      "guid": "https://www.contestcalendar.com/?g=00tq9mo0021027",
+      "start_utc": "2026-12-19T00:00:00Z",
+      "end_utc": "2026-12-20T00:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-19T00:00:00Z",
+          "end_utc": "2026-12-20T00:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "OK DX RTTY Contest: 0000Z-2400Z, Dec 19",
+        "status": "Active historically, but unconfirmed",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "mode": "RTTY",
+        "bands": "80, 40, 20, 15, 10m",
+        "classes": [
+          "Single Op All Band (Low/High)",
+          "Single Op Single Band",
+          "Multi-Op",
+          "SWL"
+        ],
+        "max_operating_hours": "24 hours",
+        "max_power": [
+          "HP: >100 watts"
+        ],
+        "exchange": "RST + CQ Zone",
+        "qso_points": [
+          "10-20m: 1 point same continent, 2 points different continent"
+        ],
+        "multipliers": "DXCC Countries, once per band",
+        "score_calculation": "Total score = total QSO points x (DXCC mults + OK mults)",
+        "submit_logs_by": "December 26, 2026",
+        "upload_log_at": "http://okrtty.crk.cz/index.php?page=send-log",
+        "mail_logs_to": null,
+        "find_rules_at": "http://okrtty.crk.cz/index.php?page=english",
+        "bands_list": [
+          "80",
+          "40",
+          "20",
+          "15",
+          "10m"
+        ],
+        "links": {
+          "upload_log_at": "http://okrtty.crk.cz/index.php?page=send-log",
+          "find_rules_at": "http://okrtty.crk.cz/index.php?page=english"
+        }
+      }
+    },
+    {
+      "title": "9A DX Contest",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003h5j8e",
+      "schedule_summary": "1400Z, Dec 19 to 1400Z, Dec 20",
+      "guid": "https://www.contestcalendar.com/?g=00tqapk0021021",
+      "start_utc": "2026-12-19T14:00:00Z",
+      "end_utc": "2026-12-20T14:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-19T14:00:00Z",
+          "end_utc": "2026-12-20T14:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "9A DX Contest: 1400Z, Dec 19 to 1400Z, Dec 20",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "mode": "CW, SSB",
+        "bands": "160, 80, 40, 20, 15, 10m",
+        "classes": [
+          "Single Op All Band (CW/SSB/Mixed)(Low/High)",
+          "Single Op All Band Mixed QRP",
+          "Single Op Single Band",
+          "Single Op Two Bands",
+          "Single Op Overlay: Youth",
+          "Multi-Single"
+        ],
+        "max_operating_hours": "24 hours",
+        "max_power": [
+          "HP: 100 or more watts"
+        ],
+        "exchange": "9A: RS(T) + county",
+        "qso_points": [
+          "(see rules)"
+        ],
+        "multipliers": "Each ITU zone once per band per mode",
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "December 28, 2026",
+        "upload_log_at": "https://9adx-contest.com/submit_log.php",
+        "mail_logs_to": null,
+        "find_rules_at": "http://9adx-contest.com/",
+        "note": "See rules for 1 hour log submittal requirement for category winners",
+        "bands_list": [
+          "160",
+          "80",
+          "40",
+          "20",
+          "15",
+          "10m"
+        ],
+        "links": {
+          "upload_log_at": "https://9adx-contest.com/submit_log.php",
+          "find_rules_at": "http://9adx-contest.com/"
         }
       }
     }
