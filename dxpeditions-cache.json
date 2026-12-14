@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14 17:00:28 UTC",
-  "count": 57,
+  "updated": "2026-12-14 17:30:28 UTC",
+  "count": 59,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -225,6 +225,16 @@
     {
       "month": "Upcoming",
       "startDate": "2027 Jan07",
+      "endDate": "2027 Jan10",
+      "entity": "Palau",
+      "callsign": "JD1",
+      "callLink": "",
+      "qsl": "LoTW",
+      "info": "By JI1IZS as JD1/JI1IZS fm Chichijima (IOTA AS-031); 40-15m; CW SSB FT8; POTA and WWFF activations; QSL via Club Log OQRS"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2027 Jan07",
       "endDate": "2027 Jan14",
       "entity": "Palau",
       "callsign": "T8",
@@ -271,6 +281,16 @@
       "callLink": "",
       "qsl": "LoTW",
       "info": "By LU2DUR fm East Falkland; 40 20 15 10m, peraps 80m; SSB, some FT8; QSL via Club Log OQRS"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2027 Jan10",
+      "endDate": "2027 Mar03",
+      "entity": "Kenya",
+      "callsign": "5Z4",
+      "callLink": "",
+      "qsl": "LoTW",
+      "info": "By OZ6ABL as 5Z4/OZ6ABL fm Watamu (LI06ap); 80-10m; mainly FT8 FT4, some CW SSB; holiday style operation; QSL via OZ6ABL Buro"
     },
     {
       "month": "Upcoming",
