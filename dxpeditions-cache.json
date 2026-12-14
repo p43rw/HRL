@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14 17:30:28 UTC",
-  "count": 59,
+  "updated": "2026-12-14 18:00:28 UTC",
+  "count": 60,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -228,7 +228,7 @@
       "endDate": "2027 Jan10",
       "entity": "Palau",
       "callsign": "JD1",
-      "callLink": "",
+      "callLink": "https://www.qrz.com/db/JI1IZS?aliasFrom=JD1/JI1IZS",
       "qsl": "LoTW",
       "info": "By JI1IZS as JD1/JI1IZS fm Chichijima (IOTA AS-031); 40-15m; CW SSB FT8; POTA and WWFF activations; QSL via Club Log OQRS"
     },
@@ -260,7 +260,7 @@
       "callsign": "VU4DX",
       "callLink": "",
       "qsl": "LoTW",
-      "info": "By VU2RS VU24DX VU3DXA VU25EE VU3OPD VU27AR VU2UIC VU2TAH fm Port Blair (IOTA AS-001); 160-6m; CW SSB FT8; 3 HF stations + 1 dedicated 6m station; QSL via VU2RS"
+      "info": "By VU2RS VU24DX VU3DXA VU25EE VU3OPD VU27AR VU2UIC VU2TAH fm Port Blair (IOTA AS-001); 160-6m; CW SSB FT8; 3 HF stations + 1 dedicated 6m station; QSL via I8KHC"
     },
     {
       "month": "Upcoming",
@@ -288,7 +288,7 @@
       "endDate": "2027 Mar03",
       "entity": "Kenya",
       "callsign": "5Z4",
-      "callLink": "",
+      "callLink": "https://www.qrz.com/db/5Z4/OZ6ABL",
       "qsl": "LoTW",
       "info": "By OZ6ABL as 5Z4/OZ6ABL fm Watamu (LI06ap); 80-10m; mainly FT8 FT4, some CW SSB; holiday style operation; QSL via OZ6ABL Buro"
     },
@@ -471,6 +471,16 @@
       "callLink": "https://www.qrz.com/db/3A/WE9G",
       "qsl": "LoTW",
       "info": "By WE9G as 3A/WE9G; 80-6m; FT8 FT4, some SSB CW; vertical, EFHW; QSL via Club Log OQRS or WE9G (B/d)"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2027 Mar06",
+      "endDate": "2027 Mar14",
+      "entity": "Cayman Is",
+      "callsign": "ZF2CI",
+      "callLink": "https://www.qrz.com/db/ZF2CI",
+      "qsl": "KI4SPO",
+      "info": "By KI4SPO fm Grand Cayman (EK99jh); HF; POTA activations"
     },
     {
       "month": "Upcoming",
