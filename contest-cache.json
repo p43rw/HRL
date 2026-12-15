@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-15T03:30:26Z",
+  "generated_at_utc": "2026-12-15T04:00:25Z",
   "feed_last_build_utc": "2026-12-15T00:00:00Z",
   "source": "https://www.contestcalendar.com/calendar.rss",
   "count": 33,
@@ -1080,7 +1080,7 @@
       ],
       "details": {
         "banner": "AGB-Party Contest: 1600Z-1700Z, Dec 18",
-        "status": "Active historically, but unconfirmed",
+        "status": "Active, but no recent results",
         "geographic_focus": "Worldwide",
         "participation": "Worldwide",
         "mode": "CW, SSB, Digital",
@@ -1289,7 +1289,6 @@
       ],
       "details": {
         "banner": "OK DX RTTY Contest: 0000Z-2400Z, Dec 19",
-        "status": "Active historically, but unconfirmed",
         "geographic_focus": "Worldwide",
         "participation": "Worldwide",
         "mode": "RTTY",
