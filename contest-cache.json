@@ -1,163 +1,9 @@
 {
-  "generated_at_utc": "2026-12-15T23:30:26Z",
-  "feed_last_build_utc": "2026-12-15T00:00:00Z",
+  "generated_at_utc": "2026-12-16T00:00:26Z",
+  "feed_last_build_utc": "2026-12-16T00:00:00Z",
   "source": "https://www.contestcalendar.com/calendar.rss",
   "count": 33,
   "contests": [
-    {
-      "title": "Worldwide Sideband Activity Contest",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003him9s",
-      "schedule_summary": "0100Z-0159Z, Dec 15",
-      "guid": "https://www.contestcalendar.com/?g=00tq2as0021082",
-      "start_utc": "2026-12-15T01:00:00Z",
-      "end_utc": "2026-12-15T01:59:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-15T01:00:00Z",
-          "end_utc": "2026-12-15T01:59:00Z"
-        }
-      ],
-      "details": {
-        "banner": "Worldwide Sideband Activity Contest: 0100Z-0159Z, Dec 15",
-        "geographic_focus": "Worldwide",
-        "participation": "Worldwide",
-        "mode": "SSB",
-        "bands": "160, 80, 40, 20, 15, 10, 6m",
-        "classes": [
-          "Single Op (QRP/Low/High)",
-          "Overlay: Youth (26 years old or younger)",
-          "Youth YL (female 26 years old or younger)",
-          "YL (female older than 26 years"
-        ],
-        "max_power": [
-          "HP: 1500 watts"
-        ],
-        "exchange": "RS + age group (OM, YL, Youth YL or Youth)",
-        "work_stations": "Once per band",
-        "qso_points": [
-          "1 point per QSO with OM"
-        ],
-        "multipliers": "Each DXCC once per band",
-        "score_calculation": "Total score = total QSO points x total mults",
-        "submit_logs_by": "0159Z December 16, 2026",
-        "e-mail_logs_to": null,
-        "upload_log_at": "https://logs.wwsac.com/",
-        "mail_logs_to": null,
-        "find_rules_at": "https://wwsac.com/rules.html",
-        "bands_list": [
-          "160",
-          "80",
-          "40",
-          "20",
-          "15",
-          "10",
-          "6m"
-        ],
-        "links": {
-          "upload_log_at": "https://logs.wwsac.com/",
-          "find_rules_at": "https://wwsac.com/rules.html"
-        }
-      }
-    },
-    {
-      "title": "ICWC Medium Speed Test",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hgov4",
-      "schedule_summary": "0300Z-0400Z, Dec 15",
-      "guid": "https://www.contestcalendar.com/?g=00tq2gc0021073",
-      "start_utc": "2026-12-15T03:00:00Z",
-      "end_utc": "2026-12-15T04:00:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-15T03:00:00Z",
-          "end_utc": "2026-12-15T04:00:00Z"
-        }
-      ],
-      "details": {
-        "banner": "ICWC Medium Speed Test: 0300Z-0400Z, Dec 15",
-        "geographic_focus": "Worldwide",
-        "participation": "Worldwide",
-        "mode": "CW",
-        "bands": "160, 80, 40, 20, 15, 10m",
-        "classes": [
-          "Single Op (QRP/Low/High)"
-        ],
-        "max_power": [
-          "HP: >100 watts",
-          "LP: 100 watts",
-          "QRP: 5 watts"
-        ],
-        "exchange": "Name + QSO No.",
-        "work_stations": "Once per band",
-        "qso_points": [
-          "1 point per QSO"
-        ],
-        "multipliers": "Each call once",
-        "score_calculation": "Total score = total QSO points x total mults",
-        "submit_logs_by": "0400Z December 17, 2026",
-        "post_log_summary_at": "http://www.3830scores.com",
-        "mail_logs_to": null,
-        "find_rules_at": "https://internationalcwcouncil.org/mst-contest/",
-        "bands_list": [
-          "160",
-          "80",
-          "40",
-          "20",
-          "15",
-          "10m"
-        ],
-        "links": {
-          "post_log_summary_at": "http://www.3830scores.com",
-          "find_rules_at": "https://internationalcwcouncil.org/mst-contest/"
-        }
-      }
-    },
-    {
-      "title": "Tuesday's Telegraphy Contest",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hqjus",
-      "schedule_summary": "1930Z-2030Z, Dec 15",
-      "guid": "https://www.contestcalendar.com/?g=00tq3q60021119",
-      "start_utc": "2026-12-15T19:30:00Z",
-      "end_utc": "2026-12-15T20:30:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-15T19:30:00Z",
-          "end_utc": "2026-12-15T20:30:00Z"
-        }
-      ],
-      "details": {
-        "banner": "Tuesday's Telegraphy Contest: 1930Z-2030Z, Dec 15",
-        "geographic_focus": "Worldwide",
-        "participation": "Worldwide",
-        "mode": "CW",
-        "bands": "80, 40m",
-        "classes": [
-          "Single-Op All Band (High/Low/QRP)",
-          "Single-Op Single Band (High/Low/QRP)"
-        ],
-        "max_power": [
-          "HP: >100 watts"
-        ],
-        "exchange": "RST + Serial No.",
-        "work_stations": "Once per band per 15 minute period",
-        "qso_points": [
-          "1 point per QSO"
-        ],
-        "score_calculation": "Total score = total QSO points",
-        "submit_logs_by": "2030Z December 16, 2026",
-        "e-mail_logs_to": null,
-        "upload_log_at": "https://spcwc.pl/upload",
-        "mail_logs_to": null,
-        "find_rules_at": "https://spcwc.pl/ttc/rules/en",
-        "bands_list": [
-          "80",
-          "40m"
-        ],
-        "links": {
-          "upload_log_at": "https://spcwc.pl/upload",
-          "find_rules_at": "https://spcwc.pl/ttc/rules/en"
-        }
-      }
-    },
     {
       "title": "NAQCC CW Sprint",
       "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003h11ba",
@@ -1696,6 +1542,160 @@
         "links": {
           "post_log_summary_at": "http://www.3830scores.com",
           "find_rules_at": "https://internationalcwcouncil.org/mst-contest/"
+        }
+      }
+    },
+    {
+      "title": "Worldwide Sideband Activity Contest",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hitzk",
+      "schedule_summary": "0100Z-0159Z, Dec 22",
+      "guid": "https://www.contestcalendar.com/?g=00tqf9g0021083",
+      "start_utc": "2026-12-22T01:00:00Z",
+      "end_utc": "2026-12-22T01:59:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-22T01:00:00Z",
+          "end_utc": "2026-12-22T01:59:00Z"
+        }
+      ],
+      "details": {
+        "banner": "Worldwide Sideband Activity Contest: 0100Z-0159Z, Dec 22",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "mode": "SSB",
+        "bands": "160, 80, 40, 20, 15, 10, 6m",
+        "classes": [
+          "Single Op (QRP/Low/High)",
+          "Overlay: Youth (26 years old or younger)",
+          "Youth YL (female 26 years old or younger)",
+          "YL (female older than 26 years"
+        ],
+        "max_power": [
+          "HP: 1500 watts"
+        ],
+        "exchange": "RS + age group (OM, YL, Youth YL or Youth)",
+        "work_stations": "Once per band",
+        "qso_points": [
+          "1 point per QSO with OM"
+        ],
+        "multipliers": "Each DXCC once per band",
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "0159Z December 23, 2026",
+        "e-mail_logs_to": null,
+        "upload_log_at": "https://logs.wwsac.com/",
+        "mail_logs_to": null,
+        "find_rules_at": "https://wwsac.com/rules.html",
+        "bands_list": [
+          "160",
+          "80",
+          "40",
+          "20",
+          "15",
+          "10",
+          "6m"
+        ],
+        "links": {
+          "upload_log_at": "https://logs.wwsac.com/",
+          "find_rules_at": "https://wwsac.com/rules.html"
+        }
+      }
+    },
+    {
+      "title": "ICWC Medium Speed Test",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hgwkw",
+      "schedule_summary": "0300Z-0400Z, Dec 22",
+      "guid": "https://www.contestcalendar.com/?g=00tqff00021074",
+      "start_utc": "2026-12-22T03:00:00Z",
+      "end_utc": "2026-12-22T04:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-22T03:00:00Z",
+          "end_utc": "2026-12-22T04:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "ICWC Medium Speed Test: 0300Z-0400Z, Dec 22",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "mode": "CW",
+        "bands": "160, 80, 40, 20, 15, 10m",
+        "classes": [
+          "Single Op (QRP/Low/High)"
+        ],
+        "max_power": [
+          "HP: >100 watts",
+          "LP: 100 watts",
+          "QRP: 5 watts"
+        ],
+        "exchange": "Name + QSO No.",
+        "work_stations": "Once per band",
+        "qso_points": [
+          "1 point per QSO"
+        ],
+        "multipliers": "Each call once",
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "0400Z December 24, 2026",
+        "post_log_summary_at": "http://www.3830scores.com",
+        "mail_logs_to": null,
+        "find_rules_at": "https://internationalcwcouncil.org/mst-contest/",
+        "bands_list": [
+          "160",
+          "80",
+          "40",
+          "20",
+          "15",
+          "10m"
+        ],
+        "links": {
+          "post_log_summary_at": "http://www.3830scores.com",
+          "find_rules_at": "https://internationalcwcouncil.org/mst-contest/"
+        }
+      }
+    },
+    {
+      "title": "Tuesday's Telegraphy Contest",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hqrkk",
+      "schedule_summary": "1930Z-2030Z, Dec 22",
+      "guid": "https://www.contestcalendar.com/?g=00tqgou0021120",
+      "start_utc": "2026-12-22T19:30:00Z",
+      "end_utc": "2026-12-22T20:30:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-22T19:30:00Z",
+          "end_utc": "2026-12-22T20:30:00Z"
+        }
+      ],
+      "details": {
+        "banner": "Tuesday's Telegraphy Contest: 1930Z-2030Z, Dec 22",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "mode": "CW",
+        "bands": "80, 40m",
+        "classes": [
+          "Single-Op All Band (High/Low/QRP)",
+          "Single-Op Single Band (High/Low/QRP)"
+        ],
+        "max_power": [
+          "HP: >100 watts"
+        ],
+        "exchange": "RST + Serial No.",
+        "work_stations": "Once per band per 15 minute period",
+        "qso_points": [
+          "1 point per QSO"
+        ],
+        "score_calculation": "Total score = total QSO points",
+        "submit_logs_by": "2030Z December 23, 2026",
+        "e-mail_logs_to": null,
+        "upload_log_at": "https://spcwc.pl/upload",
+        "mail_logs_to": null,
+        "find_rules_at": "https://spcwc.pl/ttc/rules/en",
+        "bands_list": [
+          "80",
+          "40m"
+        ],
+        "links": {
+          "upload_log_at": "https://spcwc.pl/upload",
+          "find_rules_at": "https://spcwc.pl/ttc/rules/en"
         }
       }
     }
