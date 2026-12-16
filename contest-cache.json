@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-16T03:00:26Z",
+  "generated_at_utc": "2026-12-16T03:30:26Z",
   "feed_last_build_utc": "2026-12-16T00:00:00Z",
   "source": "https://www.contestcalendar.com/calendar.rss",
   "count": 33,
@@ -1212,7 +1212,7 @@
         "submit_logs_by": "December 28, 2026",
         "upload_log_at": "https://9adx-contest.com/submit_log.php",
         "mail_logs_to": null,
-        "find_rules_at": "http://9adx-contest.com/",
+        "find_rules_at": "https://9adx-contest.com/",
         "note": "See rules for 1 hour log submittal requirement for category winners",
         "bands_list": [
           "160",
@@ -1224,7 +1224,7 @@
         ],
         "links": {
           "upload_log_at": "https://9adx-contest.com/submit_log.php",
-          "find_rules_at": "http://9adx-contest.com/"
+          "find_rules_at": "https://9adx-contest.com/"
         }
       }
     },
