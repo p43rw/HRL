@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T23:00:25Z",
+  "generated_at_utc": "2026-12-17T23:30:25Z",
   "feed_last_build_utc": "2026-12-17T00:00:00Z",
   "source": "https://www.contestcalendar.com/calendar.rss",
   "count": 32,
@@ -751,11 +751,10 @@
         ],
         "multipliers": "Each ITU zone once per band per mode",
         "score_calculation": "Total score = total QSO points x total mults",
-        "submit_logs_by": "December 28, 2026",
+        "submit_logs_by": "1359Z December 22, 2026",
         "upload_log_at": "https://9adx-contest.com/submit_log.php",
         "mail_logs_to": null,
         "find_rules_at": "https://9adx-contest.com/",
-        "note": "See rules for 1 hour log submittal requirement for category winners",
         "bands_list": [
           "160",
           "80",
