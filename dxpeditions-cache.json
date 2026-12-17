@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17 16:00:26 UTC",
-  "count": 59,
+  "updated": "2026-12-17 16:30:26 UTC",
+  "count": 61,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -111,6 +111,16 @@
       "callLink": "http://www.dxwatch.com/dxsd1.php?f=0&t=dx&c=TBA",
       "qsl": "OE3GEA (B/d)",
       "info": "By OE3GEA as TBA; HF; CW; 100w; dipole"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2026 Dec17",
+      "endDate": "2027 Dec31",
+      "entity": "Panama",
+      "callsign": "HP1EU",
+      "callLink": "https://www.qrz.com/db/HP1EU",
+      "qsl": "LoTW",
+      "info": "By VA2EU fm FJ09fa; HF, check 1819.5, 3519.5 and 7019.5; QSL via VA2EU direct; operation to continue until Apr 2027"
     },
     {
       "month": "Upcoming",
@@ -531,6 +541,16 @@
       "callLink": "https://www.qrz.com/db/FO/WE9G",
       "qsl": "LoTW",
       "info": "By WE9G as FO/WE9G fm Mangareva I (IOTA OC-063); 80-6m; FT8 FT4, some SSB CW; QSL via Club Log OQRS"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2027 May22",
+      "endDate": "2027 Jun05",
+      "entity": "Bolivia",
+      "callsign": "CP7DX",
+      "callLink": "https://www.qrz.com/db/CP7DX",
+      "qsl": "LoTW",
+      "info": "By 8 ops fm Bermejo (FG77tg); HF; QSL via Club Log OQRS or LU1FM"
     },
     {
       "month": "Upcoming",
