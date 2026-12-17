@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17 05:00:25 UTC",
-  "count": 60,
+  "updated": "2026-12-17 05:30:26 UTC",
+  "count": 59,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -74,16 +74,6 @@
     },
     {
       "month": "Upcoming",
-      "startDate": "2026 Dec10",
-      "endDate": "2026 Dec16",
-      "entity": "Nauru",
-      "callsign": "C21GD",
-      "callLink": "https://www.qrz.com/db/C21GD",
-      "qsl": "LoTW",
-      "info": "By M1GDA fm RI39ll; 40-6m; 50-100; CW SSB FT8 FT4; holiday style operation; QSL via Club Log OQRS"
-    },
-    {
-      "month": "Upcoming",
       "startDate": "2026 Dec12",
       "endDate": "2027 Jan02",
       "entity": "Falkland Is",
@@ -118,7 +108,7 @@
       "endDate": "2026 Dec26",
       "entity": "Sri Lanka",
       "callsign": "4S6",
-      "callLink": "",
+      "callLink": "http://www.dxwatch.com/dxsd1.php?f=0&t=dx&c=TBA",
       "qsl": "OE3GEA (B/d)",
       "info": "By OE3GEA as TBA; HF; CW; 100w; dipole"
     },
