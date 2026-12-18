@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18 18:00:25 UTC",
-  "count": 61,
+  "updated": "2026-12-18 18:30:24 UTC",
+  "count": 63,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -194,6 +194,16 @@
     },
     {
       "month": "Upcoming",
+      "startDate": "2027 Jan04",
+      "endDate": "2027 Jan15",
+      "entity": "Senegal",
+      "callsign": "6W1RD",
+      "callLink": "https://www.qrz.com/db/6W1RD/",
+      "qsl": "EA7FTR",
+      "info": "By F4GJE fm Dakar; 80-6m; SSB FT8 FT4"
+    },
+    {
+      "month": "Upcoming",
       "startDate": "2027 Jan06",
       "endDate": "2027 Jan31",
       "entity": "Minami Torishima",
@@ -271,6 +281,16 @@
       "callLink": "",
       "qsl": "LoTW",
       "info": "By LU2DUR fm East Falkland; 40 20 15 10m, peraps 80m; SSB, some FT8; QSL via Club Log OQRS"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2027 Jan10",
+      "endDate": "2027 Feb20",
+      "entity": "French Guiana",
+      "callsign": "TO2FY",
+      "callLink": "https://www.qrz.com/db/TO2FY/",
+      "qsl": "LoTW",
+      "info": "By F4GPK fm the Kouru Space Center; HF; SSB; also using FY/F4GPK"
     },
     {
       "month": "Upcoming",
