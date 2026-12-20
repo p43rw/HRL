@@ -2,12 +2,12 @@
 <solar>
 	<solardata>
 		<source url="http://www.hamqsl.com/solar.html">N0NBH</source>
-		<updated> 20 Dec 2026 1959 GMT</updated>
+		<updated> 20 Dec 2026 2029 GMT</updated>
 		<solarflux>84</solarflux>
 		<aindex> 5</aindex>
 		<kindex> 1</kindex>
 		<kindexnt>No Report</kindexnt>
-		<xray>B1.0</xray>
+		<xray>A9.2</xray>
 		<sunspots>35</sunspots>
 		<heliumline> 94.1</heliumline>
 		<protonflux>13</protonflux>
