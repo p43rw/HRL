@@ -1,112 +1,9 @@
 {
-  "generated_at_utc": "2026-12-19T23:30:21Z",
-  "feed_last_build_utc": "2026-12-19T00:00:00Z",
+  "generated_at_utc": "2026-12-20T00:00:21Z",
+  "feed_last_build_utc": "2026-12-20T00:00:00Z",
   "source": "https://www.contestcalendar.com/calendar.rss",
-  "count": 26,
+  "count": 27,
   "contests": [
-    {
-      "title": "Feld Hell Sprint",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003h0lxw",
-      "schedule_summary": "0000Z-2359Z, Dec 19",
-      "guid": "https://www.contestcalendar.com/?g=00tq9mo0020998",
-      "start_utc": "2026-12-19T00:00:00Z",
-      "end_utc": "2026-12-19T23:59:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-19T00:00:00Z",
-          "end_utc": "2026-12-19T23:59:00Z"
-        }
-      ],
-      "details": {
-        "banner": "Feld Hell Sprint: 0000Z-2359Z, Dec 19",
-        "geographic_focus": "Worldwide",
-        "participation": "Worldwide",
-        "mode": "Feld Hell",
-        "bands": "160, 80, 40, 20, 15, 10, 6m",
-        "classes": null,
-        "max_power": [
-          "Standard: 100 watts",
-          "QRP: 5 watts"
-        ],
-        "exchange": "(see rules)",
-        "work_stations": "Once per band",
-        "qso_points": [
-          "(see rules)",
-          "Bonus Points: (see rules)"
-        ],
-        "multipliers": "(see rules)",
-        "score_calculation": "(see rules)",
-        "submit_logs_by": "December 23, 2026",
-        "upload_log_at": "https://sites.google.com/site/feldhellclub/",
-        "mail_logs_to": null,
-        "find_rules_at": "https://sites.google.com/site/feldhellclub/Home/contests/sprints/Happy-Birthday-Rudolph-Sprint",
-        "bands_list": [
-          "160",
-          "80",
-          "40",
-          "20",
-          "15",
-          "10",
-          "6m"
-        ],
-        "links": {
-          "upload_log_at": "https://sites.google.com/site/feldhellclub/",
-          "find_rules_at": "https://sites.google.com/site/feldhellclub/Home/contests/sprints/Happy-Birthday-Rudolph-Sprint"
-        }
-      }
-    },
-    {
-      "title": "OK DX RTTY Contest",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003h6tj0",
-      "schedule_summary": "0000Z-2400Z, Dec 19",
-      "guid": "https://www.contestcalendar.com/?g=00tq9mo0021027",
-      "start_utc": "2026-12-19T00:00:00Z",
-      "end_utc": "2026-12-20T00:00:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-19T00:00:00Z",
-          "end_utc": "2026-12-20T00:00:00Z"
-        }
-      ],
-      "details": {
-        "banner": "OK DX RTTY Contest: 0000Z-2400Z, Dec 19",
-        "geographic_focus": "Worldwide",
-        "participation": "Worldwide",
-        "mode": "RTTY",
-        "bands": "80, 40, 20, 15, 10m",
-        "classes": [
-          "Single Op All Band (Low/High)",
-          "Single Op Single Band",
-          "Multi-Op",
-          "SWL"
-        ],
-        "max_operating_hours": "24 hours",
-        "max_power": [
-          "HP: >100 watts"
-        ],
-        "exchange": "RST + CQ Zone",
-        "qso_points": [
-          "10-20m: 1 point same continent, 2 points different continent"
-        ],
-        "multipliers": "DXCC Countries, once per band",
-        "score_calculation": "Total score = total QSO points x (DXCC mults + OK mults)",
-        "submit_logs_by": "December 26, 2026",
-        "upload_log_at": "http://okrtty.crk.cz/index.php?page=send-log",
-        "mail_logs_to": null,
-        "find_rules_at": "http://okrtty.crk.cz/index.php?page=english",
-        "bands_list": [
-          "80",
-          "40",
-          "20",
-          "15",
-          "10m"
-        ],
-        "links": {
-          "upload_log_at": "http://okrtty.crk.cz/index.php?page=send-log",
-          "find_rules_at": "http://okrtty.crk.cz/index.php?page=english"
-        }
-      }
-    },
     {
       "title": "9A DX Contest",
       "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003h5j8e",
@@ -1358,6 +1255,174 @@
         "links": {
           "post_log_summary_at": "http://www.3830scores.com",
           "find_rules_at": "http://www.k1usn.com/sst.html"
+        }
+      }
+    },
+    {
+      "title": "DARC Christmas Contest",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003h5qya",
+      "schedule_summary": "0830Z-1059Z, Dec 26",
+      "guid": "https://www.contestcalendar.com/?g=00tqn8y0021022",
+      "start_utc": "2026-12-26T08:30:00Z",
+      "end_utc": "2026-12-26T10:59:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-26T08:30:00Z",
+          "end_utc": "2026-12-26T10:59:00Z"
+        }
+      ],
+      "details": {
+        "banner": "DARC Christmas Contest: 0830Z-1059Z, Dec 26",
+        "status": "Active historically, but unconfirmed",
+        "geographic_focus": "Germany",
+        "participation": "Worldwide",
+        "mode": "CW, SSB",
+        "bands": "80, 40m",
+        "classes": [
+          "Single Op (CW/SSB/Mixed) (Low/High)"
+        ],
+        "max_operating_hours": "2.5 hours",
+        "max_power": [
+          "HP: >100W",
+          "LP: <=100W"
+        ],
+        "exchange": [
+          "DL: RS(T) + DOK (or \"NM\" if not a DARC member)",
+          "non-DL: RS(T) + QSO No."
+        ],
+        "qsy_rule": "CQing station must QSY after QSO",
+        "work_stations": "Once per band",
+        "qso_points": [
+          "1 point per QSO"
+        ],
+        "multipliers": [
+          "DOK, once per band",
+          "Prefixes, once per band"
+        ],
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "January 2, 2027",
+        "e-mail_logs_to": null,
+        "upload_log_at": "https://dxhf2.darc.de/~xmaslog/upload.cgi?form=referat⟨=en",
+        "mail_logs_to": null,
+        "find_rules_at": "https://www.darc.de/der-club/referate/conteste/weihnachtswettbewerb/en/",
+        "bands_list": [
+          "80",
+          "40m"
+        ],
+        "links": {
+          "upload_log_at": "https://dxhf2.darc.de/~xmaslog/upload.cgi?form=referat&lang=en",
+          "find_rules_at": "https://www.darc.de/der-club/referate/conteste/weihnachtswettbewerb/en/"
+        }
+      }
+    },
+    {
+      "title": "Stew Perry Topband Challenge",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003h7oe7",
+      "schedule_summary": "1500Z, Dec 26 to 1500Z, Dec 27",
+      "guid": "https://www.contestcalendar.com/?g=00tqnr00021031",
+      "start_utc": "2026-12-26T15:00:00Z",
+      "end_utc": "2026-12-27T15:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-26T15:00:00Z",
+          "end_utc": "2026-12-27T15:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "Stew Perry Topband Challenge: 1500Z, Dec 26 to 1500Z, Dec 27",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "awards": "Worldwide",
+        "mode": "CW",
+        "bands": "160m Only",
+        "classes": [
+          "Single Op (QRP/Low/High)",
+          "Multi-Op (QRP/Low/High)"
+        ],
+        "max_operating_hours": "14 hours",
+        "max_power": [
+          "HP: >100 watts"
+        ],
+        "exchange": "4-Character grid square",
+        "qso_points": [
+          "1 point per QSO plus 1 point per 500 km",
+          "multiply QSO points by 2 if low power station",
+          "multiply QSO points by 4 if QRP station"
+        ],
+        "multipliers": null,
+        "score_calculation": "Total score = total QSO points x power multiplier",
+        "submit_logs_by": "January 11, 2027",
+        "e-mail_logs_to": null,
+        "upload_log_at": "http://stew.contesting.com/tbdcsubmitlog.php",
+        "mail_logs_to": [
+          "BARC",
+          "50335 NW Hayward Rd",
+          "Manning, OR 97125",
+          "USA"
+        ],
+        "find_rules_at": "https://www.kkn.net/stew/",
+        "bands_list": [
+          "160m Only"
+        ],
+        "links": {
+          "upload_log_at": "http://stew.contesting.com/tbdcsubmitlog.php",
+          "find_rules_at": "https://www.kkn.net/stew/"
+        }
+      }
+    },
+    {
+      "title": "Original QRP Contest",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003h7191",
+      "schedule_summary": "1500Z, Dec 26 to 1500Z, Dec 27",
+      "guid": "https://www.contestcalendar.com/?g=00tqnr00021028",
+      "start_utc": "2026-12-26T15:00:00Z",
+      "end_utc": "2026-12-27T15:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-26T15:00:00Z",
+          "end_utc": "2026-12-27T15:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "Original QRP Contest: 1500Z, Dec 26 to 1500Z, Dec 27",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "mode": "CW, SSB",
+        "bands": "80, 40, 20m",
+        "classes": [
+          "Single Op (VLP/QRP/MP)(Handmade/Open)"
+        ],
+        "max_operating_hours": "15 hours",
+        "max_power": [
+          "VLP: 1W",
+          "QRP: 5W",
+          "MP: 20W"
+        ],
+        "exchange": "RST + Serial No. + \"/\" + Power category",
+        "qso_points": [
+          "QSO with station who submits log: 4 points",
+          "QSO with station that does not submit log: 1 point",
+          "15% bonus for use of TR/TRX assembled from kit",
+          "30% bonus for use of unique handmade TR/TRX"
+        ],
+        "multipliers": "DXCC Countries: 2 mult points if station submits log, 1 mult point if no log",
+        "score_calculation": "Total score = total QSO points x total mult points",
+        "submit_logs_by": "January 31, 2027",
+        "e-mail_logs_to": "oqrpc[at]qrpcc[dot]de",
+        "mail_logs_to": [
+          "Lutz Gutheil, DM6EE",
+          "Bergstrasse 17",
+          "D-38446 Wolfsburg",
+          "Germany"
+        ],
+        "find_rules_at": "http://www.qrpcc.de/contestrules/oqrpr.html",
+        "bands_list": [
+          "80",
+          "40",
+          "20m"
+        ],
+        "links": {
+          "find_rules_at": "http://www.qrpcc.de/contestrules/oqrpr.html"
         }
       }
     }
