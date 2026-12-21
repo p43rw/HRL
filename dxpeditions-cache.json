@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-21 05:00:22 UTC",
-  "count": 63,
+  "updated": "2026-12-21 05:30:22 UTC",
+  "count": 62,
   "dxpeditions": [
-    {
-      "month": "Upcoming",
-      "startDate": "2026 Oct25",
-      "endDate": "2026 Dec20",
-      "entity": "Madagascar",
-      "callsign": "5R8IC",
-      "callLink": "https://www.qrz.com/db/5R8IC",
-      "qsl": "LoTW",
-      "info": "By F6ICX fm Ste Marie I (IOTA AF-090); HF; mainly CW, some FT8 (f/h) SSB; planned FT8 QRGs: 7056, 10131, 14090, 18095, 21090, 24911 28090"
-    },
     {
       "month": "Upcoming",
       "startDate": "2026 Nov08",
