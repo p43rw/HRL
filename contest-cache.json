@@ -1,274 +1,9 @@
 {
-  "generated_at_utc": "2026-12-21T23:30:23Z",
-  "feed_last_build_utc": "2026-12-21T00:00:00Z",
+  "generated_at_utc": "2026-12-22T00:00:24Z",
+  "feed_last_build_utc": "2026-12-22T00:00:00Z",
   "source": "https://www.contestcalendar.com/calendar.rss",
-  "count": 27,
+  "count": 29,
   "contests": [
-    {
-      "title": "Run for the Bacon QRP Contest",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003h1ohd",
-      "schedule_summary": "2300Z, Dec 20 to 0100Z, Dec 21",
-      "guid": "https://www.contestcalendar.com/?g=00tqd980021003",
-      "start_utc": "2026-12-20T23:00:00Z",
-      "end_utc": "2026-12-21T01:00:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-20T23:00:00Z",
-          "end_utc": "2026-12-21T01:00:00Z"
-        }
-      ],
-      "details": {
-        "banner": "Run for the Bacon QRP Contest: 2300Z, Dec 20 to 0100Z, Dec 21",
-        "geographic_focus": "Worldwide",
-        "participation": "Worldwide",
-        "mode": "CW",
-        "bands": "160, 80, 40, 20, 15, 10m",
-        "classes": [
-          "Single Band",
-          "All Band"
-        ],
-        "max_power": [
-          "5 watts"
-        ],
-        "exchange": "RST + (state/province/country) + (Member No./power)",
-        "work_stations": "Once per band",
-        "qso_points": [
-          "1 point per QSO with non-member"
-        ],
-        "multipliers": [
-          "Each state, province, or country once",
-          "Multiply mults by 2 if >50 members worked"
-        ],
-        "score_calculation": "Total score = total QSO points x total mults",
-        "submit_logs_by": "December 26, 2026",
-        "e-mail_logs_to": null,
-        "upload_log_at": "http://qrpcontest.com/pigrun/autolog.php",
-        "mail_logs_to": null,
-        "find_rules_at": "http://qrpcontest.com/pigrun/",
-        "bands_list": [
-          "160",
-          "80",
-          "40",
-          "20",
-          "15",
-          "10m"
-        ],
-        "links": {
-          "upload_log_at": "http://qrpcontest.com/pigrun/autolog.php",
-          "find_rules_at": "http://qrpcontest.com/pigrun/"
-        }
-      }
-    },
-    {
-      "title": "K1USN Slow Speed Test",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hd9dl",
-      "schedule_summary": "0000Z-0100Z, Dec 21",
-      "guid": "https://www.contestcalendar.com/?g=00tqdc00021057",
-      "start_utc": "2026-12-21T00:00:00Z",
-      "end_utc": "2026-12-21T01:00:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-21T00:00:00Z",
-          "end_utc": "2026-12-21T01:00:00Z"
-        }
-      ],
-      "details": {
-        "banner": "K1USN Slow Speed Test: 0000Z-0100Z, Dec 21",
-        "geographic_focus": "Worldwide",
-        "participation": "Worldwide",
-        "mode": "CW",
-        "bands": "160, 80, 40, 20, 15, 10m",
-        "classes": [
-          "Single Op (QRP/Low/High)"
-        ],
-        "max_power": [
-          "HP: >100 watts",
-          "LP: 100 watts",
-          "QRP: 5 watts"
-        ],
-        "exchange": [
-          "Maximum 20 wpm",
-          "Name + (state/province/country)"
-        ],
-        "work_stations": "Once per band",
-        "qso_points": [
-          "1 point per QSO (starting with Jan 4 contest)"
-        ],
-        "multipliers": [
-          "Each state/province/country once per band",
-          "W/VE do not count as country mults (starting with Jan 4 contest)"
-        ],
-        "score_calculation": "Total score = total QSO points x total mults",
-        "submit_logs_by": "2359Z December 23, 2026",
-        "post_log_summary_at": "http://www.3830scores.com",
-        "mail_logs_to": null,
-        "find_rules_at": "http://www.k1usn.com/sst.html",
-        "bands_list": [
-          "160",
-          "80",
-          "40",
-          "20",
-          "15",
-          "10m"
-        ],
-        "links": {
-          "post_log_summary_at": "http://www.3830scores.com",
-          "find_rules_at": "http://www.k1usn.com/sst.html"
-        }
-      }
-    },
-    {
-      "title": "ICWC Medium Speed Test",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hez4w",
-      "schedule_summary": "1300Z-1400Z, Dec 21",
-      "guid": "https://www.contestcalendar.com/?g=00tqec40021065",
-      "start_utc": "2026-12-21T13:00:00Z",
-      "end_utc": "2026-12-21T14:00:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-21T13:00:00Z",
-          "end_utc": "2026-12-21T14:00:00Z"
-        }
-      ],
-      "details": {
-        "banner": "ICWC Medium Speed Test: 1300Z-1400Z, Dec 21",
-        "geographic_focus": "Worldwide",
-        "participation": "Worldwide",
-        "mode": "CW",
-        "bands": "160, 80, 40, 20, 15, 10m",
-        "classes": [
-          "Single Op (QRP/Low/High)"
-        ],
-        "max_power": [
-          "HP: >100 watts",
-          "LP: 100 watts",
-          "QRP: 5 watts"
-        ],
-        "exchange": "Name + QSO No.",
-        "work_stations": "Once per band",
-        "qso_points": [
-          "1 point per QSO"
-        ],
-        "multipliers": "Each call once",
-        "score_calculation": "Total score = total QSO points x total mults",
-        "submit_logs_by": "0400Z December 24, 2026",
-        "post_log_summary_at": "http://www.3830scores.com",
-        "mail_logs_to": null,
-        "find_rules_at": "https://internationalcwcouncil.org/mst-contest/",
-        "bands_list": [
-          "160",
-          "80",
-          "40",
-          "20",
-          "15",
-          "10m"
-        ],
-        "links": {
-          "post_log_summary_at": "http://www.3830scores.com",
-          "find_rules_at": "https://internationalcwcouncil.org/mst-contest/"
-        }
-      }
-    },
-    {
-      "title": "OK1WC Memorial (MWC)",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hhrez",
-      "schedule_summary": "1630Z-1729Z, Dec 21",
-      "guid": "https://www.contestcalendar.com/?g=00tqelu0021078",
-      "start_utc": "2026-12-21T16:30:00Z",
-      "end_utc": "2026-12-21T17:29:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-21T16:30:00Z",
-          "end_utc": "2026-12-21T17:29:00Z"
-        }
-      ],
-      "details": {
-        "banner": "OK1WC Memorial (MWC): 1630Z-1729Z, Dec 21",
-        "geographic_focus": "Worldwide",
-        "participation": "Worldwide",
-        "mode": "CW",
-        "bands": "80, 40m",
-        "classes": [
-          "Single Op All Band (QRP/Low)",
-          "Single Op Single Band (QRP/Low)"
-        ],
-        "max_power": [
-          "LP: 100 watts"
-        ],
-        "exchange": "RST + Serial No.",
-        "work_stations": "Once per band",
-        "qso_points": [
-          "1 point per QSO"
-        ],
-        "multipliers": "Each last character of worked station call suffix once per band",
-        "score_calculation": "Total score = total QSO points x total mults",
-        "submit_logs_by": "0600Z December 25, 2026",
-        "e-mail_logs_to": null,
-        "upload_log_at": "https://memorial-ok1wc.cz/index.php?page=logs",
-        "mail_logs_to": null,
-        "find_rules_at": "https://memorial-ok1wc.cz/index.php?page=rules2l",
-        "bands_list": [
-          "80",
-          "40m"
-        ],
-        "links": {
-          "upload_log_at": "https://memorial-ok1wc.cz/index.php?page=logs",
-          "find_rules_at": "https://memorial-ok1wc.cz/index.php?page=rules2l"
-        }
-      }
-    },
-    {
-      "title": "ICWC Medium Speed Test",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hfu00",
-      "schedule_summary": "1900Z-2000Z, Dec 21",
-      "guid": "https://www.contestcalendar.com/?g=00tqess0021069",
-      "start_utc": "2026-12-21T19:00:00Z",
-      "end_utc": "2026-12-21T20:00:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-21T19:00:00Z",
-          "end_utc": "2026-12-21T20:00:00Z"
-        }
-      ],
-      "details": {
-        "banner": "ICWC Medium Speed Test: 1900Z-2000Z, Dec 21",
-        "geographic_focus": "Worldwide",
-        "participation": "Worldwide",
-        "mode": "CW",
-        "bands": "160, 80, 40, 20, 15, 10m",
-        "classes": [
-          "Single Op (QRP/Low/High)"
-        ],
-        "max_power": [
-          "HP: >100 watts",
-          "LP: 100 watts",
-          "QRP: 5 watts"
-        ],
-        "exchange": "Name + QSO No.",
-        "work_stations": "Once per band",
-        "qso_points": [
-          "1 point per QSO"
-        ],
-        "multipliers": "Each call once",
-        "score_calculation": "Total score = total QSO points x total mults",
-        "submit_logs_by": "0400Z December 24, 2026",
-        "post_log_summary_at": "http://www.3830scores.com",
-        "mail_logs_to": null,
-        "find_rules_at": "https://internationalcwcouncil.org/mst-contest/",
-        "bands_list": [
-          "160",
-          "80",
-          "40",
-          "20",
-          "15",
-          "10m"
-        ],
-        "links": {
-          "post_log_summary_at": "http://www.3830scores.com",
-          "find_rules_at": "https://internationalcwcouncil.org/mst-contest/"
-        }
-      }
-    },
     {
       "title": "Worldwide Sideband Activity Contest",
       "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hitzk",
@@ -1427,6 +1162,372 @@
         "links": {
           "upload_log_at": "http://ua9qcq.ru/submit_log.php",
           "find_rules_at": "https://raem.srr.ru/rules/"
+        }
+      }
+    },
+    {
+      "title": "K1USN Slow Speed Test",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hdh3d",
+      "schedule_summary": "0000Z-0100Z, Dec 28",
+      "guid": "https://www.contestcalendar.com/?g=00tqqao0021058",
+      "start_utc": "2026-12-28T00:00:00Z",
+      "end_utc": "2026-12-28T01:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-28T00:00:00Z",
+          "end_utc": "2026-12-28T01:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "K1USN Slow Speed Test: 0000Z-0100Z, Dec 28",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "mode": "CW",
+        "bands": "160, 80, 40, 20, 15, 10m",
+        "classes": [
+          "Single Op (QRP/Low/High)"
+        ],
+        "max_power": [
+          "HP: >100 watts",
+          "LP: 100 watts",
+          "QRP: 5 watts"
+        ],
+        "exchange": [
+          "Maximum 20 wpm",
+          "Name + (state/province/country)"
+        ],
+        "work_stations": "Once per band",
+        "qso_points": [
+          "1 point per QSO (starting with Jan 4 contest)"
+        ],
+        "multipliers": [
+          "Each state/province/country once per band",
+          "W/VE do not count as country mults (starting with Jan 4 contest)"
+        ],
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "2359Z December 30, 2026",
+        "post_log_summary_at": "http://www.3830scores.com",
+        "mail_logs_to": null,
+        "find_rules_at": "http://www.k1usn.com/sst.html",
+        "bands_list": [
+          "160",
+          "80",
+          "40",
+          "20",
+          "15",
+          "10m"
+        ],
+        "links": {
+          "post_log_summary_at": "http://www.3830scores.com",
+          "find_rules_at": "http://www.k1usn.com/sst.html"
+        }
+      }
+    },
+    {
+      "title": "YOTA Contest",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=0038xrgo",
+      "schedule_summary": "1000Z-2159Z, Dec 28",
+      "guid": "https://www.contestcalendar.com/?g=00tqr2g0019641",
+      "start_utc": "2026-12-28T10:00:00Z",
+      "end_utc": "2026-12-28T21:59:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-28T10:00:00Z",
+          "end_utc": "2026-12-28T21:59:00Z"
+        }
+      ],
+      "details": {
+        "banner": "YOTA Contest: 1000Z-2159Z, Dec 28",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "mode": "CW, SSB",
+        "bands": "80, 40, 20, 15, 10m",
+        "classes": [
+          "Single Op All Band Open",
+          "Single Op All Band YOTA (25 and younger)",
+          "Single Op All Band YOTA 6 Hours",
+          "Single Op 3-Band Open",
+          "Single Op 3-Band YOTA",
+          "Multi-Single YOTA (2:1 younger to older ops)"
+        ],
+        "exchange": "Single Op: RS(T) + age (on Jan 1 of year of contest)",
+        "work_stations": "Once per band per mode",
+        "qso_points": [
+          "(see rules)"
+        ],
+        "multipliers": "Each age once per band",
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "2159Z January 4, 2027",
+        "e-mail_logs_to": null,
+        "upload_log_at": "https://contest.ham-yota.com/",
+        "mail_logs_to": null,
+        "find_rules_at": "https://yotacontest.mrasz.org/",
+        "bands_list": [
+          "80",
+          "40",
+          "20",
+          "15",
+          "10m"
+        ],
+        "links": {
+          "upload_log_at": "https://contest.ham-yota.com/",
+          "find_rules_at": "https://yotacontest.mrasz.org/"
+        }
+      }
+    },
+    {
+      "title": "QCX Challenge",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003ht4c4",
+      "schedule_summary": "1300Z-1400Z, Dec 28",
+      "guid": "https://www.contestcalendar.com/?g=00tqras0021131",
+      "start_utc": "2026-12-28T13:00:00Z",
+      "end_utc": "2026-12-28T14:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-28T13:00:00Z",
+          "end_utc": "2026-12-28T14:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "QCX Challenge: 1300Z-1400Z, Dec 28",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "mode": "CW",
+        "bands": "160, 80, 40, 20, 15, 10m",
+        "classes": [
+          "Single Op"
+        ],
+        "max_power": [
+          "HP: >5 watts",
+          "QRP: 5 watts"
+        ],
+        "exchange": "RST + Name + (state/province/country) + Rig",
+        "work_stations": "Once per band",
+        "qso_points": [
+          "3 points per QSO with QCX station",
+          "1 point per QSO with non-QCX station"
+        ],
+        "multipliers": null,
+        "score_calculation": "Total score = total QSO points",
+        "submit_logs_by": "0400Z January 3, 2027",
+        "post_log_summary_at": "http://www.3830scores.com",
+        "mail_logs_to": null,
+        "find_rules_at": "http://www.qrp-labs.com/party.html",
+        "bands_list": [
+          "160",
+          "80",
+          "40",
+          "20",
+          "15",
+          "10m"
+        ],
+        "links": {
+          "post_log_summary_at": "http://www.3830scores.com",
+          "find_rules_at": "http://www.qrp-labs.com/party.html"
+        }
+      }
+    },
+    {
+      "title": "ICWC Medium Speed Test",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hf6uo",
+      "schedule_summary": "1300Z-1400Z, Dec 28",
+      "guid": "https://www.contestcalendar.com/?g=00tqras0021066",
+      "start_utc": "2026-12-28T13:00:00Z",
+      "end_utc": "2026-12-28T14:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-28T13:00:00Z",
+          "end_utc": "2026-12-28T14:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "ICWC Medium Speed Test: 1300Z-1400Z, Dec 28",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "mode": "CW",
+        "bands": "160, 80, 40, 20, 15, 10m",
+        "classes": [
+          "Single Op (QRP/Low/High)"
+        ],
+        "max_power": [
+          "HP: >100 watts",
+          "LP: 100 watts",
+          "QRP: 5 watts"
+        ],
+        "exchange": "Name + QSO No.",
+        "work_stations": "Once per band",
+        "qso_points": [
+          "1 point per QSO"
+        ],
+        "multipliers": "Each call once",
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "0400Z December 31, 2026",
+        "post_log_summary_at": "http://www.3830scores.com",
+        "mail_logs_to": null,
+        "find_rules_at": "https://internationalcwcouncil.org/mst-contest/",
+        "bands_list": [
+          "160",
+          "80",
+          "40",
+          "20",
+          "15",
+          "10m"
+        ],
+        "links": {
+          "post_log_summary_at": "http://www.3830scores.com",
+          "find_rules_at": "https://internationalcwcouncil.org/mst-contest/"
+        }
+      }
+    },
+    {
+      "title": "OK1WC Memorial (MWC)",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hhz4r",
+      "schedule_summary": "1630Z-1729Z, Dec 28",
+      "guid": "https://www.contestcalendar.com/?g=00tqrki0021079",
+      "start_utc": "2026-12-28T16:30:00Z",
+      "end_utc": "2026-12-28T17:29:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-28T16:30:00Z",
+          "end_utc": "2026-12-28T17:29:00Z"
+        }
+      ],
+      "details": {
+        "banner": "OK1WC Memorial (MWC): 1630Z-1729Z, Dec 28",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "mode": "CW",
+        "bands": "80, 40m",
+        "classes": [
+          "Single Op All Band (QRP/Low)",
+          "Single Op Single Band (QRP/Low)"
+        ],
+        "max_power": [
+          "LP: 100 watts"
+        ],
+        "exchange": "RST + Serial No.",
+        "work_stations": "Once per band",
+        "qso_points": [
+          "1 point per QSO"
+        ],
+        "multipliers": "Each last character of worked station call suffix once per band",
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "0600Z January 1, 2027",
+        "e-mail_logs_to": null,
+        "upload_log_at": "https://memorial-ok1wc.cz/index.php?page=logs",
+        "mail_logs_to": null,
+        "find_rules_at": "https://memorial-ok1wc.cz/index.php?page=rules2l",
+        "bands_list": [
+          "80",
+          "40m"
+        ],
+        "links": {
+          "upload_log_at": "https://memorial-ok1wc.cz/index.php?page=logs",
+          "find_rules_at": "https://memorial-ok1wc.cz/index.php?page=rules2l"
+        }
+      }
+    },
+    {
+      "title": "QCX Challenge",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003htc1w",
+      "schedule_summary": "1900Z-2000Z, Dec 28",
+      "guid": "https://www.contestcalendar.com/?g=00tqrrg0021132",
+      "start_utc": "2026-12-28T19:00:00Z",
+      "end_utc": "2026-12-28T20:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-28T19:00:00Z",
+          "end_utc": "2026-12-28T20:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "QCX Challenge: 1900Z-2000Z, Dec 28",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "mode": "CW",
+        "bands": "160, 80, 40, 20, 15, 10m",
+        "classes": [
+          "Single Op"
+        ],
+        "max_power": [
+          "HP: >5 watts",
+          "QRP: 5 watts"
+        ],
+        "exchange": "RST + Name + (state/province/country) + Rig",
+        "work_stations": "Once per band",
+        "qso_points": [
+          "3 points per QSO with QCX station",
+          "1 point per QSO with non-QCX station"
+        ],
+        "multipliers": null,
+        "score_calculation": "Total score = total QSO points",
+        "submit_logs_by": "0400Z January 3, 2027",
+        "post_log_summary_at": "http://www.3830scores.com",
+        "mail_logs_to": null,
+        "find_rules_at": "http://www.qrp-labs.com/party.html",
+        "bands_list": [
+          "160",
+          "80",
+          "40",
+          "20",
+          "15",
+          "10m"
+        ],
+        "links": {
+          "post_log_summary_at": "http://www.3830scores.com",
+          "find_rules_at": "http://www.qrp-labs.com/party.html"
+        }
+      }
+    },
+    {
+      "title": "ICWC Medium Speed Test",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hg1ps",
+      "schedule_summary": "1900Z-2000Z, Dec 28",
+      "guid": "https://www.contestcalendar.com/?g=00tqrrg0021070",
+      "start_utc": "2026-12-28T19:00:00Z",
+      "end_utc": "2026-12-28T20:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-28T19:00:00Z",
+          "end_utc": "2026-12-28T20:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "ICWC Medium Speed Test: 1900Z-2000Z, Dec 28",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "mode": "CW",
+        "bands": "160, 80, 40, 20, 15, 10m",
+        "classes": [
+          "Single Op (QRP/Low/High)"
+        ],
+        "max_power": [
+          "HP: >100 watts",
+          "LP: 100 watts",
+          "QRP: 5 watts"
+        ],
+        "exchange": "Name + QSO No.",
+        "work_stations": "Once per band",
+        "qso_points": [
+          "1 point per QSO"
+        ],
+        "multipliers": "Each call once",
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "0400Z December 31, 2026",
+        "post_log_summary_at": "http://www.3830scores.com",
+        "mail_logs_to": null,
+        "find_rules_at": "https://internationalcwcouncil.org/mst-contest/",
+        "bands_list": [
+          "160",
+          "80",
+          "40",
+          "20",
+          "15",
+          "10m"
+        ],
+        "links": {
+          "post_log_summary_at": "http://www.3830scores.com",
+          "find_rules_at": "https://internationalcwcouncil.org/mst-contest/"
         }
       }
     }
