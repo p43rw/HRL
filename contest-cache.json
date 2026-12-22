@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-22T06:00:23Z",
+  "generated_at_utc": "2026-12-22T06:30:24Z",
   "feed_last_build_utc": "2026-12-22T00:00:00Z",
   "source": "https://www.contestcalendar.com/calendar.rss",
   "count": 29,
@@ -1126,7 +1126,6 @@
       ],
       "details": {
         "banner": "RAEM Contest: 0000Z-1159Z, Dec 27",
-        "status": "Active historically, but unconfirmed",
         "geographic_focus": "Worldwide",
         "participation": "Worldwide",
         "mode": "CW",
