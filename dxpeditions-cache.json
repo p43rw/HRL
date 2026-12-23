@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23 05:00:24 UTC",
-  "count": 62,
+  "updated": "2026-12-23 05:30:24 UTC",
+  "count": 61,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -51,16 +51,6 @@
       "callLink": "https://www.qrz.com/db/C93PA",
       "qsl": "LoTW",
       "info": "By PA5X fm Beira (KH70je); 160-6m, perhaps 60m; SSB CW RTTY FT8; Hexbeam, verticals, yagi; spare time operation; end date approximate"
-    },
-    {
-      "month": "Upcoming",
-      "startDate": "2026 Dec08",
-      "endDate": "2026 Dec22",
-      "entity": "Sierra Leone",
-      "callsign": "9L1BXU",
-      "callLink": "https://www.qrz.com/db/9L1BXU",
-      "qsl": "G7BXU",
-      "info": "By G7BXU fm Freetown; HF; 100w; G5RV"
     },
     {
       "month": "Upcoming",
