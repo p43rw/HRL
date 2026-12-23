@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 01:30:25 UTC",
+  "updated": "2026-12-23 02:00:25 UTC",
   "regions": [
     {
       "region_code": "EU-W",
@@ -20,8 +20,8 @@
     {
       "region_code": "US-W",
       "name": "US West Coast / Pacific",
-      "pressure": 1024.2,
-      "score": 74,
+      "pressure": 1024.1,
+      "score": 75,
       "status": "Verified Active Opening (Level 3)",
       "live_verified": true
     }
