@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25 22:00:24 UTC",
-  "count": 62,
+  "updated": "2026-12-25 22:30:23 UTC",
+  "count": 67,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -225,6 +225,16 @@
     {
       "month": "Upcoming",
       "startDate": "2027 Jan07",
+      "endDate": "2027 Jan11",
+      "entity": "Saba & St Eustatius",
+      "callsign": "PJ6",
+      "callLink": "https://www.qrz.com/db/VA3QSL?aliasFrom=PJ6/VA3QSL",
+      "qsl": "LoTW",
+      "info": "By VA3QSL as PJ6/VA3QSL fm Saba I (IOTA NA-145, WLOTA 2043); HF; SSB CW + digital; holiday style operation; QSL via VA3QSL (B/d)"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2027 Jan07",
       "endDate": "2027 Jan14",
       "entity": "Palau",
       "callsign": "T8",
@@ -304,6 +314,16 @@
     },
     {
       "month": "Upcoming",
+      "startDate": "2027 Jan11",
+      "endDate": "2027 Feb01",
+      "entity": "Sint Maarten",
+      "callsign": "PJ7",
+      "callLink": "https://www.qrz.com/db/VA3QSL?aliasFrom=PJ7/VA3QSL",
+      "qsl": "LoTW",
+      "info": "By VA3QSL as PJ6/VA3QSL fm  IOTA NA-105, WLOTA 0711); HF; SSB CW + digital; holiday style operation; QSL via VA3QSL (B/d)"
+    },
+    {
+      "month": "Upcoming",
       "startDate": "2027 Jan14",
       "endDate": "2027 Jan22",
       "entity": "Micronesia",
@@ -344,6 +364,16 @@
     },
     {
       "month": "Upcoming",
+      "startDate": "2027 Feb17",
+      "endDate": "2027 Feb24",
+      "entity": "Sint Maarten",
+      "callsign": "PJ7",
+      "callLink": "https://www.qrz.com/db/VA3QSL?aliasFrom=PJ7/VA3QSL",
+      "qsl": "LoTW",
+      "info": "By VA3QSL as PJ6/VA3QSL fm  IOTA NA-105, WLOTA 0711); HF; SSB CW + digital; holiday style operation; QSL via VA3QSL (B/d)"
+    },
+    {
+      "month": "Upcoming",
       "startDate": "2027 Jan19",
       "endDate": "2027 Jan22",
       "entity": "Cocos Keeling",
@@ -381,6 +411,26 @@
       "callLink": "https://3y0l.com/",
       "qsl": "LoTW",
       "info": "By 12 ops for 2 weeks during February"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2027 Feb01",
+      "endDate": "2027 Feb17",
+      "entity": "St Martin",
+      "callsign": "FS",
+      "callLink": "https://www.qrz.com/db/VA3QSL?aliasFrom=FS/VA3QSL",
+      "qsl": "LoTW",
+      "info": "By VA3QSL as FS/VA3QSL fm  IOTA NA-105, WLOTA 0383); HF; SSB CW + digital; holiday style operation; QSL via VA3QSL (B/d)"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2027 Feb17",
+      "endDate": "2027 Feb24",
+      "entity": "Sint Maarten",
+      "callsign": "PJ7",
+      "callLink": "https://www.qrz.com/db/VA3QSL?aliasFrom=PJ7/VA3QSL",
+      "qsl": "LoTW",
+      "info": "By VA3QSL as PJ6/VA3QSL fm  IOTA NA-105, WLOTA 0711); HF; SSB CW + digital; holiday style operation; QSL via VA3QSL (B/d)"
     },
     {
       "month": "Upcoming",
