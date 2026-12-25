@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25 14:00:24 UTC",
-  "count": 61,
+  "updated": "2026-12-25 14:30:23 UTC",
+  "count": 62,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -171,6 +171,16 @@
       "callLink": "https://www.qrz.com/db/FW/OE3GEA",
       "qsl": "OE3GEA (B/d)",
       "info": "By OE3GEA as FW/OE3GEA fm Wallis I (IOTA OC-054); HF; CW; 100w; dipole"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2027 Jan04",
+      "endDate": "2027 Jan08",
+      "entity": "St Kitts & Nevis",
+      "callsign": "V47JA",
+      "callLink": "https://www.qrz.com/lookup/v47ja",
+      "qsl": "LoTW",
+      "info": "By W5JON fm Calypso Bay; 160-6m; SSB FT8; yagi, verticals; QSL also OK via W5JON direct"
     },
     {
       "month": "Upcoming",
