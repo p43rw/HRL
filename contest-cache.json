@@ -1,121 +1,9 @@
 {
-  "generated_at_utc": "2026-12-24T23:30:22Z",
-  "feed_last_build_utc": "2026-12-24T00:00:00Z",
+  "generated_at_utc": "2026-12-25T00:00:23Z",
+  "feed_last_build_utc": "2026-12-25T00:00:00Z",
   "source": "https://www.contestcalendar.com/calendar.rss",
-  "count": 28,
+  "count": 29,
   "contests": [
-    {
-      "title": "CWops Test (CWT)",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hbbsi",
-      "schedule_summary": "0300Z-0400Z, Dec 24",
-      "guid": "https://www.contestcalendar.com/?g=00tqj4c0021048",
-      "start_utc": "2026-12-24T03:00:00Z",
-      "end_utc": "2026-12-24T04:00:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-24T03:00:00Z",
-          "end_utc": "2026-12-24T04:00:00Z"
-        }
-      ],
-      "details": {
-        "banner": "CWops Test (CWT): 0300Z-0400Z, Dec 24",
-        "geographic_focus": "Worldwide",
-        "participation": "Worldwide",
-        "awards": "Worldwide",
-        "mode": "CW",
-        "bands": "160, 80, 40, 20, 15, 10m",
-        "classes": [
-          "Single Op (QRP/Low/High)"
-        ],
-        "max_power": [
-          "HP: >100 watts",
-          "LP: 100 watts",
-          "QRP: 5 watts"
-        ],
-        "exchange": [
-          "Member: Name + Member No./\"CWA\"",
-          "non-Member: Name + (state/province/country)"
-        ],
-        "work_stations": "Once per band",
-        "qso_points": [
-          "1 point per QSO"
-        ],
-        "multipliers": "Each call once",
-        "score_calculation": "Total score = total QSO points x total mults",
-        "submit_logs_by": "0800Z December 26, 2026",
-        "post_log_summary_at": "http://www.3830scores.com",
-        "mail_logs_to": null,
-        "find_rules_at": "https://cwops.org/cwops-tests/",
-        "bands_list": [
-          "160",
-          "80",
-          "40",
-          "20",
-          "15",
-          "10m"
-        ],
-        "links": {
-          "post_log_summary_at": "http://www.3830scores.com",
-          "find_rules_at": "https://cwops.org/cwops-tests/"
-        }
-      }
-    },
-    {
-      "title": "CWops Test (CWT)",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hcede",
-      "schedule_summary": "0700Z-0800Z, Dec 24",
-      "guid": "https://www.contestcalendar.com/?g=00tqjfg0021053",
-      "start_utc": "2026-12-24T07:00:00Z",
-      "end_utc": "2026-12-24T08:00:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-24T07:00:00Z",
-          "end_utc": "2026-12-24T08:00:00Z"
-        }
-      ],
-      "details": {
-        "banner": "CWops Test (CWT): 0700Z-0800Z, Dec 24",
-        "geographic_focus": "Worldwide",
-        "participation": "Worldwide",
-        "awards": "Worldwide",
-        "mode": "CW",
-        "bands": "160, 80, 40, 20, 15, 10m",
-        "classes": [
-          "Single Op (QRP/Low/High)"
-        ],
-        "max_power": [
-          "HP: >100 watts",
-          "LP: 100 watts",
-          "QRP: 5 watts"
-        ],
-        "exchange": [
-          "Member: Name + Member No./\"CWA\"",
-          "non-Member: Name + (state/province/country)"
-        ],
-        "work_stations": "Once per band",
-        "qso_points": [
-          "1 point per QSO"
-        ],
-        "multipliers": "Each call once",
-        "score_calculation": "Total score = total QSO points x total mults",
-        "submit_logs_by": "0800Z December 26, 2026",
-        "post_log_summary_at": "http://www.3830scores.com",
-        "mail_logs_to": null,
-        "find_rules_at": "https://cwops.org/cwops-tests/",
-        "bands_list": [
-          "160",
-          "80",
-          "40",
-          "20",
-          "15",
-          "10m"
-        ],
-        "links": {
-          "post_log_summary_at": "http://www.3830scores.com",
-          "find_rules_at": "https://cwops.org/cwops-tests/"
-        }
-      }
-    },
     {
       "title": "NCCC FT4 Sprint",
       "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hp1t1",
@@ -1482,6 +1370,164 @@
         "links": {
           "post_log_summary_at": "http://www.3830scores.com",
           "find_rules_at": "https://cwops.org/cwops-tests/"
+        }
+      }
+    },
+    {
+      "title": "CWops Test (CWT)",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hbjia",
+      "schedule_summary": "0300Z-0400Z, Dec 31",
+      "guid": "https://www.contestcalendar.com/?g=00tqw300021049",
+      "start_utc": "2026-12-31T03:00:00Z",
+      "end_utc": "2026-12-31T04:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-31T03:00:00Z",
+          "end_utc": "2026-12-31T04:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "CWops Test (CWT): 0300Z-0400Z, Dec 31",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "awards": "Worldwide",
+        "mode": "CW",
+        "bands": "160, 80, 40, 20, 15, 10m",
+        "classes": [
+          "Single Op (QRP/Low/High)"
+        ],
+        "max_power": [
+          "HP: >100 watts",
+          "LP: 100 watts",
+          "QRP: 5 watts"
+        ],
+        "exchange": [
+          "Member: Name + Member No./\"CWA\"",
+          "non-Member: Name + (state/province/country)"
+        ],
+        "work_stations": "Once per band",
+        "qso_points": [
+          "1 point per QSO"
+        ],
+        "multipliers": "Each call once",
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "0800Z January 2, 2027",
+        "post_log_summary_at": "http://www.3830scores.com",
+        "mail_logs_to": null,
+        "find_rules_at": "https://cwops.org/cwops-tests/",
+        "bands_list": [
+          "160",
+          "80",
+          "40",
+          "20",
+          "15",
+          "10m"
+        ],
+        "links": {
+          "post_log_summary_at": "http://www.3830scores.com",
+          "find_rules_at": "https://cwops.org/cwops-tests/"
+        }
+      }
+    },
+    {
+      "title": "CWops Test (CWT)",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hcm36",
+      "schedule_summary": "0700Z-0800Z, Dec 31",
+      "guid": "https://www.contestcalendar.com/?g=00tqwe40021054",
+      "start_utc": "2026-12-31T07:00:00Z",
+      "end_utc": "2026-12-31T08:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-31T07:00:00Z",
+          "end_utc": "2026-12-31T08:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "CWops Test (CWT): 0700Z-0800Z, Dec 31",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "awards": "Worldwide",
+        "mode": "CW",
+        "bands": "160, 80, 40, 20, 15, 10m",
+        "classes": [
+          "Single Op (QRP/Low/High)"
+        ],
+        "max_power": [
+          "HP: >100 watts",
+          "LP: 100 watts",
+          "QRP: 5 watts"
+        ],
+        "exchange": [
+          "Member: Name + Member No./\"CWA\"",
+          "non-Member: Name + (state/province/country)"
+        ],
+        "work_stations": "Once per band",
+        "qso_points": [
+          "1 point per QSO"
+        ],
+        "multipliers": "Each call once",
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "0800Z January 2, 2027",
+        "post_log_summary_at": "http://www.3830scores.com",
+        "mail_logs_to": null,
+        "find_rules_at": "https://cwops.org/cwops-tests/",
+        "bands_list": [
+          "160",
+          "80",
+          "40",
+          "20",
+          "15",
+          "10m"
+        ],
+        "links": {
+          "post_log_summary_at": "http://www.3830scores.com",
+          "find_rules_at": "https://cwops.org/cwops-tests/"
+        }
+      }
+    },
+    {
+      "title": "Bogor Old and New Contest",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003io74w",
+      "schedule_summary": "0900Z-2359Z, Dec 31",
+      "guid": "https://www.contestcalendar.com/?g=00tqwjo0021276",
+      "start_utc": "2026-12-31T09:00:00Z",
+      "end_utc": "2026-12-31T23:59:00Z",
+      "sessions": [
+        {
+          "start_utc": "2026-12-31T09:00:00Z",
+          "end_utc": "2026-12-31T23:59:00Z"
+        }
+      ],
+      "details": {
+        "banner": "Bogor Old and New Contest: 0900Z-2359Z, Dec 31",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "mode": "SSB",
+        "bands": "80, 40, 10m",
+        "classes": [
+          "Single Op",
+          "Multi-Op"
+        ],
+        "exchange": "RS + operator age",
+        "work_stations": "Once per band",
+        "qso_points": [
+          "1 point per QSO with same country"
+        ],
+        "multipliers": "Each prefix once",
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "January 31, 2027",
+        "e-mail_logs_to": null,
+        "upload_log_at": "http://contest.orari-bogor.org/log-submission",
+        "mail_logs_to": null,
+        "find_rules_at": "https://contest.orari-bogor.org/rule/",
+        "bands_list": [
+          "80",
+          "40",
+          "10m"
+        ],
+        "links": {
+          "upload_log_at": "http://contest.orari-bogor.org/log-submission",
+          "find_rules_at": "https://contest.orari-bogor.org/rule/"
         }
       }
     }
