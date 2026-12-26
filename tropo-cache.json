@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-26 00:00:28 UTC",
+  "updated": "2026-12-26 00:30:28 UTC",
   "regions": [
     {
       "region_code": "EU-W",
       "name": "Western Europe (North Sea / UK)",
-      "pressure": 1028.7,
+      "pressure": 1028.8,
       "score": 67,
       "status": "Moderate Ducting (Level 2)",
       "live_verified": true
