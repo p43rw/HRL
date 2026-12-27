@@ -1,65 +1,9 @@
 {
-  "generated_at_utc": "2026-12-26T23:30:26Z",
-  "feed_last_build_utc": "2026-12-26T00:00:00Z",
+  "generated_at_utc": "2026-12-27T00:00:32Z",
+  "feed_last_build_utc": "2026-12-27T00:00:00Z",
   "source": "https://www.contestcalendar.com/calendar.rss",
-  "count": 34,
+  "count": 41,
   "contests": [
-    {
-      "title": "DARC Christmas Contest",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003h5qya",
-      "schedule_summary": "0830Z-1059Z, Dec 26",
-      "guid": "https://www.contestcalendar.com/?g=00tqn8y0021022",
-      "start_utc": "2026-12-26T08:30:00Z",
-      "end_utc": "2026-12-26T10:59:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-26T08:30:00Z",
-          "end_utc": "2026-12-26T10:59:00Z"
-        }
-      ],
-      "details": {
-        "banner": "DARC Christmas Contest: 0830Z-1059Z, Dec 26",
-        "geographic_focus": "Germany",
-        "participation": "Worldwide",
-        "mode": "CW, SSB",
-        "bands": "80, 40m",
-        "classes": [
-          "Single Op (CW/SSB/Mixed) (Low/High)"
-        ],
-        "max_operating_hours": "2.5 hours",
-        "max_power": [
-          "HP: >100W",
-          "LP: <=100W"
-        ],
-        "exchange": [
-          "DL: RS(T) + DOK (or \"NM\" if not a DARC member)",
-          "non-DL: RS(T) + QSO No."
-        ],
-        "qsy_rule": "CQing station must QSY after QSO",
-        "work_stations": "Once per band",
-        "qso_points": [
-          "1 point per QSO"
-        ],
-        "multipliers": [
-          "DOK, once per band",
-          "Prefixes, once per band"
-        ],
-        "score_calculation": "Total score = total QSO points x total mults",
-        "submit_logs_by": "January 2, 2027",
-        "e-mail_logs_to": null,
-        "upload_log_at": "https://dxhf2.darc.de/~xmaslog/upload.cgi?form=referat⟨=en",
-        "mail_logs_to": null,
-        "find_rules_at": "https://www.darc.de/der-club/referate/conteste/weihnachtswettbewerb/en/",
-        "bands_list": [
-          "80",
-          "40m"
-        ],
-        "links": {
-          "upload_log_at": "https://dxhf2.darc.de/~xmaslog/upload.cgi?form=referat&lang=en",
-          "find_rules_at": "https://www.darc.de/der-club/referate/conteste/weihnachtswettbewerb/en/"
-        }
-      }
-    },
     {
       "title": "Stew Perry Topband Challenge",
       "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003h7oe7",
@@ -1780,6 +1724,405 @@
         "links": {
           "post_log_summary_at": "http://www.3830scores.com",
           "find_rules_at": "http://www.k1usn.com/sst.html"
+        }
+      }
+    },
+    {
+      "title": "PODXS 070 Club PSKFest",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003i0ttn",
+      "schedule_summary": "0000Z-2400Z, Jan 2",
+      "guid": "https://www.contestcalendar.com/?g=00tqzk00021167",
+      "start_utc": "2027-01-02T00:00:00Z",
+      "end_utc": "2027-01-03T00:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2027-01-02T00:00:00Z",
+          "end_utc": "2027-01-03T00:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "PODXS 070 Club PSKFest: 0000Z-2400Z, Jan 2",
+        "status": "Active historically, but unconfirmed",
+        "mode": "PSK31",
+        "bands": "160, 80, 40, 20, 15, 10m",
+        "classes": [
+          "QRP",
+          "Low Power",
+          "Medium Power",
+          "High Power"
+        ],
+        "max_operating_hours": "24 hours",
+        "max_power": [
+          "HP: (see rules)"
+        ],
+        "exchange": "RST + (state/province/country)",
+        "work_stations": "Once per band",
+        "qso_points": [
+          "1 point/QSO"
+        ],
+        "multipliers": "States, provinces and countries, once",
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "January 9, 2027",
+        "e-mail_logs_to": null,
+        "upload_log_at": "http://hamclubs.info/scorer/",
+        "mail_logs_to": null,
+        "find_rules_at": "http://www.podxs070.com/o7o-club-sponsored-contests/pskfest",
+        "bands_list": [
+          "160",
+          "80",
+          "40",
+          "20",
+          "15",
+          "10m"
+        ],
+        "links": {
+          "upload_log_at": "http://hamclubs.info/scorer/",
+          "find_rules_at": "http://www.podxs070.com/o7o-club-sponsored-contests/pskfest"
+        }
+      }
+    },
+    {
+      "title": "Marconi Club ARI Loano QSO Party Day",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hrenq",
+      "schedule_summary": "0700Z-2100Z, Jan 2",
+      "guid": "https://www.contestcalendar.com/?g=00tr03g0021123",
+      "start_utc": "2027-01-02T07:00:00Z",
+      "end_utc": "2027-01-02T21:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2027-01-02T07:00:00Z",
+          "end_utc": "2027-01-02T21:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "Marconi Club ARI Loano QSO Party Day: 0700Z-2100Z, Jan 2",
+        "status": "Active historically, but unconfirmed",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "mode": "CW",
+        "bands": "80, 40, 20m",
+        "classes": [
+          "Single Op"
+        ],
+        "exchange": [
+          "Marconi Club Member: RST + \"MC\" + Member No.",
+          "non-Members: RST + Serial No."
+        ],
+        "work_stations": "Once per band",
+        "qso_points": [
+          "5 points per QSO with member",
+          "1 point per QSO with non-member"
+        ],
+        "multipliers": "Each Marconi Club member once per band",
+        "score_calculation": "Score = Total QSO points x total mults",
+        "submit_logs_by": "January 8, 2027",
+        "e-mail_logs_to": null,
+        "upload_log_at": "https://www.marconiclub.it/",
+        "mail_logs_to": null,
+        "find_rules_at": "https://www.marconiclub.it/mcd_reg/regolamentomcday_ENG.pdf",
+        "bands_list": [
+          "80",
+          "40",
+          "20m"
+        ],
+        "links": {
+          "upload_log_at": "https://www.marconiclub.it/",
+          "find_rules_at": "https://www.marconiclub.it/mcd_reg/regolamentomcday_ENG.pdf"
+        }
+      }
+    },
+    {
+      "title": "WW PMC Contest",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003i2bzr",
+      "schedule_summary": "1200Z, Jan 2 to 1200Z, Jan 3",
+      "guid": "https://www.contestcalendar.com/?g=00tr0hc0021174",
+      "start_utc": "2027-01-02T12:00:00Z",
+      "end_utc": "2027-01-03T12:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2027-01-02T12:00:00Z",
+          "end_utc": "2027-01-03T12:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "WW PMC Contest: 1200Z, Jan 2 to 1200Z, Jan 3",
+        "status": "Active historically, but unconfirmed",
+        "mode": "CW, SSB",
+        "bands": "160, 80, 40, 20, 15, 10m",
+        "classes": [
+          "Single Op (CW/SSB/Mixed)(Peace Messenger City/World) (QRP/Low/High)",
+          "Multi-Op (Mixed) (Peace Messenger City/World)"
+        ],
+        "max_power": [
+          "HP: 1500 watts"
+        ],
+        "exchange": [
+          "PMC: RS(T) + PMC abbreviation",
+          "World: RS(T) + CQ Zone"
+        ],
+        "work_stations": "Once per mode per band",
+        "qso_points": [
+          "(see rules)"
+        ],
+        "multipliers": "Each PMC once per mode per band",
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "January 10, 2027",
+        "e-mail_logs_to": null,
+        "upload_log_at": "https://vhfmanager.net/modules/log_reception.php?ContestID=471",
+        "mail_logs_to": null,
+        "find_rules_at": "http://www.s59dcd.si/index.php/sl/ww-pmc/ww-pmc-contest-rules",
+        "bands_list": [
+          "160",
+          "80",
+          "40",
+          "20",
+          "15",
+          "10m"
+        ],
+        "links": {
+          "upload_log_at": "https://vhfmanager.net/modules/log_reception.php?ContestID=471",
+          "find_rules_at": "http://www.s59dcd.si/index.php/sl/ww-pmc/ww-pmc-contest-rules"
+        }
+      }
+    },
+    {
+      "title": "FT4 Field Day",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003inrud",
+      "schedule_summary": "1200Z, Jan 2 to 1200Z, Jan 3",
+      "guid": "https://www.contestcalendar.com/?g=00tr0hc0021274",
+      "start_utc": "2027-01-02T12:00:00Z",
+      "end_utc": "2027-01-03T12:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2027-01-02T12:00:00Z",
+          "end_utc": "2027-01-03T12:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "FT4 Field Day: 1200Z, Jan 2 to 1200Z, Jan 3",
+        "status": "Active historically, but unconfirmed",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "mode": "FT4",
+        "bands": "160, 80, 40, 20, 15, 10m",
+        "classes": [
+          "Single Op Fixed (QRP/Low)(12h/24h)",
+          "Single Op Portable-Mobile (QRP/Low)(12h/24h)"
+        ],
+        "max_power": [
+          "LP: 100 watts"
+        ],
+        "exchange": "Signal Report + Grid Square",
+        "work_stations": "Once per band per grid",
+        "qso_points": [
+          "1 point per km between station grid squares",
+          "10 points if both station in same grid square"
+        ],
+        "multipliers": null,
+        "score_calculation": "Total score = total QSO points",
+        "submit_logs_by": "1200Z January 5, 2027",
+        "e-mail_logs_to": null,
+        "upload_log_at": "https://ft4fd.com/upload/",
+        "mail_logs_to": null,
+        "find_rules_at": "https://ft4fd.com/",
+        "bands_list": [
+          "160",
+          "80",
+          "40",
+          "20",
+          "15",
+          "10m"
+        ],
+        "links": {
+          "upload_log_at": "https://ft4fd.com/upload/",
+          "find_rules_at": "https://ft4fd.com/"
+        }
+      }
+    },
+    {
+      "title": "RSGB AFS Contest, CW",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hwz7n",
+      "schedule_summary": "1300Z-1700Z, Jan 2",
+      "guid": "https://www.contestcalendar.com/?g=00tr0k40021149",
+      "start_utc": "2027-01-02T13:00:00Z",
+      "end_utc": "2027-01-02T17:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2027-01-02T13:00:00Z",
+          "end_utc": "2027-01-02T17:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "RSGB AFS Contest, CW: 1300Z-1700Z, Jan 2",
+        "status": "Active historically, but unconfirmed",
+        "mode": "CW",
+        "bands": "80, 40m",
+        "classes": [
+          "Single Op/Multi-Op (Low/Medium/High)",
+          "(see rules for team requirements)"
+        ],
+        "max_power": [
+          "HP: 400 watts"
+        ],
+        "exchange": "RST + Serial No.",
+        "qso_points": [
+          "1 point per QSO"
+        ],
+        "multipliers": null,
+        "score_calculation": "Total score = total QSO points",
+        "submit_logs_by": "2359Z January 3, 2027",
+        "upload_log_at": "http://www.rsgbcc.org/cgi-bin/hfenter.pl",
+        "mail_logs_to": null,
+        "find_rules_at": "https://www.rsgbcc.org/hf/rules/2027/rafs.shtml",
+        "bands_list": [
+          "80",
+          "40m"
+        ],
+        "links": {
+          "upload_log_at": "http://www.rsgbcc.org/cgi-bin/hfenter.pl",
+          "find_rules_at": "https://www.rsgbcc.org/hf/rules/2027/rafs.shtml"
+        }
+      }
+    },
+    {
+      "title": "ARRL Kids Day",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hygww",
+      "schedule_summary": "1800Z-2359Z, Jan 2",
+      "guid": "https://www.contestcalendar.com/?g=00tr0y00021156",
+      "start_utc": "2027-01-02T18:00:00Z",
+      "end_utc": "2027-01-02T23:59:00Z",
+      "sessions": [
+        {
+          "start_utc": "2027-01-02T18:00:00Z",
+          "end_utc": "2027-01-02T23:59:00Z"
+        }
+      ],
+      "details": {
+        "banner": "ARRL Kids Day: 1800Z-2359Z, Jan 2",
+        "status": "Active historically, but unconfirmed",
+        "mode": "SSB",
+        "bands": "80, 40, 20, 17, 15, 12, 10, 2m repeaters",
+        "classes": null,
+        "exchange": "name + age + QTH + favorite color",
+        "submit_logs_by": "February 2, 2027",
+        "e-mail_logs_to": null,
+        "mail_logs_to": "(see rules)",
+        "find_rules_at": "https://www.arrl.org/kids-day",
+        "bands_list": [
+          "80",
+          "40",
+          "20",
+          "17",
+          "15",
+          "12",
+          "10",
+          "2m repeaters"
+        ],
+        "links": {
+          "find_rules_at": "https://www.arrl.org/kids-day"
+        }
+      }
+    },
+    {
+      "title": "ARRL RTTY Roundup",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hyomh",
+      "schedule_summary": "1800Z, Jan 2 to 2400Z, Jan 3",
+      "guid": "https://www.contestcalendar.com/?g=00tr0y00021157",
+      "start_utc": "2027-01-02T18:00:00Z",
+      "end_utc": "2027-01-04T00:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2027-01-02T18:00:00Z",
+          "end_utc": "2027-01-04T00:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "ARRL RTTY Roundup: 1800Z, Jan 2 to 2400Z, Jan 3",
+        "status": "Active historically, but unconfirmed",
+        "mode": "RTTY",
+        "bands": "80, 40, 20, 15, 10m",
+        "classes": [
+          "Single Op (QRP/Low/High)",
+          "Single Op Unlimited (QRP/Low/High)",
+          "Single Op Overlay: (Limited Antennas)",
+          "Multi-Single (Low/High)",
+          "Multi-Two",
+          "Multi-Multi"
+        ],
+        "max_operating_hours": "24 hours",
+        "max_power": [
+          "HP: 1500 watts"
+        ],
+        "exchange": "W/VE: RST + (state/province)",
+        "work_stations": "Once per band",
+        "qso_points": [
+          "1 point per QSO"
+        ],
+        "multipliers": "Each US state+DC (except KH6/KL7) once only",
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "2359Z January 8, 2027",
+        "e-mail_logs_to": null,
+        "upload_log_at": "https://contest-log-submission.arrl.org/",
+        "mail_logs_to": null,
+        "find_rules_at": "https://www.arrl.org/rtty-roundup",
+        "bands_list": [
+          "80",
+          "40",
+          "20",
+          "15",
+          "10m"
+        ],
+        "links": {
+          "upload_log_at": "https://contest-log-submission.arrl.org/",
+          "find_rules_at": "https://www.arrl.org/rtty-roundup"
+        }
+      }
+    },
+    {
+      "title": "EUCW 160m Contest",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hzjhn",
+      "schedule_summary": "2000Z-2300Z, Jan 2 and 0400Z-0700Z, Jan 3",
+      "guid": "https://www.contestcalendar.com/?g=00tr13k0021161",
+      "start_utc": "2027-01-02T20:00:00Z",
+      "end_utc": "2027-01-03T07:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2027-01-02T20:00:00Z",
+          "end_utc": "2027-01-02T23:00:00Z"
+        },
+        {
+          "start_utc": "2027-01-03T04:00:00Z",
+          "end_utc": "2027-01-03T07:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "EUCW 160m Contest: 2000Z-2300Z, Jan 2 and 0400Z-0700Z, Jan 3",
+        "status": "Active historically, but unconfirmed",
+        "mode": "CW",
+        "bands": "160m Only",
+        "classes": [
+          "A: 150W or more, member of affiliated club",
+          "B: 5-150W, member of affiliated club",
+          "C: 5W or less, member of affiliated club",
+          "D: Other stations, no power limitations",
+          "E: SWL"
+        ],
+        "exchange": "Affiliated Club Member: RST + name + club + membership no.",
+        "work_stations": "Once per day",
+        "qso_points": [
+          "QSO with station in same DXCC country: 1 point"
+        ],
+        "multipliers": "EUCW clubs, once per day",
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "January 11, 2027",
+        "e-mail_logs_to": "commission-concours[at]uft[dot]net",
+        "mail_logs_to": null,
+        "find_rules_at": "https://www.uft.net/activites-et-concours/concours-eucw-uft-on5me/",
+        "bands_list": [
+          "160m Only"
+        ],
+        "links": {
+          "find_rules_at": "https://www.uft.net/activites-et-concours/concours-eucw-uft-on5me/"
         }
       }
     }
