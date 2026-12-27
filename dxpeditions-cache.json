@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27 05:00:32 UTC",
-  "count": 66,
+  "updated": "2026-12-27 05:30:32 UTC",
+  "count": 65,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -85,16 +85,6 @@
     {
       "month": "Upcoming",
       "startDate": "2026 Dec17",
-      "endDate": "2026 Dec26",
-      "entity": "Sri Lanka",
-      "callsign": "4S6",
-      "callLink": "http://www.dxwatch.com/dxsd1.php?f=0&t=dx&c=TBA",
-      "qsl": "OE3GEA (B/d)",
-      "info": "By OE3GEA as TBA; HF; CW; 100w; dipole"
-    },
-    {
-      "month": "Upcoming",
-      "startDate": "2026 Dec17",
       "endDate": "2027 Dec31",
       "entity": "Panama",
       "callsign": "HP1EU",
@@ -138,7 +128,7 @@
       "endDate": "2027 Jan03",
       "entity": "Gambia",
       "callsign": "C5H",
-      "callLink": "",
+      "callLink": "http://www.dxwatch.com/dxsd1.php?f=0&t=dx&c=C5H",
       "qsl": "LoTW",
       "info": "By F4GJE fm Kotu West (IK13ok); 40-6m; SSB FT4 FT8; 250-300w; vertical, EFHW"
     },
