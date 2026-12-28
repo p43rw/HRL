@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28 16:00:30 UTC",
-  "count": 65,
+  "updated": "2026-12-28 16:30:31 UTC",
+  "count": 66,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -371,6 +371,16 @@
       "callLink": "https://www.qrz.com/db/N4XTT",
       "qsl": "LoTW",
       "info": "By N4XTT as PJ7/N4XTT fm Simpson Bay; HF; holiday style operation; dates tentative"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2027 Jan22",
+      "endDate": "2027 Feb03",
+      "entity": "Aruba",
+      "callsign": "P44AA",
+      "callLink": "https://www.qrz.com/db/P44AAA",
+      "qsl": "LoTW",
+      "info": "By DL4MM; 160-6m; CW SSB + digital; QRV for CQ 160m CW Contest; QSL via Club Log OQRS or DL4MMS"
     },
     {
       "month": "Upcoming",
