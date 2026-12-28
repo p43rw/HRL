@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 05:00:30 UTC",
+  "updated": "2026-12-28 05:30:30 UTC",
   "count": 65,
   "dxpeditions": [
     {
@@ -138,7 +138,7 @@
       "endDate": "2027 Jan08",
       "entity": "Seychelles",
       "callsign": "S79",
-      "callLink": "",
+      "callLink": "http://www.dxwatch.com/dxsd1.php?f=0&t=dx&c=S79/OL1T",
       "qsl": "LoTW",
       "info": "By OK2ZA OK6DJ as S79/OL1T; 160-10m; CW SSB + digital; QSL via Club Log OQRS or OK6DJ (B/d)"
     },
