@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28 16:30:31 UTC",
-  "count": 66,
+  "updated": "2026-12-28 17:00:31 UTC",
+  "count": 67,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -91,6 +91,16 @@
       "callLink": "https://www.qrz.com/db/HP1EU",
       "qsl": "LoTW",
       "info": "By VA2EU fm FJ09fa; HF, check 1819.5, 3519.5 and 7019.5; QSL via VA2EU direct; operation to continue until Apr 2027"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2026 Dec20",
+      "endDate": "2027 Dec30",
+      "entity": "St Vincent",
+      "callsign": "J87",
+      "callLink": "https://www.qrz.com/db/J87/W9BUS",
+      "qsl": "W9BUS Direct",
+      "info": "By W9BUS as J87/W9BUS; 40 20m; SSB; spare time operation"
     },
     {
       "month": "Upcoming",
