@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-28T17:30:30Z",
+  "generated_at_utc": "2026-12-28T18:00:29Z",
   "feed_last_build_utc": "2026-12-28T00:00:00Z",
   "source": "https://www.contestcalendar.com/calendar.rss",
-  "count": 38,
+  "count": 37,
   "contests": [
     {
       "title": "K1USN Slow Speed Test",
@@ -1276,13 +1276,13 @@
         "multipliers": "Each DXCC country, except Scandinavia, once per band",
         "score_calculation": "Total score = total QSO points x total mults",
         "submit_logs_by": "January 31, 2027",
-        "e-mail_logs_to": "sm7bhm[at]telia[dot]com",
+        "e-mail_logs_to": "contest[at]sartg[dot]com",
         "upload_log_at": "https://ua9qcq.com/hf-logs.php",
         "mail_logs_to": [
           "SARTG Contest Manager",
-          "Ewe Hakansson, SM7BHM",
-          "Pilspetsvagen 4",
-          "SE-291 66 KRISTIANSTAD",
+          "Jan Palmquist, SM5FUG",
+          "Jaktmarksgatan 16",
+          "SE-722 23 VÄSTERÅS",
           "SWEDEN"
         ],
         "find_rules_at": "http://www.sartg.com/contest/nyrules.htm",
@@ -1332,7 +1332,7 @@
         ],
         "multipliers": "Each AGCW member once per band",
         "score_calculation": "Total score = total QSO points x total mults",
-        "submit_logs_by": "January 14, 2027",
+        "submit_logs_by": "2300Z January 14, 2027",
         "e-mail_logs_to": null,
         "upload_log_at": "http://contest.agcw.de/hnyc/",
         "mail_logs_to": null,
@@ -1593,7 +1593,7 @@
         ],
         "multipliers": "Each Marconi Club member once per band",
         "score_calculation": "Score = Total QSO points x total mults",
-        "submit_logs_by": "January 8, 2027",
+        "submit_logs_by": "January 7, 2027",
         "e-mail_logs_to": null,
         "upload_log_at": "https://www.marconiclub.it/",
         "mail_logs_to": null,
@@ -1901,56 +1901,6 @@
         ],
         "links": {
           "find_rules_at": "https://www.uft.net/activites-et-concours/concours-eucw-uft-on5me/"
-        }
-      }
-    },
-    {
-      "title": "FOC Old School Classic 1960s QSO Party",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003i3esz",
-      "schedule_summary": "1200Z, Jan 3 to 1200Z, Jan 4",
-      "guid": "https://www.contestcalendar.com/?g=00tr2c00021179",
-      "start_utc": "2027-01-03T12:00:00Z",
-      "end_utc": "2027-01-04T12:00:00Z",
-      "sessions": [
-        {
-          "start_utc": "2027-01-03T12:00:00Z",
-          "end_utc": "2027-01-04T12:00:00Z"
-        }
-      ],
-      "details": {
-        "banner": "FOC Old School Classic 1960s QSO Party: 1200Z, Jan 3 to 1200Z, Jan 4",
-        "geographic_focus": "Worldwide",
-        "participation": "Worldwide",
-        "mode": "CW",
-        "bands": "160, 80, 40, 20, 15, 10, 6m",
-        "classes": [
-          "Logging Class: P-paper logging, C-computer logging",
-          "Gear Class: V-Pre 1970 gear, T-1970-1990, L-After 1990 gear, R - Remote gear",
-          "Keying Class: M - mechanical key, E - electronic keying"
-        ],
-        "exchange": "Real RST + 3-letter class + year first licensed + name",
-        "work_stations": "Once per band",
-        "qso_points": [
-          "1 point per QSO"
-        ],
-        "multipliers": "Add 5% to base QSO total if using paper logs",
-        "score_calculation": "Score = Total QSO points after applying mults and rounding to nearest whole number",
-        "submit_logs_by": "2359Z January 11, 2027",
-        "e-mail_logs_to": "osqp[at]g4foc[dot]org",
-        "mail_logs_to": null,
-        "find_rules_at": "https://www.g4foc.org/foc-old-school-classic-1960s-qso-party/",
-        "note": "No use of a computer to send Morse code, 15-30 wpm",
-        "bands_list": [
-          "160",
-          "80",
-          "40",
-          "20",
-          "15",
-          "10",
-          "6m"
-        ],
-        "links": {
-          "find_rules_at": "https://www.g4foc.org/foc-old-school-classic-1960s-qso-party/"
         }
       }
     }
