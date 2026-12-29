@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29 16:00:28 UTC",
-  "count": 69,
+  "updated": "2026-12-29 16:30:27 UTC",
+  "count": 67,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -364,26 +364,6 @@
     },
     {
       "month": "Upcoming",
-      "startDate": "2027 Jan17",
-      "endDate": "2027 Jan24",
-      "entity": "Burkina Faso",
-      "callsign": "XT2MAX",
-      "callLink": "https://www.qrz.com/db/XT2MAX",
-      "qsl": "LoTW",
-      "info": "By DK1MAX fm Ouagadougou; HF;  CW SSB FT8; 100w; vertical, OCF dipole; QSL via DK1MAX"
-    },
-    {
-      "month": "Upcoming",
-      "startDate": "2027 Feb17",
-      "endDate": "2027 Feb24",
-      "entity": "Sint Maarten",
-      "callsign": "PJ7",
-      "callLink": "https://www.qrz.com/db/VA3QSL?aliasFrom=PJ7/VA3QSL",
-      "qsl": "LoTW",
-      "info": "By VA3QSL as PJ6/VA3QSL fm  IOTA NA-105, WLOTA 0711); HF; SSB CW + digital; holiday style operation; QSL via VA3QSL (B/d)"
-    },
-    {
-      "month": "Upcoming",
       "startDate": "2027 Jan19",
       "endDate": "2027 Jan22",
       "entity": "Cocos Keeling",
@@ -444,16 +424,6 @@
     },
     {
       "month": "Upcoming",
-      "startDate": "2027 Feb17",
-      "endDate": "2027 Feb24",
-      "entity": "Sint Maarten",
-      "callsign": "PJ7",
-      "callLink": "https://www.qrz.com/db/VA3QSL?aliasFrom=PJ7/VA3QSL",
-      "qsl": "LoTW",
-      "info": "By VA3QSL as PJ6/VA3QSL fm  IOTA NA-105, WLOTA 0711); HF; SSB CW + digital; holiday style operation; QSL via VA3QSL (B/d)"
-    },
-    {
-      "month": "Upcoming",
       "startDate": "2027 Feb03",
       "endDate": "2027 Mar03",
       "entity": "St Kitts & Nevis",
@@ -501,6 +471,16 @@
       "callLink": "https://www.dx-adventure.com/en/home-eng/",
       "qsl": "TBA",
       "info": "By ops fm Berbera (LK20mk); 160-6m; EME and QO-100"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2027 Feb17",
+      "endDate": "2027 Feb24",
+      "entity": "Sint Maarten",
+      "callsign": "PJ7",
+      "callLink": "https://www.qrz.com/db/VA3QSL?aliasFrom=PJ7/VA3QSL",
+      "qsl": "LoTW",
+      "info": "By VA3QSL as PJ6/VA3QSL fm  IOTA NA-105, WLOTA 0711); HF; SSB CW + digital; holiday style operation; QSL via VA3QSL (B/d)"
     },
     {
       "month": "Upcoming",
