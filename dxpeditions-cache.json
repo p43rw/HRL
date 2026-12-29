@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29 15:30:28 UTC",
-  "count": 68,
+  "updated": "2026-12-29 16:00:28 UTC",
+  "count": 69,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -128,9 +128,19 @@
       "endDate": "2027 Jan03",
       "entity": "Br Virgin Is",
       "callsign": "VP2V",
-      "callLink": "https://www/qrz.com/db/K5AYO",
+      "callLink": "https://www.qrz.com/db/K5AYO",
       "qsl": "LoTW",
       "info": "By K5AYO as VP2V/K5AYO; 40 20 17 15m; SSB CW; some activity may be /MM; holiday style operation"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2026 Dec25",
+      "endDate": "2027 Jan09",
+      "entity": "Azores",
+      "callsign": "CT8",
+      "callLink": "https://www.qrz.com/db/CT8/DM9EE",
+      "qsl": "LoTW",
+      "info": "By DM9EE as CT8/DM9EE fm San Miguel Is (IOTA EU-003); HF; CW SSB; QSL Automatic via Buro or DM9EE direct w/ SAE + 2USD"
     },
     {
       "month": "Upcoming",
