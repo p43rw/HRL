@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29 15:00:27 UTC",
-  "count": 67,
+  "updated": "2026-12-29 15:30:28 UTC",
+  "count": 68,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -121,6 +121,16 @@
       "callLink": "https://www.qrz.com/db/5H1RK",
       "qsl": "LoTW",
       "info": "By SP3RK fm Bwejuu, Unguja I (IOTA AF-032) Zanzibar I; 20 17 15 12 10m; SSB FT8 FT4 FT2, some CW; QRP; holiday style operation"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2026 Dec25",
+      "endDate": "2027 Jan03",
+      "entity": "Br Virgin Is",
+      "callsign": "VP2V",
+      "callLink": "https://www/qrz.com/db/K5AYO",
+      "qsl": "LoTW",
+      "info": "By K5AYO as VP2V/K5AYO; 40 20 17 15m; SSB CW; some activity may be /MM; holiday style operation"
     },
     {
       "month": "Upcoming",
