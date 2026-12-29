@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 05:00:27 UTC",
+  "updated": "2026-12-29 05:30:27 UTC",
   "count": 67,
   "dxpeditions": [
     {
@@ -158,7 +158,7 @@
       "endDate": "2027 Jan03",
       "entity": "Marianas",
       "callsign": "KH0",
-      "callLink": "",
+      "callLink": "http://www.dxwatch.com/dxsd1.php?f=0&t=dx&c=KH0/AJ6VJ",
       "qsl": "LoTW",
       "info": "By AJ6VJ as KH0/AJ6VJ fm Saipan I; 40-10m, perhaps 80m; CW FT8; QSL via Club Log OQRS or eQSL"
     },
