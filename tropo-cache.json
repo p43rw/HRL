@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 01:30:29 UTC",
+  "updated": "2026-12-30 02:00:28 UTC",
   "regions": [
     {
       "region_code": "EU-W",
@@ -12,16 +12,16 @@
     {
       "region_code": "US-E",
       "name": "US Northeast & Mid-Atlantic",
-      "pressure": 1009.6,
-      "score": 21,
+      "pressure": 1009.0,
+      "score": 24,
       "status": "Normal / Weak (Level 1)",
       "live_verified": true
     },
     {
       "region_code": "US-W",
       "name": "US West Coast / Pacific",
-      "pressure": 1002.4,
-      "score": 18,
+      "pressure": 1001.7,
+      "score": 16,
       "status": "Normal / Weak (Level 1)",
       "live_verified": true
     }
