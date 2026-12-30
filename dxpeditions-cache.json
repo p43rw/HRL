@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-30 05:00:27 UTC",
-  "count": 67,
+  "updated": "2026-12-30 05:30:27 UTC",
+  "count": 66,
   "dxpeditions": [
-    {
-      "month": "Upcoming",
-      "startDate": "2026 Nov08",
-      "endDate": "2026 Dec29",
-      "entity": "Uganda",
-      "callsign": "5X7W",
-      "callLink": "https://www.qrz.com/db/5X7W",
-      "qsl": "LoTW",
-      "info": "By SM0HPL; also using 5X1Q when running QRP; 80-10m; slow CW FT8 FT4; QRV for CQWW DX CW; QSL via M0OXO or Club Log OQRS"
-    },
     {
       "month": "Upcoming",
       "startDate": "2026 Nov21",
