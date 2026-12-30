@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30 14:30:28 UTC",
-  "count": 66,
+  "updated": "2026-12-30 15:00:27 UTC",
+  "count": 67,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -651,6 +651,16 @@
       "callLink": "https://www.kv1j.com/fp/July27.html",
       "qsl": "LoTW",
       "info": "By KV1J as FP/KV1J; 80-6m; SSB CW FT8; QSL via Club Log OQRS or KV1J direct; QRV for IARU contest"
+    },
+    {
+      "month": "Upcoming",
+      "startDate": "2027 Oct06",
+      "endDate": "2027 Oct11",
+      "entity": "Svalbad",
+      "callsign": "JW",
+      "callLink": "",
+      "qsl": "LoTW",
+      "info": "By LA9DL as JW9DL, LA7XK and LA6VW likewise; HF; CW FT8; QRV for SAC phone using JW5E"
     },
     {
       "month": "Upcoming",
