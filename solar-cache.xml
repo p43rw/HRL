@@ -2,28 +2,28 @@
 <solar>
 	<solardata>
 		<source url="http://www.hamqsl.com/solar.html">N0NBH</source>
-		<updated> 30 Dec 2026 1229 GMT</updated>
+		<updated> 30 Dec 2026 1300 GMT</updated>
 		<solarflux>111</solarflux>
 		<aindex> 16</aindex>
-		<kindex> 3</kindex>
+		<kindex> 4</kindex>
 		<kindexnt>No Report</kindexnt>
 		<xray>B3.6</xray>
 		<sunspots>88</sunspots>
-		<heliumline>113.4</heliumline>
-		<protonflux>231</protonflux>
-		<electonflux>11600</electonflux>
-		<aurora> 6</aurora>
+		<heliumline>113.7</heliumline>
+		<protonflux>488</protonflux>
+		<electonflux>12000</electonflux>
+		<aurora> 5</aurora>
 		<normalization>1.99</normalization>
-		<latdegree>60.7</latdegree>
-		<solarwind>645.3</solarwind>
-		<magneticfield>  2.0</magneticfield>
+		<latdegree>62.5</latdegree>
+		<solarwind>630.2</solarwind>
+		<magneticfield>  2.9</magneticfield>
 		<calculatedconditions>
 			<band name="80m-40m" time="day">Poor</band>
-			<band name="30m-20m" time="day">Good</band>
+			<band name="30m-20m" time="day">Fair</band>
 			<band name="17m-15m" time="day">Fair</band>
 			<band name="12m-10m" time="day">Poor</band>
 			<band name="80m-40m" time="night">Fair</band>
-			<band name="30m-20m" time="night">Good</band>
+			<band name="30m-20m" time="night">Fair</band>
 			<band name="17m-15m" time="night">Fair</band>
 			<band name="12m-10m" time="night">Poor</band>
 		</calculatedconditions>
@@ -34,8 +34,8 @@
 			<phenomenon name="E-Skip" location="europe_6m">Band Closed</phenomenon>
 			<phenomenon name="E-Skip" location="europe_4m">Band Closed</phenomenon>
 		</calculatedvhfconditions>
-		<geomagfield>UNSETTLD</geomagfield>
-		<signalnoise>S2-S3</signalnoise>
+		<geomagfield>ACTIVE</geomagfield>
+		<signalnoise>S3-S4</signalnoise>
 		<fof2></fof2>
 		<muffactor></muffactor>
 		<muf>NoRpt</muf>
