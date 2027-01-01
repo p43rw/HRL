@@ -1,27 +1,7 @@
 {
-  "updated": "2027-01-01 05:00:32 UTC",
-  "count": 67,
+  "updated": "2027-01-01 05:30:31 UTC",
+  "count": 65,
   "dxpeditions": [
-    {
-      "month": "Upcoming",
-      "startDate": "2026 Nov21",
-      "endDate": "2026 Dec31",
-      "entity": "Cambodia",
-      "callsign": "XU7O",
-      "callLink": "https://www.qrz.com/db/XU7O",
-      "qsl": "DL4WK",
-      "info": "By DL7BO; HF, incl 60m; FT8; sporadic operation over next 3 months"
-    },
-    {
-      "month": "Upcoming",
-      "startDate": "2026 Nov26",
-      "endDate": "2026 Dec31",
-      "entity": "Falkland Is",
-      "callsign": "VP8TAA",
-      "callLink": "https://www.qrz.com/db/VP8TAA",
-      "qsl": "VP8TAA",
-      "info": "By MW0KZN; mainly 40-10m, perhaps lower bands; SSB FT8 QRS CW; QSL via MW0KZN direct; operation to continue until Feb 27"
-    },
     {
       "month": "Upcoming",
       "startDate": "2026 Nov26",
