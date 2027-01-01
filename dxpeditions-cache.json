@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 18:00:34 UTC",
+  "updated": "2027-01-01 18:30:32 UTC",
   "count": 66,
   "dxpeditions": [
     {
@@ -158,7 +158,7 @@
       "endDate": "2027 Jan17",
       "entity": "Marshall Is",
       "callsign": "V73JD",
-      "callLink": "http://www.dxwatch.com/dxsd1.php?f=0&t=dx&c=Arno",
+      "callLink": "https://www.qrz.com/db/V73JD",
       "qsl": "VK4MAP Direct",
       "info": "By VK4MAP fm Majuro Atoll (IOTA OC-029); SSB; 80-10m; also V73JD/p fm other Atolls such as Arno"
     },
