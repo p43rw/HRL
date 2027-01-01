@@ -1,167 +1,9 @@
 {
-  "generated_at_utc": "2026-12-31T23:30:28Z",
-  "feed_last_build_utc": "2026-12-31T00:00:00Z",
+  "generated_at_utc": "2027-01-01T00:00:31Z",
+  "feed_last_build_utc": "2027-01-01T00:00:00Z",
   "source": "https://www.contestcalendar.com/calendar.rss",
-  "count": 37,
+  "count": 40,
   "contests": [
-    {
-      "title": "CWops Test (CWT)",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hbjia",
-      "schedule_summary": "0300Z-0400Z, Dec 31",
-      "guid": "https://www.contestcalendar.com/?g=00tqw300021049",
-      "start_utc": "2026-12-31T03:00:00Z",
-      "end_utc": "2026-12-31T04:00:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-31T03:00:00Z",
-          "end_utc": "2026-12-31T04:00:00Z"
-        }
-      ],
-      "details": {
-        "banner": "CWops Test (CWT): 0300Z-0400Z, Dec 31",
-        "geographic_focus": "Worldwide",
-        "participation": "Worldwide",
-        "awards": "Worldwide",
-        "mode": "CW",
-        "bands": "160, 80, 40, 20, 15, 10m",
-        "classes": [
-          "Single Op (QRP/Low/High)"
-        ],
-        "max_power": [
-          "HP: >100 watts",
-          "LP: 100 watts",
-          "QRP: 5 watts"
-        ],
-        "exchange": [
-          "Member: Name + Member No./\"CWA\"",
-          "non-Member: Name + (state/province/country)"
-        ],
-        "work_stations": "Once per band",
-        "qso_points": [
-          "1 point per QSO"
-        ],
-        "multipliers": "Each call once",
-        "score_calculation": "Total score = total QSO points x total mults",
-        "submit_logs_by": "0800Z January 2, 2027",
-        "post_log_summary_at": "http://www.3830scores.com",
-        "mail_logs_to": null,
-        "find_rules_at": "https://cwops.org/cwops-tests/",
-        "bands_list": [
-          "160",
-          "80",
-          "40",
-          "20",
-          "15",
-          "10m"
-        ],
-        "links": {
-          "post_log_summary_at": "http://www.3830scores.com",
-          "find_rules_at": "https://cwops.org/cwops-tests/"
-        }
-      }
-    },
-    {
-      "title": "CWops Test (CWT)",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hcm36",
-      "schedule_summary": "0700Z-0800Z, Dec 31",
-      "guid": "https://www.contestcalendar.com/?g=00tqwe40021054",
-      "start_utc": "2026-12-31T07:00:00Z",
-      "end_utc": "2026-12-31T08:00:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-31T07:00:00Z",
-          "end_utc": "2026-12-31T08:00:00Z"
-        }
-      ],
-      "details": {
-        "banner": "CWops Test (CWT): 0700Z-0800Z, Dec 31",
-        "geographic_focus": "Worldwide",
-        "participation": "Worldwide",
-        "awards": "Worldwide",
-        "mode": "CW",
-        "bands": "160, 80, 40, 20, 15, 10m",
-        "classes": [
-          "Single Op (QRP/Low/High)"
-        ],
-        "max_power": [
-          "HP: >100 watts",
-          "LP: 100 watts",
-          "QRP: 5 watts"
-        ],
-        "exchange": [
-          "Member: Name + Member No./\"CWA\"",
-          "non-Member: Name + (state/province/country)"
-        ],
-        "work_stations": "Once per band",
-        "qso_points": [
-          "1 point per QSO"
-        ],
-        "multipliers": "Each call once",
-        "score_calculation": "Total score = total QSO points x total mults",
-        "submit_logs_by": "0800Z January 2, 2027",
-        "post_log_summary_at": "http://www.3830scores.com",
-        "mail_logs_to": null,
-        "find_rules_at": "https://cwops.org/cwops-tests/",
-        "bands_list": [
-          "160",
-          "80",
-          "40",
-          "20",
-          "15",
-          "10m"
-        ],
-        "links": {
-          "post_log_summary_at": "http://www.3830scores.com",
-          "find_rules_at": "https://cwops.org/cwops-tests/"
-        }
-      }
-    },
-    {
-      "title": "Bogor Old and New Contest",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003io74w",
-      "schedule_summary": "0900Z-2359Z, Dec 31",
-      "guid": "https://www.contestcalendar.com/?g=00tqwjo0021276",
-      "start_utc": "2026-12-31T09:00:00Z",
-      "end_utc": "2026-12-31T23:59:00Z",
-      "sessions": [
-        {
-          "start_utc": "2026-12-31T09:00:00Z",
-          "end_utc": "2026-12-31T23:59:00Z"
-        }
-      ],
-      "details": {
-        "banner": "Bogor Old and New Contest: 0900Z-2359Z, Dec 31",
-        "geographic_focus": "Worldwide",
-        "participation": "Worldwide",
-        "mode": "SSB",
-        "bands": "80, 40, 10m",
-        "classes": [
-          "Single Op",
-          "Multi-Op"
-        ],
-        "exchange": "RS + operator age",
-        "work_stations": "Once per band",
-        "qso_points": [
-          "1 point per QSO with same country"
-        ],
-        "multipliers": "Each prefix once",
-        "score_calculation": "Total score = total QSO points x total mults",
-        "submit_logs_by": "January 31, 2027",
-        "e-mail_logs_to": null,
-        "upload_log_at": "http://contest.orari-bogor.org/log-submission",
-        "mail_logs_to": null,
-        "find_rules_at": "https://contest.orari-bogor.org/rule/",
-        "bands_list": [
-          "80",
-          "40",
-          "10m"
-        ],
-        "links": {
-          "upload_log_at": "http://contest.orari-bogor.org/log-submission",
-          "find_rules_at": "https://contest.orari-bogor.org/rule/"
-        }
-      }
-    },
     {
       "title": "AGB New Year Snowball Contest",
       "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hxm8i",
@@ -875,45 +717,6 @@
       }
     },
     {
-      "title": "ARRL Kids Day",
-      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hygww",
-      "schedule_summary": "1800Z-2359Z, Jan 2",
-      "guid": "https://www.contestcalendar.com/?g=00tr0y00021156",
-      "start_utc": "2027-01-02T18:00:00Z",
-      "end_utc": "2027-01-02T23:59:00Z",
-      "sessions": [
-        {
-          "start_utc": "2027-01-02T18:00:00Z",
-          "end_utc": "2027-01-02T23:59:00Z"
-        }
-      ],
-      "details": {
-        "banner": "ARRL Kids Day: 1800Z-2359Z, Jan 2",
-        "status": "Active historically, but unconfirmed",
-        "mode": "SSB",
-        "bands": "80, 40, 20, 17, 15, 12, 10, 2m repeaters",
-        "classes": null,
-        "exchange": "name + age + QTH + favorite color",
-        "submit_logs_by": "February 2, 2027",
-        "e-mail_logs_to": null,
-        "mail_logs_to": "(see rules)",
-        "find_rules_at": "https://www.arrl.org/kids-day",
-        "bands_list": [
-          "80",
-          "40",
-          "20",
-          "17",
-          "15",
-          "12",
-          "10",
-          "2m repeaters"
-        ],
-        "links": {
-          "find_rules_at": "https://www.arrl.org/kids-day"
-        }
-      }
-    },
-    {
       "title": "ARRL RTTY Roundup",
       "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hyomh",
       "schedule_summary": "1800Z, Jan 2 to 2400Z, Jan 3",
@@ -965,6 +768,45 @@
         "links": {
           "upload_log_at": "https://contest-log-submission.arrl.org/",
           "find_rules_at": "https://www.arrl.org/rtty-roundup"
+        }
+      }
+    },
+    {
+      "title": "ARRL Kids Day",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hygww",
+      "schedule_summary": "1800Z-2359Z, Jan 2",
+      "guid": "https://www.contestcalendar.com/?g=00tr0y00021156",
+      "start_utc": "2027-01-02T18:00:00Z",
+      "end_utc": "2027-01-02T23:59:00Z",
+      "sessions": [
+        {
+          "start_utc": "2027-01-02T18:00:00Z",
+          "end_utc": "2027-01-02T23:59:00Z"
+        }
+      ],
+      "details": {
+        "banner": "ARRL Kids Day: 1800Z-2359Z, Jan 2",
+        "status": "Active historically, but unconfirmed",
+        "mode": "SSB",
+        "bands": "80, 40, 20, 17, 15, 12, 10, 2m repeaters",
+        "classes": null,
+        "exchange": "name + age + QTH + favorite color",
+        "submit_logs_by": "February 2, 2027",
+        "e-mail_logs_to": null,
+        "mail_logs_to": "(see rules)",
+        "find_rules_at": "https://www.arrl.org/kids-day",
+        "bands_list": [
+          "80",
+          "40",
+          "20",
+          "17",
+          "15",
+          "12",
+          "10",
+          "2m repeaters"
+        ],
+        "links": {
+          "find_rules_at": "https://www.arrl.org/kids-day"
         }
       }
     },
@@ -1876,6 +1718,303 @@
         "links": {
           "upload_log_at": "http://logs.ukeicc.com/cgi-bin/hfenter.pl",
           "find_rules_at": "https://www.ukeicc.com/80m-rules.php"
+        }
+      }
+    },
+    {
+      "title": "VHF-UHF FT8 Activity Contest-NA",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hvwr4",
+      "schedule_summary": "0000Z-0500Z, Jan 7",
+      "guid": "https://www.contestcalendar.com/?g=00tr8tc0021144",
+      "start_utc": "2027-01-07T00:00:00Z",
+      "end_utc": "2027-01-07T05:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2027-01-07T00:00:00Z",
+          "end_utc": "2027-01-07T05:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "VHF-UHF FT8 Activity Contest-NA: 0000Z-0500Z, Jan 7",
+        "geographic_focus": "North America",
+        "participation": "North America",
+        "mode": "FT8/4",
+        "bands": "144 Only",
+        "classes": [
+          "Single Op (Low/High)"
+        ],
+        "max_power": [
+          "HP: >LP limit",
+          "LP: 2m: 100 watts, 70cm: 75 watts, 23cm: 10 watts"
+        ],
+        "exchange": "4-character grid square",
+        "qso_points": [
+          "1 point per unique call sign"
+        ],
+        "multipliers": "Each grid square",
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "0500Z January 12, 2027",
+        "e-mail_logs_to": null,
+        "upload_log_at": "https://ft8activity-na.net/log-upload/",
+        "mail_logs_to": null,
+        "find_rules_at": "https://ft8activity-na.net/rules/",
+        "bands_list": [
+          "144 Only"
+        ],
+        "links": {
+          "upload_log_at": "https://ft8activity-na.net/log-upload/",
+          "find_rules_at": "https://ft8activity-na.net/rules/"
+        }
+      }
+    },
+    {
+      "title": "Walk for the Bacon QRP Contest",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hwju3",
+      "schedule_summary": "0000Z-0100Z, Jan 7 and 0200Z-0300Z, Jan 8",
+      "guid": "https://www.contestcalendar.com/?g=00tr8tc0021147",
+      "start_utc": "2027-01-07T00:00:00Z",
+      "end_utc": "2027-01-08T03:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2027-01-07T00:00:00Z",
+          "end_utc": "2027-01-07T01:00:00Z"
+        },
+        {
+          "start_utc": "2027-01-08T02:00:00Z",
+          "end_utc": "2027-01-08T03:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "Walk for the Bacon QRP Contest: 0000Z-0100Z, Jan 7 and 0200Z-0300Z, Jan 8",
+        "geographic_focus": "North America",
+        "participation": "Worldwide",
+        "mode": "CW",
+        "bands": "40m Only",
+        "classes": [
+          "Single Op"
+        ],
+        "max_power": [
+          "5 watts"
+        ],
+        "exchange": [
+          "Maximum 13 wpm",
+          "RST + (state/province/country) + Name + (Member No./power)"
+        ],
+        "work_stations": "Once per day",
+        "qso_points": [
+          "1 point per QSO with non-member",
+          "3 points per QSO with member on same continent",
+          "5 points per QSO with member on different continent"
+        ],
+        "multipliers": null,
+        "score_calculation": "Total score = total QSO points",
+        "submit_logs_by": "January 14, 2027",
+        "e-mail_logs_to": null,
+        "upload_log_at": "https://qrpcontest.com/pigwalk40/autolog.php",
+        "mail_logs_to": null,
+        "find_rules_at": "https://qrpcontest.com/pigwalk40/",
+        "bands_list": [
+          "40m Only"
+        ],
+        "links": {
+          "upload_log_at": "https://qrpcontest.com/pigwalk40/autolog.php",
+          "find_rules_at": "https://qrpcontest.com/pigwalk40/"
+        }
+      }
+    },
+    {
+      "title": "CWops Test (CWT)",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003i6ema",
+      "schedule_summary": "0300Z-0400Z, Jan 7",
+      "guid": "https://www.contestcalendar.com/?g=00tr91o0021193",
+      "start_utc": "2027-01-07T03:00:00Z",
+      "end_utc": "2027-01-07T04:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2027-01-07T03:00:00Z",
+          "end_utc": "2027-01-07T04:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "CWops Test (CWT): 0300Z-0400Z, Jan 7",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "awards": "Worldwide",
+        "mode": "CW",
+        "bands": "160, 80, 40, 20, 15, 10m",
+        "classes": [
+          "Single Op (QRP/Low/High)"
+        ],
+        "max_power": [
+          "HP: >100 watts",
+          "LP: 100 watts",
+          "QRP: 5 watts"
+        ],
+        "exchange": [
+          "Member: Name + Member No./\"CWA\"",
+          "non-Member: Name + (state/province/country)"
+        ],
+        "work_stations": "Once per band",
+        "qso_points": [
+          "1 point per QSO"
+        ],
+        "multipliers": "Each call once",
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "0800Z January 9, 2027",
+        "post_log_summary_at": "http://www.3830scores.com",
+        "mail_logs_to": null,
+        "find_rules_at": "https://cwops.org/cwops-tests/",
+        "bands_list": [
+          "160",
+          "80",
+          "40",
+          "20",
+          "15",
+          "10m"
+        ],
+        "links": {
+          "post_log_summary_at": "http://www.3830scores.com",
+          "find_rules_at": "https://cwops.org/cwops-tests/"
+        }
+      }
+    },
+    {
+      "title": "CWops Test (CWT)",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003i79he",
+      "schedule_summary": "0700Z-0800Z, Jan 7",
+      "guid": "https://www.contestcalendar.com/?g=00tr9cs0021197",
+      "start_utc": "2027-01-07T07:00:00Z",
+      "end_utc": "2027-01-07T08:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2027-01-07T07:00:00Z",
+          "end_utc": "2027-01-07T08:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "CWops Test (CWT): 0700Z-0800Z, Jan 7",
+        "geographic_focus": "Worldwide",
+        "participation": "Worldwide",
+        "awards": "Worldwide",
+        "mode": "CW",
+        "bands": "160, 80, 40, 20, 15, 10m",
+        "classes": [
+          "Single Op (QRP/Low/High)"
+        ],
+        "max_power": [
+          "HP: >100 watts",
+          "LP: 100 watts",
+          "QRP: 5 watts"
+        ],
+        "exchange": [
+          "Member: Name + Member No./\"CWA\"",
+          "non-Member: Name + (state/province/country)"
+        ],
+        "work_stations": "Once per band",
+        "qso_points": [
+          "1 point per QSO"
+        ],
+        "multipliers": "Each call once",
+        "score_calculation": "Total score = total QSO points x total mults",
+        "submit_logs_by": "0800Z January 9, 2027",
+        "post_log_summary_at": "http://www.3830scores.com",
+        "mail_logs_to": null,
+        "find_rules_at": "https://cwops.org/cwops-tests/",
+        "bands_list": [
+          "160",
+          "80",
+          "40",
+          "20",
+          "15",
+          "10m"
+        ],
+        "links": {
+          "post_log_summary_at": "http://www.3830scores.com",
+          "find_rules_at": "https://cwops.org/cwops-tests/"
+        }
+      }
+    },
+    {
+      "title": "NRAU 10m Activity Contest",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003hsoua",
+      "schedule_summary": "1800Z-1900Z, Jan 7 (CW) and 1900Z-2000Z, Jan 7 (SSB) and 2000Z-2100Z, Jan 7 (FM) and 2100Z-2200Z, Jan 7 (Dig)",
+      "guid": "https://www.contestcalendar.com/?g=00tra7c0021129",
+      "start_utc": null,
+      "end_utc": null,
+      "sessions": [],
+      "details": {
+        "banner": "NRAU 10m Activity Contest: 1800Z-1900Z, Jan 7 (CW) and 1900Z-2000Z, Jan 7 (SSB) and 2000Z-2100Z, Jan 7 (FM) and 2100Z-2200Z, Jan 7 (Dig)",
+        "status": "Active, but no recent results",
+        "geographic_focus": "Nordic Europe",
+        "participation": "Worldwide",
+        "mode": "CW, SSB, FM, Digital",
+        "bands": "10m Only",
+        "classes": [
+          "Single Op",
+          "Multi-Op"
+        ],
+        "exchange": "RS(T) + 6-character grid square",
+        "qso_points": [
+          "(see rules)"
+        ],
+        "multipliers": null,
+        "score_calculation": "Total score = total QSO points",
+        "submit_logs_by": "January 21, 2027",
+        "e-mail_logs_to": "10m[at]nrrlcontest[dot]no",
+        "mail_logs_to": null,
+        "find_rules_at": "https://nrau.net/nrau-contests-in-general/",
+        "bands_list": [
+          "10m Only"
+        ],
+        "links": {
+          "find_rules_at": "https://nrau.net/nrau-contests-in-general/"
+        }
+      }
+    },
+    {
+      "title": "SKCC Sprint Europe",
+      "link": "https://www.contestcalendar.com/weeklycontdetails.php?ref=003huu1x",
+      "schedule_summary": "2000Z-2200Z, Jan 7",
+      "guid": "https://www.contestcalendar.com/?g=00tracw0021139",
+      "start_utc": "2027-01-07T20:00:00Z",
+      "end_utc": "2027-01-07T22:00:00Z",
+      "sessions": [
+        {
+          "start_utc": "2027-01-07T20:00:00Z",
+          "end_utc": "2027-01-07T22:00:00Z"
+        }
+      ],
+      "details": {
+        "banner": "SKCC Sprint Europe: 2000Z-2200Z, Jan 7",
+        "geographic_focus": "Europe",
+        "participation": "Worldwide",
+        "mode": "CW",
+        "bands": "160, 80, 40, 20, 15, 10, 6m",
+        "classes": null,
+        "exchange": "RST + (state/province/country) + Name + (SKCC No./\"NONE\")",
+        "work_stations": "Once per band",
+        "qso_points": [
+          "(see rules)"
+        ],
+        "multipliers": "Each state, province, or country once",
+        "score_calculation": "Total score = (total QSO points x total mults) + bonus points",
+        "submit_logs_by": "January 14, 2027",
+        "e-mail_log_summary_to": null,
+        "post_log_summary_at": "http://www.skccgroup.com/operating_activities/skse/submit-display.php?submit_id=165",
+        "mail_logs_to": null,
+        "find_rules_at": "https://www.skccgroup.com/operating_activities/skse/",
+        "bands_list": [
+          "160",
+          "80",
+          "40",
+          "20",
+          "15",
+          "10",
+          "6m"
+        ],
+        "links": {
+          "post_log_summary_at": "http://www.skccgroup.com/operating_activities/skse/submit-display.php?submit_id=165",
+          "find_rules_at": "https://www.skccgroup.com/operating_activities/skse/"
         }
       }
     }
