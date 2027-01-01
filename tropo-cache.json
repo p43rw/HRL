@@ -1,10 +1,10 @@
 {
-  "updated": "2027-01-01 06:30:31 UTC",
+  "updated": "2027-01-01 07:00:32 UTC",
   "regions": [
     {
       "region_code": "EU-W",
       "name": "Western Europe (North Sea / UK)",
-      "pressure": 995.4,
+      "pressure": 995.6,
       "score": 22,
       "status": "Normal / Weak (Level 1)",
       "live_verified": true
