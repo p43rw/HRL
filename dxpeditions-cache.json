@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01 17:30:32 UTC",
-  "count": 65,
+  "updated": "2027-01-01 18:00:34 UTC",
+  "count": 66,
   "dxpeditions": [
     {
       "month": "Upcoming",
@@ -154,6 +154,16 @@
     },
     {
       "month": "Upcoming",
+      "startDate": "2027 Jan01",
+      "endDate": "2027 Jan17",
+      "entity": "Marshall Is",
+      "callsign": "V73JD",
+      "callLink": "http://www.dxwatch.com/dxsd1.php?f=0&t=dx&c=Arno",
+      "qsl": "VK4MAP Direct",
+      "info": "By VK4MAP fm Majuro Atoll (IOTA OC-029); SSB; 80-10m; also V73JD/p fm other Atolls such as Arno"
+    },
+    {
+      "month": "Upcoming",
       "startDate": "2027 Jan02",
       "endDate": "2027 Jan06",
       "entity": "Wallis & Futuna",
@@ -277,10 +287,10 @@
       "startDate": "2027 Jan10",
       "endDate": "2027 Mar03",
       "entity": "Kenya",
-      "callsign": "5Z4",
+      "callsign": "5Z4BF",
       "callLink": "https://www.qrz.com/db/5Z4/OZ6ABL",
       "qsl": "LoTW",
-      "info": "By OZ6ABL as 5Z4/OZ6ABL fm Watamu (LI06ap); 80-10m; mainly FT8 FT4, some CW SSB; holiday style operation; QSL via OZ6ABL Buro"
+      "info": "By OZ6ABL fm Watamu (LI06ap); 80-10m; mainly FT8 FT4, some CW SSB; holiday style operation; QSL via OZ6ABL Buro"
     },
     {
       "month": "Upcoming",
