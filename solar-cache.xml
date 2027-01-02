@@ -2,21 +2,21 @@
 <solar>
 	<solardata>
 		<source url="http://www.hamqsl.com/solar.html">N0NBH</source>
-		<updated> 02 Jan 2027 1829 GMT</updated>
+		<updated> 02 Jan 2027 1900 GMT</updated>
 		<solarflux>112</solarflux>
 		<aindex> 14</aindex>
-		<kindex> 1</kindex>
+		<kindex> 2</kindex>
 		<kindexnt>No Report</kindexnt>
 		<xray>B8.2</xray>
 		<sunspots>54</sunspots>
 		<heliumline>117.0</heliumline>
-		<protonflux>65</protonflux>
-		<electonflux>6950</electonflux>
+		<protonflux>70</protonflux>
+		<electonflux>6600</electonflux>
 		<aurora> 4</aurora>
 		<normalization>1.99</normalization>
 		<latdegree>63.9</latdegree>
-		<solarwind>552.5</solarwind>
-		<magneticfield> -1.6</magneticfield>
+		<solarwind>522.1</solarwind>
+		<magneticfield> -2.8</magneticfield>
 		<calculatedconditions>
 			<band name="80m-40m" time="day">Fair</band>
 			<band name="30m-20m" time="day">Good</band>
@@ -34,8 +34,8 @@
 			<phenomenon name="E-Skip" location="europe_6m">Band Closed</phenomenon>
 			<phenomenon name="E-Skip" location="europe_4m">Band Closed</phenomenon>
 		</calculatedvhfconditions>
-		<geomagfield>VR QUIET</geomagfield>
-		<signalnoise>S0-S1</signalnoise>
+		<geomagfield>QUIET</geomagfield>
+		<signalnoise>S1-S2</signalnoise>
 		<fof2></fof2>
 		<muffactor></muffactor>
 		<muf>NoRpt</muf>
