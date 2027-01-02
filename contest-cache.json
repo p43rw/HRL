@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-02T07:30:28Z",
+  "generated_at_utc": "2027-01-02T08:00:28Z",
   "feed_last_build_utc": "2027-01-02T00:00:00Z",
   "source": "https://www.contestcalendar.com/calendar.rss",
   "count": 36,
@@ -145,7 +145,7 @@
         "score_calculation": "Total score = total QSO points x total mults",
         "submit_logs_by": "January 10, 2027",
         "e-mail_logs_to": null,
-        "upload_log_at": "https://vhfmanager.net/modules/log_reception.php?ContestID=471",
+        "upload_log_at": "https://www.vhfmanager.net/modules/log_reception.php?ContestID=501",
         "mail_logs_to": null,
         "find_rules_at": "http://www.s59dcd.si/index.php/sl/ww-pmc/ww-pmc-contest-rules",
         "bands_list": [
@@ -157,7 +157,7 @@
           "10m"
         ],
         "links": {
-          "upload_log_at": "https://vhfmanager.net/modules/log_reception.php?ContestID=471",
+          "upload_log_at": "https://www.vhfmanager.net/modules/log_reception.php?ContestID=501",
           "find_rules_at": "http://www.s59dcd.si/index.php/sl/ww-pmc/ww-pmc-contest-rules"
         }
       }
